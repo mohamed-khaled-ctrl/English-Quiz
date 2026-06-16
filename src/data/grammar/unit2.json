@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "question": "When I ......... home, the phone ......... ringing.",
+    "code": "",
+    "language": "",
+    "options": ["arrived / started", "arrived / was ringing", "was arriving / started", "was arriving / was ringing"],
+    "correctAnswer": 1,
+    "explanation": "Past Simple for the main action (arrived) and Past Continuous for the background action (was already happening)."
+  },
+  {
+    "id": 2,
+    "question": "They ......... dinner when the guests ......... at the door.",
+    "code": "",
+    "language": "",
+    "options": ["prepared / knocked", "were preparing / knocked", "prepared / were knocking", "were preparing / were knocking"],
+    "correctAnswer": 1,
+    "explanation": "Past Continuous for the interrupted action (were preparing) and Past Simple for the interrupting event (knocked)."
+  },
+  {
+    "id": 3,
+    "question": "It ......... heavily all day yesterday. When I ......... out, it still ......... .",
+    "code": "",
+    "language": "",
+    "options": ["rained / went / rained", "was raining / went / was raining", "rained / was going / was raining", "was raining / was going / rained"],
+    "correctAnswer": 1,
+    "explanation": "Past Continuous for the continuous action throughout the day and when you went out."
+  },
+  {
+    "id": 4,
+    "question": "While the children ......... in the garden, their parents ......... inside.",
+    "code": "",
+    "language": "",
+    "options": ["played / were working", "were playing / worked", "were playing / were working", "played / worked"],
+    "correctAnswer": 2,
+    "explanation": "Both actions were happening simultaneously, so use Past Continuous for both."
+  },
+  {
+    "id": 5,
+    "question": "I ......... TV when she ......... home with the news.",
+    "code": "",
+    "language": "",
+    "options": ["watched / came", "was watching / came", "watched / was coming", "was watching / was coming"],
+    "correctAnswer": 1,
+    "explanation": "Past Continuous for the activity in progress (watching TV) and Past Simple for the interruption (came)."
+  },
+  {
+    "id": 6,
+    "question": "The accident ......... at 5 PM. It ......... because the driver ......... attention.",
+    "code": "",
+    "language": "",
+    "options": ["happened / occurred / was not paying", "was happening / happened / was not paying", "happened / was occurring / was not paying", "was happening / was occurring / did not pay"],
+    "correctAnswer": 0,
+    "explanation": "Past Simple for the events (happened, occurred) and Past Continuous for the ongoing state (was not paying)."
+  },
+  {
+    "id": 7,
+    "question": "We ......... for three hours when we finally ......... somewhere to rest.",
+    "code": "",
+    "language": "",
+    "options": ["were walking / found", "walked / found", "were walking / were finding", "walked / were finding"],
+    "correctAnswer": 0,
+    "explanation": "Past Continuous for the long activity (walking for three hours) and Past Simple for the point in time (found)."
+  },
+  {
+    "id": 8,
+    "question": "Yesterday at 3 PM, I ......... in a meeting. What ......... you ......... at that time?",
+    "code": "",
+    "language": "",
+    "options": ["was / were / doing", "was / did / do", "was / were / were doing", "was sitting / were / doing"],
+    "correctAnswer": 0,
+    "explanation": "Use Past Continuous to describe what someone was doing at a specific time in the past."
+  },
+  {
+    "id": 9,
+    "question": "The old man ......... on the bench when the young man ......... past him.",
+    "code": "",
+    "language": "",
+    "options": ["sat / ran", "was sitting / ran", "was sitting / was running", "sat / was running"],
+    "correctAnswer": 1,
+    "explanation": "Past Continuous for the state of sitting and Past Simple for the action of running past."
+  },
+  {
+    "id": 10,
+    "question": "As I ......... the door, I ......... a familiar voice calling my name.",
+    "code": "",
+    "language": "",
+    "options": ["was opening / heard", "opened / was hearing", "was opening / was hearing", "opened / heard"],
+    "correctAnswer": 0,
+    "explanation": "Past Continuous for the ongoing action (opening the door) and Past Simple for the moment of discovery (heard)."
+  }
+]

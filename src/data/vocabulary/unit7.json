@@ -1,0 +1,931 @@
+[
+ {
+    "id": 1,
+    "question": "I have worked very hard this year, so I'm hoping for .............. at work.",
+    "code": "",
+    "language": "",
+    "options": ["permission", "promotion", "persuasion", "prescription"],
+    "correctAnswer": 1,
+    "explanation": "'Promotion' means moving to a higher position at work, which fits the context."
+  },
+  {
+    "id": 2,
+    "question": "When he arrived at the bus stop, he saw a number of people .............. to take the bus.",
+    "code": "",
+    "language": "",
+    "options": ["queuing", "creeping", "crawling", "rowing"],
+    "correctAnswer": 0,
+    "explanation": "'Queuing' means standing in a line waiting for something."
+  },
+  {
+    "id": 3,
+    "question": "He wasn't able to cope with the .............. and strains of the job, so he left it.",
+    "code": "",
+    "language": "",
+    "options": ["joys", "stresses", "wages", "salaries"],
+    "correctAnswer": 1,
+    "explanation": "The common expression is 'stresses and strains'."
+  },
+  {
+    "id": 4,
+    "question": "In very hot weather, ice cream turns to ..............",
+    "code": "",
+    "language": "",
+    "options": ["water", "solid", "liquid", "moisture"],
+    "correctAnswer": 2,
+    "explanation": "Ice cream melts and becomes a liquid."
+  },
+  {
+    "id": 5,
+    "question": "The streets were .............. with tourists taking photos and shopping for souvenirs.",
+    "code": "",
+    "language": "",
+    "options": ["deserted", "bustling", "silent", "vacant"],
+    "correctAnswer": 1,
+    "explanation": "'Bustling' means full of activity and people."
+  },
+  {
+    "id": 6,
+    "question": "Make sure you have your .............. ready before getting on the plane.",
+    "code": "",
+    "language": "",
+    "options": ["certificate", "license", "invitation", "boarding pass"],
+    "correctAnswer": 3,
+    "explanation": "Passengers need a boarding pass before boarding a plane."
+  },
+  {
+    "id": 7,
+    "question": "Passengers must go through the .............. before entering the departure area.",
+    "code": "",
+    "language": "",
+    "options": ["ticket booth", "baggage carousel", "security checkpoint", "customs office"],
+    "correctAnswer": 2,
+    "explanation": "Passengers pass through the security checkpoint before entering the departure area."
+  },
+  {
+    "id": 8,
+    "question": "You can only bring one small .............. bag on the plane with you.",
+    "code": "",
+    "language": "",
+    "options": ["carry-on", "sleeping", "plastic", "travel"],
+    "correctAnswer": 0,
+    "explanation": "A 'carry-on bag' is the bag allowed inside the aircraft cabin."
+  },
+  {
+    "id": 9,
+    "question": "There are strict .............. on how much liquid you can take in your hand luggage.",
+    "code": "",
+    "language": "",
+    "options": ["measurements", "requirements", "quantities", "restrictions"],
+    "correctAnswer": 3,
+    "explanation": "'Restrictions' is the correct word for limits imposed by airport regulations."
+  },
+  {
+    "id": 10,
+    "question": "We spent an hour waiting in the departure .............. before our flight was called.",
+    "code": "",
+    "language": "",
+    "options": ["desk", "room", "lounge", "roof"],
+    "correctAnswer": 2,
+    "explanation": "'Departure lounge' is the airport waiting area before boarding."
+  },
+  {
+    "id": 11,
+    "question": "Our flight leaves from .............. 3, so we need to head there now.",
+    "code": "",
+    "language": "",
+    "options": ["corner", "terminal", "counter", "office"],
+    "correctAnswer": 1,
+    "explanation": "Flights depart from airport terminals."
+  },
+  {
+    "id": 12,
+    "question": "She bought a .............. handbag made of genuine leather that cost a fortune.",
+    "code": "",
+    "language": "",
+    "options": ["luxury", "comfort", "service", "simple"],
+    "correctAnswer": 0,
+    "explanation": "'Luxury handbag' fits the idea of an expensive genuine leather bag."
+  },
+  {
+    "id": 13,
+    "question": "During the flight, I .............. a pleasant conversation with the woman sitting next to me.",
+    "code": "",
+    "language": "",
+    "options": ["made up", "struck up", "took up", "broke up"],
+    "correctAnswer": 1,
+    "explanation": "'Strike up a conversation' means to start a conversation."
+  },
+  {
+    "id": 14,
+    "question": "We couldn't hear the .............. properly because the airport speakers were unclear.",
+    "code": "",
+    "language": "",
+    "options": ["conversation", "explanation", "announcement", "description"],
+    "correctAnswer": 2,
+    "explanation": "Airport speakers are used to make announcements."
+  },{
+    "id": 15,
+    "question": "The passengers .............. the plane as soon as the boarding announcement was made.",
+    "code": "",
+    "language": "",
+    "options": ["climbed", "boarded", "crossed", "bearded"],
+    "correctAnswer": 1,
+    "explanation": "'Boarded' means got onto the plane."
+  },
+  {
+    "id": 16,
+    "question": "Experienced sailors can easily .............. their ships through rough waters.",
+    "code": "",
+    "language": "",
+    "options": ["locate", "stay", "steam", "navigate"],
+    "correctAnswer": 3,
+    "explanation": "'Navigate' means to direct or steer a ship safely."
+  },
+  {
+    "id": 17,
+    "question": "Try to learn a few useful .............. before travelling abroad, such as \"Thank you\" and \"Excuse me\".",
+    "code": "",
+    "language": "",
+    "options": ["gestures", "signs", "phrases", "remarks"],
+    "correctAnswer": 2,
+    "explanation": "'Thank you' and 'Excuse me' are useful phrases."
+  },
+  {
+    "id": 18,
+    "question": "The hotel .............. were polite and efficient, making guests feel welcome.",
+    "code": "",
+    "language": "",
+    "options": ["staff", "employee", "manager", "attendant"],
+    "correctAnswer": 0,
+    "explanation": "'Staff' is a collective noun referring to all hotel workers."
+  },
+  {
+    "id": 19,
+    "question": "The huge crowd at the concert was so .............. that she felt dizzy.",
+    "code": "",
+    "language": "",
+    "options": ["disturbing", "exhausting", "confusing", "overwhelming"],
+    "correctAnswer": 3,
+    "explanation": "'Overwhelming' means too intense or powerful to handle comfortably."
+  },
+  {
+    "id": 20,
+    "question": "You need to go to the .............. to drop off your suitcase and get your boarding pass.",
+    "code": "",
+    "language": "",
+    "options": ["luggage area", "departure gate", "Check-in desk", "waiting zone"],
+    "correctAnswer": 2,
+    "explanation": "Passengers check in luggage and receive boarding passes at the check-in desk."
+  },
+  {
+    "id": 21,
+    "question": "The flight .............. asked passengers to fasten their seat belts before take-off.",
+    "code": "",
+    "language": "",
+    "options": ["assistant", "attendant", "employee", "helper"],
+    "correctAnswer": 1,
+    "explanation": "'Flight attendant' is the correct airport/travel term."
+  },
+  {
+    "id": 22,
+    "question": "He had never tasted real Japanese .............. before the trip.",
+    "code": "",
+    "language": "",
+    "options": ["ramen", "omen", "ramp", "biryani"],
+    "correctAnswer": 0,
+    "explanation": "'Ramen' is a famous Japanese dish."
+  },
+  {
+    "id": 23,
+    "question": "Before travelling, it's helpful to read a good .............. about your destination.",
+    "code": "",
+    "language": "",
+    "options": ["diary", "textbook", "notebook", "guidebook"],
+    "correctAnswer": 3,
+    "explanation": "A guidebook provides information about places to visit and travel tips."
+  },
+  {
+    "id": 24,
+    "question": "After six months of saving, they finally booked a long ..............",
+    "code": "",
+    "language": "",
+    "options": ["vacation", "outage", "lecture", "remedy"],
+    "correctAnswer": 0,
+    "explanation": "'Booked a long vacation' is the only natural expression."
+  },
+  {
+    "id": 25,
+    "question": "The factory fire was an absolute .............. that affected the whole town.",
+    "code": "",
+    "language": "",
+    "options": ["triumph", "advantage", "success", "disaster"],
+    "correctAnswer": 3,
+    "explanation": "A large fire affecting a town is a disaster."
+  },
+  {
+    "id": 26,
+    "question": "As we .............. the runway, the pilot asked us to fasten our seat belts.",
+    "code": "",
+    "language": "",
+    "options": ["abandoned", "neglected", "approached", "delayed"],
+    "correctAnswer": 2,
+    "explanation": "'Approached the runway' fits the context of preparing for landing or take-off."
+  },
+  {
+    "id": 27,
+    "question": "I didn't .............. how expensive the tickets were until I opened my wallet.",
+    "code": "",
+    "language": "",
+    "options": ["assume", "realize", "ignore", "postpone"],
+    "correctAnswer": 1,
+    "explanation": "'Realize' means to become aware of something."
+  },
+  {
+    "id": 28,
+    "question": "The children's .............. was obvious as they queued at the gate to see their favorite show.",
+    "code": "",
+    "language": "",
+    "options": ["excitement", "boredom", "indifference", "dismay"],
+    "correctAnswer": 0,
+    "explanation": "Children waiting to see their favorite show would show excitement."
+  },
+  {
+    "id": 29,
+    "question": "Don't forget to .............. your toiletries before you leave for the airport.",
+    "code": "",
+    "language": "",
+    "options": ["refuse", "admire", "complain", "pack"],
+    "correctAnswer": 3,
+    "explanation": "You pack toiletries before travelling."
+  },
+  {
+    "id": 30,
+    "question": "Please put your documents .............. so they'll be easier to find later.",
+    "code": "",
+    "language": "",
+    "options": ["separately", "together", "randomly", "inwardly"],
+    "correctAnswer": 1,
+    "explanation": "Keeping documents together makes them easier to find."
+  },
+  {
+    "id": 31,
+    "question": "He waited .............. while the agent checked the visa details.",
+    "code": "",
+    "language": "",
+    "options": ["angrily", "loudly", "patiently", "hastily"],
+    "correctAnswer": 2,
+    "explanation": "'Patiently' is the appropriate adverb for waiting."
+  },
+  {
+    "id": 32,
+    "question": "Our .............. to Madrid was delayed by two hours due to an emergency on board.",
+    "code": "",
+    "language": "",
+    "options": ["drive", "voyage", "hike", "flight"],
+    "correctAnswer": 3,
+    "explanation": "A trip to Madrid on an aircraft is a flight."
+  }, {
+    "id": 33,
+    "question": "The train will .............. from platform 4 in twenty minutes.",
+    "code": "",
+    "language": "",
+    "options": ["remain", "arrive", "depart", "linger"],
+    "correctAnswer": 2,
+    "explanation": "'Depart' means leave a station."
+  },
+  {
+    "id": 34,
+    "question": "At the café I had to .............. a coffee and run straight to the terminal.",
+    "code": "",
+    "language": "",
+    "options": ["schedule", "grab", "consider", "ignore"],
+    "correctAnswer": 1,
+    "explanation": "'Grab a coffee' means get a coffee quickly."
+  },
+  {
+    "id": 35,
+    "question": "On holiday they planned to .............. the old town and visit museums.",
+    "code": "",
+    "language": "",
+    "options": ["explore", "stay", "abandon", "remain"],
+    "correctAnswer": 0,
+    "explanation": "'Explore' means travel around and discover a place."
+  },
+  {
+    "id": 36,
+    "question": "The market offered a wide .............. of local handicrafts.",
+    "code": "",
+    "language": "",
+    "options": ["uniformity", "shortage", "variety", "restriction"],
+    "correctAnswer": 2,
+    "explanation": "The expression is 'a wide variety of'."
+  },
+  {
+    "id": 37,
+    "question": "Tickets are .............. online until midnight tonight.",
+    "code": "",
+    "language": "",
+    "options": ["hidden", "available", "forbidden", "vanished"],
+    "correctAnswer": 1,
+    "explanation": "'Available' means able to be obtained or purchased."
+  },
+  {
+    "id": 38,
+    "question": "They preferred the .............. counter because it was quicker than a full-service restaurant.",
+    "code": "",
+    "language": "",
+    "options": ["quick-service", "fine-dining", "elaborate", "ceremonial"],
+    "correctAnswer": 0,
+    "explanation": "A quick-service counter provides food faster than a full-service restaurant."
+  },
+  {
+    "id": 39,
+    "question": "Preparing for interviews can be extremely .............. if you don't plan ahead.",
+    "code": "",
+    "language": "",
+    "options": ["joyful", "trivial", "stressful", "trivializing"],
+    "correctAnswer": 2,
+    "explanation": "Lack of preparation often makes interviews stressful."
+  },
+  {
+    "id": 40,
+    "question": "These results will .............. whether the theory is correct.",
+    "code": "",
+    "language": "",
+    "options": ["obscure", "prove", "puzzle", "conceal"],
+    "correctAnswer": 1,
+    "explanation": "'Prove' means show that something is true."
+  },
+  {
+    "id": 41,
+    "question": "That antique bracelet turned out to be very ..............",
+    "code": "",
+    "language": "",
+    "options": ["valuable", "worthless", "trivial", "valueless"],
+    "correctAnswer": 0,
+    "explanation": "Antique items are often valuable."
+  },
+  {
+    "id": 42,
+    "question": "The company will .............. its new product next month during the live event.",
+    "code": "",
+    "language": "",
+    "options": ["conceal", "avoid", "delay", "announce"],
+    "correctAnswer": 3,
+    "explanation": "Companies announce new products during events."
+  },
+  {
+    "id": 43,
+    "question": "The airport announced a two-hour delay for our flight due to air traffic control ..............",
+    "code": "",
+    "language": "",
+    "options": ["paperwork", "issues", "celebrations", "promotions"],
+    "correctAnswer": 1,
+    "explanation": "'Air traffic control issues' is a common reason for flight delays."
+  },
+  {
+    "id": 44,
+    "question": "She spent the afternoon working .............. and finished the project early.",
+    "code": "",
+    "language": "",
+    "options": ["productively", "lazily", "idly", "reluctantly"],
+    "correctAnswer": 0,
+    "explanation": "Working productively helps complete tasks early."
+  },
+  {
+    "id": 45,
+    "question": "He bought a few local .............. to remind him of the trip.",
+    "code": "",
+    "language": "",
+    "options": ["documents", "invoices", "guarantees", "souvenirs"],
+    "correctAnswer": 3,
+    "explanation": "Souvenirs are items bought to remember a trip."
+  },
+  {
+    "id": 46,
+    "question": "We will .............. you to the connecting train after customs.",
+    "code": "",
+    "language": "",
+    "options": ["transfer", "abandon", "detain", "postpone"],
+    "correctAnswer": 0,
+    "explanation": "'Transfer' means move someone from one service or route to another."
+  },
+  {
+    "id": 47,
+    "question": "Please keep your passport and other .............. in a secure folder.",
+    "code": "",
+    "language": "",
+    "options": ["diaries", "signatures", "documents", "references"],
+    "correctAnswer": 2,
+    "explanation": "Passports are kept with other travel documents."
+  },
+  {
+    "id": 48,
+    "question": "Passenger .............. is the airline's top priority.",
+    "code": "",
+    "language": "",
+    "options": ["safety", "discomfort", "promotion", "prestige"],
+    "correctAnswer": 0,
+    "explanation": "Airlines always state that passenger safety is their highest priority."
+  },
+  {
+    "id": 49,
+    "question": "Because of heavy rain, the performance was ..............",
+    "code": "",
+    "language": "",
+    "options": ["commemorated", "started", "inaugurated", "delayed"],
+    "correctAnswer": 3,
+    "explanation": "Heavy rain often causes events to be delayed."
+  },
+  {
+    "id": 50,
+    "question": "Airport .............. directed us to the correct gate.",
+    "code": "",
+    "language": "",
+    "options": ["exclusion", "ignorance", "control", "cessation"],
+    "correctAnswer": 2,
+    "explanation": "'Airport control' is the only option that logically fits the context of directing passengers."
+  },{
+    "id": 51,
+    "question": "Please approach the nearest ................ to check in for oversized items.",
+    "code": "",
+    "language": "",
+    "options": ["counter", "backyard", "ceiling", "wardrobe"],
+    "correctAnswer": 0,
+    "explanation": "'Counter' is the correct word. At airports, you approach the check-in counter for oversized items."
+  },
+  {
+    "id": 52,
+    "question": "Our ................ for this holiday is Lisbon – everyone’s excited.",
+    "code": "",
+    "language": "",
+    "options": ["imitation", "direction", "origin", "destination"],
+    "correctAnswer": 3,
+    "explanation": "'Destination' is the correct word. Lisbon is the place they are traveling to."
+  },
+  {
+    "id": 53,
+    "question": "If you want to ................ the plane, arrive at the gate early.",
+    "code": "",
+    "language": "",
+    "options": ["catch", "avoid", "delay", "mislead"],
+    "correctAnswer": 0,
+    "explanation": "'Catch' is the correct word. You catch a plane/flight by arriving on time."
+  },
+  {
+    "id": 54,
+    "question": "If you arrive after the gate closes, you might ................ the flight.",
+    "code": "",
+    "language": "",
+    "options": ["miss", "welcome", "enjoy", "secure"],
+    "correctAnswer": 0,
+    "explanation": "'Miss' is the correct word. Arriving late means you miss the flight."
+  },
+  {
+    "id": 55,
+    "question": "We used public ................ to travel from the airport to the city centre.",
+    "code": "",
+    "language": "",
+    "options": ["taxis", "transportation", "motorcycles", "bicycles"],
+    "correctAnswer": 1,
+    "explanation": "'Transportation' is the correct word. 'Public transportation' is the general term."
+  },
+  {
+    "id": 56,
+    "question": "Could we ................ seats so I can sit next to my colleague?",
+    "code": "",
+    "language": "",
+    "options": ["vandalize", "ignore", "conceal", "swap"],
+    "correctAnswer": 3,
+    "explanation": "'Swap' is the correct word. It means to exchange seats."
+  },
+  {
+    "id": 57,
+    "question": "A ................ is a document allowing you to enter the plane.",
+    "code": "",
+    "language": "",
+    "options": ["ticket", "passport", "boarding pass", "license"],
+    "correctAnswer": 2,
+    "explanation": "'Boarding pass' is the specific document needed to board the plane."
+  },
+  {
+    "id": 58,
+    "question": "The building where passengers arrive, depart, or transfer flights is called a / an ................",
+    "code": "",
+    "language": "",
+    "options": ["office", "terminal", "territory", "border"],
+    "correctAnswer": 1,
+    "explanation": "'Terminal' is the correct term for an airport building."
+  },
+  {
+    "id": 59,
+    "question": "A security ................ is where your bags are examined for safety.",
+    "code": "",
+    "language": "",
+    "options": ["check", "check in", "check out", "checkpoint"],
+    "correctAnswer": 3,
+    "explanation": "'Checkpoint' is the correct word for the security area."
+  },
+  {
+    "id": 60,
+    "question": "Yoga helps people become less ................ even in difficult situations.",
+    "code": "",
+    "language": "",
+    "options": ["stressful", "stress", "stressing", "stressed"],
+    "correctAnswer": 3,
+    "explanation": "'Stressed' is the correct adjective. People become less stressed."
+  },
+  {
+    "id": 61,
+    "question": "She was really ................ about her new job; she couldn’t stop talking about it.",
+    "code": "",
+    "language": "",
+    "options": ["thrilling", "excited", "amazed", "proud"],
+    "correctAnswer": 1,
+    "explanation": "'Excited' is the most natural adjective to describe her feeling."
+  },
+  {
+    "id": 62,
+    "question": "Try not to get ................ when things don’t go as planned.",
+    "code": "",
+    "language": "",
+    "options": ["frustrated", "better", "satisfied", "embarrassed"],
+    "correctAnswer": 0,
+    "explanation": "'Frustrated' is the correct word in this context."
+  },
+  {
+    "id": 63,
+    "question": "You should ................ confident before giving your presentation.",
+    "code": "",
+    "language": "",
+    "options": ["full", "fill", "fall", "feel"],
+    "correctAnswer": 3,
+    "explanation": "'Feel' is correct — 'You should feel confident'."
+  },
+  {
+    "id": 64,
+    "question": "We need to check ................ at least two hours before the flight.",
+    "code": "",
+    "language": "",
+    "options": ["on", "at", "in", "up"],
+    "correctAnswer": 2,
+    "explanation": "'Check in' is the standard phrasal verb used at airports."
+  },
+  {
+    "id": 65,
+    "question": "Don’t forget to throw your old papers ................ before the guests arrive.",
+    "code": "",
+    "language": "",
+    "options": ["up", "away", "in", "on"],
+    "correctAnswer": 1,
+    "explanation": "'Throw away' means to dispose of something."
+  },
+  {
+    "id": 66,
+    "question": "The city was ................ with tourists during the summer.",
+    "code": "",
+    "language": "",
+    "options": ["booked", "picked", "backed", "packed"],
+    "correctAnswer": 3,
+    "explanation": "'Packed' means full of people (packed with tourists)."
+  },
+  {
+    "id": 67,
+    "question": "We had to wait ................ line for nearly an hour to buy tickets.",
+    "code": "",
+    "language": "",
+    "options": ["out", "of", "in", "on"],
+    "correctAnswer": 2,
+    "explanation": "'In line' is the correct preposition (American English)."
+  },
+  {
+    "id": 68,
+    "question": "Try not to get ................ if you make a small mistake.",
+    "code": "",
+    "language": "",
+    "options": ["delighted", "exhausted", "upset", "tired"],
+    "correctAnswer": 2,
+    "explanation": "'Upset' is the most appropriate emotional response to a small mistake."
+  },{
+    "id": 69,
+    "question": "He knew he was .............. after forgetting his boss's birthday.",
+    "code": "",
+    "language": "",
+    "options": [
+      "in safety",
+      "in hot water",
+      "on time",
+      "at peace"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'In hot water' is an idiom meaning to be in trouble or a difficult situation, which fits the context of forgetting the boss's birthday."
+  },
+  {
+    "id": 70,
+    "question": "When she heard the bad news, her heart ..............",
+    "code": "",
+    "language": "",
+    "options": [
+      "sank",
+      "dropped",
+      "fell",
+      "crashed"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Her heart sank' is a fixed idiom meaning she felt sudden sadness or disappointment."
+  },
+  {
+    "id": 71,
+    "question": "You can't always control things; sometimes you just have to .............. with the flow.",
+    "code": "",
+    "language": "",
+    "options": [
+      "resist",
+      "struggle",
+      "change",
+      "go"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Go with the flow' is a fixed idiom meaning to accept things as they are and not try to fight against them."
+  },
+  {
+    "id": 72,
+    "question": "Please .............. me on any changes as soon as you have new information.",
+    "code": "",
+    "language": "",
+    "options": [
+      "tell",
+      "warn",
+      "update",
+      "remind"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Update' fits best here — 'update me on changes' means to inform someone of the latest developments."
+  },
+  {
+    "id": 73,
+    "question": "During lectures, it's helpful to .............. quick notes on the main ideas.",
+    "code": "",
+    "language": "",
+    "options": [
+      "do",
+      "draw",
+      "take",
+      "delete"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Take notes' is the correct collocation in English when referring to writing down information during a lecture."
+  },
+  {
+    "id": 74,
+    "question": "Could you be more .............. about what kind of hotel you're looking for?",
+    "code": "",
+    "language": "",
+    "options": [
+      "specific",
+      "detailed",
+      "general",
+      "common"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Specific' means clearly defined or particular, which is the right word when asking someone to narrow down their preferences."
+  },
+  {
+    "id": 75,
+    "question": "She was deeply .............. when her best friend forgot her birthday.",
+    "code": "",
+    "language": "",
+    "options": [
+      "amazed",
+      "delighted",
+      "cheerful",
+      "disappointed"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Disappointed' means feeling let down or sad due to unmet expectations, which suits the context of a friend forgetting a birthday."
+  },
+  {
+    "id": 76,
+    "question": "When the smoke alarm went .............., everyone quickly left the building.",
+    "code": "",
+    "language": "",
+    "options": [
+      "off",
+      "on",
+      "over",
+      "by"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Go off' is the correct phrasal verb for an alarm that activates or starts ringing."
+  },
+  {
+    "id": 77,
+    "question": "The .............. helped us choose the best local places to eat and visit.",
+    "code": "",
+    "language": "",
+    "options": [
+      "instructor",
+      "presenter",
+      "travel guide",
+      "interviewer"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A 'travel guide' is a person or book that provides information about local places, food, and sights for tourists."
+  },
+  {
+    "id": 78,
+    "question": "Please keep your .............. near you at all times during the trip.",
+    "code": "",
+    "language": "",
+    "options": [
+      "machines",
+      "luggage",
+      "equipment",
+      "tools"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Luggage' refers to bags and suitcases used when travelling, which is the most appropriate word in a travel context."
+  },
+  {
+    "id": 79,
+    "question": "Good visuals can .............. understanding in online lessons.",
+    "code": "",
+    "language": "",
+    "options": [
+      "delay",
+      "disable",
+      "decrease",
+      "facilitate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Facilitate' means to make something easier or help it happen, which is what good visuals do to understanding."
+  },
+  {
+    "id": 80,
+    "question": "All travellers must follow the airport's safety .............. carefully.",
+    "code": "",
+    "language": "",
+    "options": [
+      "lines",
+      "orders",
+      "procedures",
+      "command"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Procedures' refers to established official steps or rules to follow, which is the correct term for airport safety regulations."
+  },
+  {
+    "id": 81,
+    "question": "Careful .............. of the locals taught her more than any book could.",
+    "code": "",
+    "language": "",
+    "options": [
+      "vision",
+      "observation",
+      "inspection",
+      "examination"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Observation' means watching carefully to learn from what you see, which fits the idea of learning about locals through watching them."
+  },
+  {
+    "id": 82,
+    "question": "Why don't you come .............. this evening? We can watch a movie together.",
+    "code": "",
+    "language": "",
+    "options": [
+      "down",
+      "up",
+      "over",
+      "away"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Come over' is a phrasal verb meaning to visit someone at their home, which is the correct expression here."
+  },
+  {
+    "id": 83,
+    "question": "Something must have gone .............. with the software; it keeps crashing.",
+    "code": "",
+    "language": "",
+    "options": [
+      "wrong",
+      "missing",
+      "bad",
+      "lost"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Gone wrong' is the correct phrasal expression meaning something has failed or stopped working properly."
+  },
+  {
+    "id": 84,
+    "question": "Everyone left the station in a .............., trying to catch the last train.",
+    "code": "",
+    "language": "",
+    "options": [
+      "silence",
+      "trouble",
+      "line",
+      "rush"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'In a rush' means in a hurry, which perfectly describes people frantically trying to catch the last train."
+  },
+  {
+    "id": 85,
+    "question": "Someone tried to .............. my phone while I was on the bus.",
+    "code": "",
+    "language": "",
+    "options": [
+      "borrow",
+      "rob",
+      "lend",
+      "steal"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Steal' means to take someone's property without permission. You steal a phone (an object), while 'rob' is used for stealing from a person or place (e.g., rob a bank)."
+  },
+  {
+    "id": 86,
+    "question": "All the .............. at the hotel were friendly and helpful.",
+    "code": "",
+    "language": "",
+    "options": [
+      "passengers",
+      "crew",
+      "visitors",
+      "staff"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Staff' refers to the employees working at a place such as a hotel, which is the correct term here."
+  },{
+    "id": 87,
+    "question": "The ship's .............. checked every safety device before leaving port.",
+    "code": "",
+    "language": "",
+    "options": [
+      "workers",
+      "group",
+      "crew",
+      "staff"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Crew' specifically refers to the group of people who work on a ship, aircraft, or other vessel — the most precise and correct term here."
+  },
+  {
+    "id": 88,
+    "question": "Learning to .............. stress can improve your mental health.",
+    "code": "",
+    "language": "",
+    "options": [
+      "manage",
+      "neglect",
+      "ignore",
+      "deal"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Manage stress' is the correct collocation in English, meaning to control or handle stress effectively."
+  },
+  {
+    "id": 89,
+    "question": "Before you travel, make sure you have a complete .............. of things to pack.",
+    "code": "",
+    "language": "",
+    "options": [
+      "timetable",
+      "checklist",
+      "instruction",
+      "notebook"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A 'checklist' is a list of items to be confirmed or packed, which is exactly what you make before travelling."
+  },
+  {
+    "id": 90,
+    "question": "The streets were 'bustling' with people. A synonym of 'bustling' is ..............",
+    "code": "",
+    "language": "",
+    "options": [
+      "packed",
+      "silent",
+      "deserted",
+      "empty"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Bustling' means full of activity and movement, so 'packed' (crowded and full) is the closest synonym."
+  },
+  {
+    "id": 91,
+    "question": "He 'struck up' a conversation with his friend. A synonym of 'struck up' is ..............",
+    "code": "",
+    "language": "",
+    "options": [
+      "started",
+      "ignored",
+      "avoided",
+      "finished"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Struck up' means to begin or initiate something (like a conversation), so 'started' is the correct synonym."
+  }
+]

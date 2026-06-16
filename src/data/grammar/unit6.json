@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "question": "If you mix red and blue, you ......... purple.",
+    "code": "",
+    "language": "",
+    "options": ["get", "will get", "would get", "have gotten"],
+    "correctAnswer": 0,
+    "explanation": "Zero Conditional uses Present Simple in both clauses for facts and universal truths."
+  },
+  {
+    "id": 2,
+    "question": "If I win the lottery, I ......... a new house.",
+    "code": "",
+    "language": "",
+    "options": ["will buy", "would buy", "buy", "have bought"],
+    "correctAnswer": 0,
+    "explanation": "First Conditional uses 'if + Present Simple' and 'will + infinitive' for possible future events."
+  },
+  {
+    "id": 3,
+    "question": "If I were you, I ......... that job. It's a great opportunity.",
+    "code": "",
+    "language": "",
+    "options": ["take", "will take", "would take", "took"],
+    "correctAnswer": 2,
+    "explanation": "Second Conditional uses 'if + Past Simple' and 'would + infinitive' for unlikely or imaginary situations."
+  },
+  {
+    "id": 4,
+    "question": "If water reaches 100 degrees Celsius, it ......... .",
+    "code": "",
+    "language": "",
+    "options": ["boils", "will boil", "would boil", "boiled"],
+    "correctAnswer": 0,
+    "explanation": "Zero Conditional for scientific facts uses Present Simple throughout."
+  },
+  {
+    "id": 5,
+    "question": "If she studies hard, she ......... the exam next month.",
+    "code": "",
+    "language": "",
+    "options": ["would pass", "passes", "will pass", "passed"],
+    "correctAnswer": 2,
+    "explanation": "First Conditional with future probability - Present Simple + will."
+  },
+  {
+    "id": 6,
+    "question": "If I had known the truth, I ......... believed him.",
+    "code": "",
+    "language": "",
+    "options": ["would have", "would", "will have", "had"],
+    "correctAnswer": 0,
+    "explanation": "Third Conditional uses 'if + Past Perfect' and 'would have + past participle' for impossible past situations."
+  },
+  {
+    "id": 7,
+    "question": "If I was fluent in Mandarin, I ......... for that job in Beijing.",
+    "code": "",
+    "language": "",
+    "options": ["apply", "would apply", "will apply", "have applied"],
+    "correctAnswer": 1,
+    "explanation": "Second Conditional for present unreal situations - were/was + would."
+  },
+  {
+    "id": 8,
+    "question": "If you don't water the plants, they ......... .",
+    "code": "",
+    "language": "",
+    "options": ["die", "will die", "would die", "dying"],
+    "correctAnswer": 1,
+    "explanation": "First Conditional with negative condition - Present Simple + will."
+  },
+  {
+    "id": 9,
+    "question": "If the weather is nice tomorrow, we ......... a picnic.",
+    "code": "",
+    "language": "",
+    "options": ["have", "will have", "would have", "had"],
+    "correctAnswer": 1,
+    "explanation": "First Conditional for likely future event - Present Simple + will."
+  },
+  {
+    "id": 10,
+    "question": "Unless you concentrate, you ......... that mistake.",
+    "code": "",
+    "language": "",
+    "options": ["make", "will make", "would make", "making"],
+    "correctAnswer": 1,
+    "explanation": "Negative condition (unless = if not) - First Conditional structure with will."
+  }
+]

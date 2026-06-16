@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "question": "I think it ......... tomorrow. The forecast said it ......... sunny.",
+    "code": "",
+    "language": "",
+    "options": ["will rain / is going to be", "is going to rain / will be", "will rain / will be", "is going to rain / is being"],
+    "correctAnswer": 0,
+    "explanation": "'will rain' for a prediction, 'is going to be' for a prediction based on the forecast."
+  },
+  {
+    "id": 2,
+    "question": "Look at the clouds! It ......... to rain. Take an umbrella!",
+    "code": "",
+    "language": "",
+    "options": ["will", "is going", "goes", "shall"],
+    "correctAnswer": 1,
+    "explanation": "'is going to' is used for imminent future events visible in present circumstances."
+  },
+  {
+    "id": 3,
+    "question": "The meeting ......... at 3 PM. I ......... lunch by then.",
+    "code": "",
+    "language": "",
+    "options": ["will start / finish", "starts / will finish", "will start / will have finished", "starts / have finished"],
+    "correctAnswer": 1,
+    "explanation": "Present Simple for scheduled events, Future Perfect for completion before another future event."
+  },
+  {
+    "id": 4,
+    "question": "Wait, I ......... you ......... that package.",
+    "code": "",
+    "language": "",
+    "options": ["will / help to carry", "am going / to help carry", "will help / to carry", "am going to help / carry"],
+    "correctAnswer": 3,
+    "explanation": "'am going to help' expresses a willingness/decision to help in the future."
+  },
+  {
+    "id": 5,
+    "question": "I ......... at the conference next month. I ......... my presentation.",
+    "code": "",
+    "language": "",
+    "options": ["will be / will give", "am going to be / am going to give", "will be / am giving", "am / will give"],
+    "correctAnswer": 1,
+    "explanation": "'Going to' for planned future events, especially those already arranged."
+  },
+  {
+    "id": 6,
+    "question": "By next year, we ......... this project for five years.",
+    "code": "",
+    "language": "",
+    "options": ["will be working", "will have been working", "are working", "will work"],
+    "correctAnswer": 1,
+    "explanation": "Future Perfect Continuous for duration up to a point in the future."
+  },
+  {
+    "id": 7,
+    "question": "The train ......... in 10 minutes. You better hurry!",
+    "code": "",
+    "language": "",
+    "options": ["leaves", "is leaving", "will leave", "is going to leave"],
+    "correctAnswer": 0,
+    "explanation": "Present Simple for scheduled timetables, even when talking about future."
+  },
+  {
+    "id": 8,
+    "question": "I ......... you a message when I ......... at the airport.",
+    "code": "",
+    "language": "",
+    "options": ["send / arrive", "will send / arrive", "will send / will arrive", "am sending / am arriving"],
+    "correctAnswer": 1,
+    "explanation": "Future Simple with Present Simple in time clause (when I arrive)."
+  },
+  {
+    "id": 9,
+    "question": "I've decided. I ......... to the gym tomorrow morning.",
+    "code": "",
+    "language": "",
+    "options": ["will go", "go", "am going", "shall go"],
+    "correctAnswer": 2,
+    "explanation": "'am going' indicates a decision or plan already made."
+  },
+  {
+    "id": 10,
+    "question": "Unless you study hard, you ......... the exam.",
+    "code": "",
+    "language": "",
+    "options": ["won't pass", "are not passing", "don't pass", "will not be passing"],
+    "correctAnswer": 0,
+    "explanation": "Future Simple in conditional clause without 'if' (unless)."
+  }
+]

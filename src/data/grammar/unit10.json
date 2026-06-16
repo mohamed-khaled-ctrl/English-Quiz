@@ -1,0 +1,1122 @@
+[
+  {
+    "id": 81,
+    "question": "The company, .............. my uncle works for, is based in Aswan.",
+    "code": "",
+    "language": "",
+    "options": ["who", "where", "whose", "which"],
+    "correctAnswer": 3,
+    "explanation": "'Which' refers to the company."
+  },
+  {
+    "id": 82,
+    "question": "Oliver Twist, .............. we read last year, is an interesting book.",
+    "code": "",
+    "language": "",
+    "options": ["who", "which", "whom", "when"],
+    "correctAnswer": 1,
+    "explanation": "'Which' refers to a book."
+  },
+  {
+    "id": 83,
+    "question": "You must revise the composition .............. you wrote yesterday; it's full of mistakes.",
+    "code": "",
+    "language": "",
+    "options": ["who", "what", "when", "that"],
+    "correctAnswer": 3,
+    "explanation": "'That' is the correct relative pronoun for things."
+  },
+  {
+    "id": 84,
+    "question": "My friend Fahmy, with .............. I shared a flat, owns a car.",
+    "code": "",
+    "language": "",
+    "options": ["that", "whose", "which", "whom"],
+    "correctAnswer": 3,
+    "explanation": "After a preposition, use 'whom' for people."
+  },
+  {
+    "id": 85,
+    "question": "Luxor is a city .............. is famous across the world.",
+    "code": "",
+    "language": "",
+    "options": ["which", "where", "whose", "what"],
+    "correctAnswer": 0,
+    "explanation": "'Which' refers to the city."
+  },
+  {
+    "id": 86,
+    "question": "Seif's house, .............. had consumed all his savings, left him with little money.",
+    "code": "",
+    "language": "",
+    "options": ["which", "who", "where", "in which"],
+    "correctAnswer": 0,
+    "explanation": "'Which' refers to the whole idea of the house."
+  },
+  {
+    "id": 87,
+    "question": "Ten o'clock is the time .............. I go to bed at.",
+    "code": "",
+    "language": "",
+    "options": ["when", "where", "which", "whom"],
+    "correctAnswer": 0,
+    "explanation": "'When' is used for times."
+  },
+  {
+    "id": 88,
+    "question": "Mr Ahmed, .............. is a sales manager, lives next door to us.",
+    "code": "",
+    "language": "",
+    "options": ["that", "which", "whose", "who"],
+    "correctAnswer": 3,
+    "explanation": "'Who' refers to a person."
+  },
+  {
+    "id": 89,
+    "question": "Sham el-Nessim is a day .............. marks the beginning of spring.",
+    "code": "",
+    "language": "",
+    "options": ["which", "whose", "whom", "who"],
+    "correctAnswer": 0,
+    "explanation": "'Which' refers to the day."
+  },
+  {
+    "id": 90,
+    "question": "My father always donates and helps charities and poor people, .............. is kind of him.",
+    "code": "",
+    "language": "",
+    "options": ["which", "that", "who", "whom"],
+    "correctAnswer": 0,
+    "explanation": "'Which' refers to the whole previous clause."
+  },
+  {
+    "id": 91,
+    "question": "Name the actor .............. plays Salah El Deen.",
+    "code": "",
+    "language": "",
+    "options": ["which", "who", "whom", "whose"],
+    "correctAnswer": 1,
+    "explanation": "'Who' is the subject relative pronoun for people."
+  },
+  {
+    "id": 92,
+    "question": "Can you please repeat the name of the medicine .............. you just took?",
+    "code": "",
+    "language": "",
+    "options": ["where", "in which", "who", "that"],
+    "correctAnswer": 3,
+    "explanation": "'That' correctly refers to the medicine."
+  },
+  {
+    "id": 93,
+    "question": "Aya, .............. lives on my street, said there was a problem with the water.",
+    "code": "",
+    "language": "",
+    "options": ["whom", "that", "who", "whose"],
+    "correctAnswer": 2,
+    "explanation": "'Who' is used for a person performing the action."
+  },
+  {
+    "id": 94,
+    "question": "I have been reading about famous women, .............. I have found interesting.",
+    "code": "",
+    "language": "",
+    "options": ["which", "what", "whose", "when"],
+    "correctAnswer": 0,
+    "explanation": "'Which' refers to the preceding idea."
+  },
+  {
+    "id": 95,
+    "question": "This is the factory in .............. I work.",
+    "code": "",
+    "language": "",
+    "options": ["that", "where", "which", "when"],
+    "correctAnswer": 2,
+    "explanation": "The correct structure is 'in which I work'."
+  },
+  {
+    "id": 96,
+    "question": "I played a game of tennis with my brother, .............. made me tired.",
+    "code": "",
+    "language": "",
+    "options": ["who", "that's", "which", "at which"],
+    "correctAnswer": 2,
+    "explanation": "'Which' refers to the whole preceding clause."
+  },{
+    "id": 97,
+    "question": "The police arrested the thief about .......... you told me yesterday.",
+    "code": "",
+    "language": "English",
+    "options": ["whose", "that", "whom", "who"],
+    "correctAnswer": 2,
+    "explanation": "'Whom' is used after the preposition 'about' to refer to a person."
+  },
+  {
+    "id": 98,
+    "question": "Ahmed visited a water village .......... had canals instead of streets.",
+    "code": "",
+    "language": "English",
+    "options": ["where", "which", "when", "whose"],
+    "correctAnswer": 1,
+    "explanation": "'Which' refers to the village and acts as the subject of 'had'."
+  },
+  {
+    "id": 99,
+    "question": "In 1983, Graham Green travelled to Mexico, .......... is where I met him.",
+    "code": "",
+    "language": "English",
+    "options": ["what", "where", "when", "which"],
+    "correctAnswer": 3,
+    "explanation": "'Which' refers to the whole preceding clause."
+  },
+  {
+    "id": 100,
+    "question": "The person, from .......... I bought the camera, moved to Cairo.",
+    "code": "",
+    "language": "English",
+    "options": ["whose", "who", "that", "whom"],
+    "correctAnswer": 3,
+    "explanation": "'Whom' follows the preposition 'from'."
+  },
+  {
+    "id": 101,
+    "question": "I don't know with .......... speak about the loan.",
+    "code": "",
+    "language": "English",
+    "options": ["what I should", "who should I", "whom I should", "whom should I"],
+    "correctAnswer": 2,
+    "explanation": "After a preposition, 'whom I should' is the correct structure."
+  },
+  {
+    "id": 102,
+    "question": "The exam paper .......... the least mistakes will get the best mark.",
+    "code": "",
+    "language": "English",
+    "options": ["whose", "with", "which", "that"],
+    "correctAnswer": 0,
+    "explanation": "'Whose' shows possession: the exam paper whose mistakes are the fewest."
+  },
+  {
+    "id": 103,
+    "question": "My mum admired the car ..........",
+    "code": "",
+    "language": "English",
+    "options": ["I bought", "that I bought it", "which I bought for", "I bought it"],
+    "correctAnswer": 0,
+    "explanation": "The relative pronoun can be omitted: 'the car I bought'."
+  },
+  {
+    "id": 104,
+    "question": "The man, .......... car was stolen, called the police.",
+    "code": "",
+    "language": "English",
+    "options": ["who", "whom", "whose", "from whom"],
+    "correctAnswer": 2,
+    "explanation": "'Whose' indicates possession of the car."
+  },
+  {
+    "id": 105,
+    "question": "I like the manager .......... kind and co-operative.",
+    "code": "",
+    "language": "English",
+    "options": ["who", "who's", "whose", "that"],
+    "correctAnswer": 1,
+    "explanation": "'Who's' = 'who is', giving 'the manager who is kind and co-operative'."
+  },
+  {
+    "id": 106,
+    "question": "These are the two men .......... helped us solve the problem.",
+    "code": "",
+    "language": "English",
+    "options": ["whom", "which", "who've", "who's"],
+    "correctAnswer": 2,
+    "explanation": "'Who've' means 'who have' and correctly refers to people."
+  },
+  {
+    "id": 107,
+    "question": "My pen friend, .......... from America, loves Mohamed Salah very much.",
+    "code": "",
+    "language": "English",
+    "options": ["who", "whom", "whose", "who's"],
+    "correctAnswer": 3,
+    "explanation": "'Who's' = 'who is from America'."
+  },
+  {
+    "id": 108,
+    "question": "I like the worker .......... painting my flat now.",
+    "code": "",
+    "language": "English",
+    "options": ["who's", "whom", "who", "whose"],
+    "correctAnswer": 0,
+    "explanation": "'Who's' = 'who is painting my flat now'."
+  },
+  {
+    "id": 109,
+    "question": "I called my friend .......... flat was stolen yesterday.",
+    "code": "",
+    "language": "English",
+    "options": ["who", "whom", "which", "whose"],
+    "correctAnswer": 3,
+    "explanation": "'Whose' shows possession of the flat."
+  },
+  {
+    "id": 110,
+    "question": "We'll give a prize to the company .......... exports are good.",
+    "code": "",
+    "language": "English",
+    "options": ["which", "who's", "whose", "who"],
+    "correctAnswer": 2,
+    "explanation": "'Whose' indicates possession: the company's exports."
+  },
+  {
+    "id": 111,
+    "question": "The first of October is the day .......... I was born.",
+    "code": "",
+    "language": "English",
+    "options": ["which", "when", "that", "whom"],
+    "correctAnswer": 1,
+    "explanation": "'When' is used for time expressions."
+  },
+  {
+    "id": 112,
+    "question": "Please, tell me .......... happened to you in the accident.",
+    "code": "",
+    "language": "English",
+    "options": ["what", "which", "why", "whose"],
+    "correctAnswer": 0,
+    "explanation": "'What happened' is the correct question clause."
+  },
+  {
+    "id": 113,
+    "question": "I went to the grocer's .......... I bought what I need.",
+    "code": "",
+    "language": "English",
+    "options": ["when", "what", "which", "where"],
+    "correctAnswer": 3,
+    "explanation": "'Where' refers to the place (the grocer's)."
+  },
+  {
+    "id": 114,
+    "question": "I don't know the proper time .......... I can meet the manager; he is always busy.",
+    "code": "",
+    "language": "English",
+    "options": ["which", "that", "when", "where"],
+    "correctAnswer": 2,
+    "explanation": "'When' refers to time."
+  },{
+    "id": 115,
+    "question": "I don't believe ......... she says; it isn't reasonable.",
+    "code": "",
+    "language": "",
+    "options": ["which", "that", "whom", "what"],
+    "correctAnswer": 1,
+    "explanation": "'that' is the correct relative pronoun here for the object clause."
+  },
+  {
+    "id": 116,
+    "question": "Most of the plays ......... by Shakespeare were translated into different languages.",
+    "code": "",
+    "language": "",
+    "options": ["which written", "were written", "writing", "written"],
+    "correctAnswer": 3,
+    "explanation": "'written' is the correct past participle form in this reduced relative clause."
+  },
+  {
+    "id": 117,
+    "question": "Belal is pleased with his new mobile ......... last week.",
+    "code": "",
+    "language": "",
+    "options": ["which bought", "he bought", "which buys", "who bought"],
+    "correctAnswer": 1,
+    "explanation": "'he bought' fits as it completes the sentence with the subject performing the action."
+  },
+  {
+    "id": 118,
+    "question": "Trees ......... in rainforests can reach a height more than 30 metres.",
+    "code": "",
+    "language": "",
+    "options": ["grows", "grown", "are grown", "grew"],
+    "correctAnswer": 1,
+    "explanation": "'grown' is the past participle used in the reduced relative clause."
+  },
+  {
+    "id": 119,
+    "question": "All my friends like the food ......... in this restaurant.",
+    "code": "",
+    "language": "",
+    "options": ["served", "is served", "which it is served", "serves"],
+    "correctAnswer": 0,
+    "explanation": "'served' is the reduced passive form in the relative clause."
+  },
+  {
+    "id": 120,
+    "question": "The flat ......... the sea costs much.",
+    "code": "",
+    "language": "",
+    "options": ["that overlook", "which overlook", "overlooks", "overlooking"],
+    "correctAnswer": 3,
+    "explanation": "'overlooking' is the present participle describing the flat."
+  },
+  {
+    "id": 121,
+    "question": "Those ......... in glass houses shouldn't throw stones.",
+    "code": "",
+    "language": "",
+    "options": ["who live", "are living", "living", "a&c"],
+    "correctAnswer": 3,
+    "explanation": "Both 'who live' and 'living' can work, but 'a&c' indicates the options."
+  },
+  {
+    "id": 122,
+    "question": "Several children ......... with disabilities suffer from paralysis.",
+    "code": "",
+    "language": "",
+    "options": ["were born", "are born", "born", "was born"],
+    "correctAnswer": 2,
+    "explanation": "'born' is the past participle in the reduced relative clause."
+  },
+  {
+    "id": 123,
+    "question": "The road ......... the two villages is very narrow!",
+    "code": "",
+    "language": "",
+    "options": ["join", "joining", "which is joined", "who is joining"],
+    "correctAnswer": 1,
+    "explanation": "'joining' is the present participle describing the road."
+  },
+  {
+    "id": 124,
+    "question": "People ......... other opinions are more decent than others.",
+    "code": "",
+    "language": "",
+    "options": ["respecting", "who respects", "that respects", "are respecting"],
+    "correctAnswer": 0,
+    "explanation": "'respecting' fits as a reduced relative clause."
+  },
+  {
+    "id": 125,
+    "question": "The boy ......... in Cairo was killed and became one of the victims.",
+    "code": "",
+    "language": "",
+    "options": ["who attacked", "attacked", "attacking", "which was attacked"],
+    "correctAnswer": 1,
+    "explanation": "'attacked' is the past participle in the passive sense."
+  },
+  {
+    "id": 126,
+    "question": "He lost the book ......... him last week.",
+    "code": "",
+    "language": "",
+    "options": ["which lent", "which I lent it", "who lent", "I lent"],
+    "correctAnswer": 3,
+    "explanation": "'I lent' completes the sentence correctly."
+  },
+  {
+    "id": 127,
+    "question": "Many goods ......... all over the world are made in China.",
+    "code": "",
+    "language": "",
+    "options": ["which is sold", "which sold", "selling", "sold"],
+    "correctAnswer": 3,
+    "explanation": "'sold' is the correct past participle."
+  },
+  {
+    "id": 128,
+    "question": "Here's the e.mail ......... to me from the bank. I've been accepted for the job.",
+    "code": "",
+    "language": "",
+    "options": ["was sent", "had sent", "sent", "which sent"],
+    "correctAnswer": 2,
+    "explanation": "'sent' is the reduced form of the relative clause."
+  },
+  {
+    "id": 129,
+    "question": "I read an article ......... the life of a famous woman is described.",
+    "code": "",
+    "language": "",
+    "options": ["in that", "whose", "in where", "in which"],
+    "correctAnswer": 3,
+    "explanation": "'in which' is the correct relative pronoun for location in the article."
+  },
+  {
+    "id": 130,
+    "question": "These are the farms ......... we grow corn.",
+    "code": "",
+    "language": "",
+    "options": ["in which", "on which", "for which", "at which"],
+    "correctAnswer": 0,
+    "explanation": "'in which' refers to the farms where corn is grown."
+  },
+  {
+    "id": 131,
+    "question": "He is the professor ......... many students usually seek advice.",
+    "code": "",
+    "language": "",
+    "options": ["whom", "from whom", "to whom", "about who"],
+    "correctAnswer": 1,
+    "explanation": "'from whom' is correct for seeking advice from the professor."
+  },
+  {
+    "id": 132,
+    "question": "Is the age ......... you can vote.",
+    "code": "",
+    "language": "",
+    "options": ["in which", "with which", "at which", "by which"],
+    "correctAnswer": 2,
+    "explanation": "'at which' is used for age milestones."
+  },
+  {
+    "id": 133,
+    "question": "I admire the teacher ......... I borrowed this wonderful book.",
+    "code": "",
+    "language": "",
+    "options": ["who", "from whom", "whom", "from whom"],
+    "correctAnswer": 3,
+    "explanation": "'from whom' is the correct preposition + relative pronoun."
+  },
+  {
+    "id": 134,
+    "question": "Saturday, ......... we always play football, is always a busy day for me.",
+    "code": "",
+    "language": "",
+    "options": ["that", "on which", "where", "what"],
+    "correctAnswer": 1,
+    "explanation": "'on which' refers to the day."
+  },
+  {
+    "id": 135,
+    "question": "It is the club ......... many important people belong.",
+    "code": "",
+    "language": "",
+    "options": ["to which", "for which", "when", "into which"],
+    "correctAnswer": 0,
+    "explanation": "'to which' indicates membership."
+  },
+  {
+    "id": 136,
+    "question": "Lord of the Flies is a story ......... a group of school boys are shipwrecked.",
+    "code": "",
+    "language": "",
+    "options": ["in that", "in which", "which", "after which"],
+    "correctAnswer": 1,
+    "explanation": "'in which' describes the story's content."
+  },
+  {
+    "id": 137,
+    "question": "I'm going to a meeting ......... we're going to discuss women's role in society.",
+    "code": "",
+    "language": "",
+    "options": ["to which", "where", "at which", "by which"],
+    "correctAnswer": 2,
+    "explanation": "'at which' for events/meetings."
+  },
+  {
+    "id": 138,
+    "question": "The person, ......... he is negotiating, is my boss.",
+    "code": "",
+    "language": "",
+    "options": ["to whom", "with whom", "with who", "with that"],
+    "correctAnswer": 1,
+    "explanation": "'with whom' is formal and correct."
+  },
+  {
+    "id": 139,
+    "question": "It's said that the police found the poison ......... the victim was killed.",
+    "code": "",
+    "language": "",
+    "options": ["which", "with that", "that", "by which"],
+    "correctAnswer": 3,
+    "explanation": "'by which' indicates the means."
+  },
+  {
+    "id": 140,
+    "question": "That is the school ......... I had my primary education.",
+    "code": "",
+    "language": "",
+    "options": ["in which", "whom", "whose", "when"],
+    "correctAnswer": 0,
+    "explanation": "'in which' for the place of education."
+  },
+  {
+    "id": 141,
+    "question": "Sara made a suggestion ......... Nasr objected.",
+    "code": "",
+    "language": "",
+    "options": ["which", "to which", "that", "on which"],
+    "correctAnswer": 1,
+    "explanation": "'to which' for objecting to a suggestion."
+  },
+  {
+    "id": 142,
+    "question": "My brother and I have had a phone conversation ......... we discussed our plans.",
+    "code": "",
+    "language": "",
+    "options": ["which", "in which", "to which", "what"],
+    "correctAnswer": 1,
+    "explanation": "'in which' refers to the conversation."
+  },
+  {
+    "id": 143,
+    "question": "The house ......... roof I was standing was my friend's.",
+    "code": "",
+    "language": "",
+    "options": ["where", "on which", "that", "on whose"],
+    "correctAnswer": 3,
+    "explanation": "'on whose' for possession."
+  },
+  {
+    "id": 144,
+    "question": "I met Dr Hafez, ......... hospital I did the surgery.",
+    "code": "",
+    "language": "",
+    "options": ["on which", "in which", "from whom", "in whose"],
+    "correctAnswer": 3,
+    "explanation": "'in whose' for possession of the hospital."
+  },
+  {
+    "id": 145,
+    "question": "He stayed up late last night; ......... reason he came ten minutes late.",
+    "code": "",
+    "language": "",
+    "options": ["for that", "which", "that", "for which"],
+    "correctAnswer": 3,
+    "explanation": "'for which' explains the reason."
+  },
+  {
+    "id": 146,
+    "question": "I've finished a novel ......... the main character is an 8-year-old boy.",
+    "code": "",
+    "language": "",
+    "options": ["which", "in which", "whose", "who"],
+    "correctAnswer": 1,
+    "explanation": "'in which' describes the novel."
+  },
+  {
+    "id": 147,
+    "question": "The girl ......... the blue dress is walking toward the school.",
+    "code": "",
+    "language": "",
+    "options": ["whose", "in", "that have", "who wear"],
+    "correctAnswer": 0,
+    "explanation": "'whose' indicates possession of the dress."
+  },
+  {
+    "id": 148,
+    "question": "Do you know the girl ......... light brown eyes?",
+    "code": "",
+    "language": "",
+    "options": ["whose", "in", "with", "who"],
+    "correctAnswer": 0,
+    "explanation": "'whose' for possession of eyes."
+  },
+  {
+    "id": 149,
+    "question": "I don't know the reason ......... the stores are closed today?",
+    "code": "",
+    "language": "",
+    "options": ["why", "which", "who", "what"],
+    "correctAnswer": 0,
+    "explanation": "'why' is the correct adverb for reason."
+  },{
+    "id": 150,
+    "question": "None of us knew the reason for .......... he was fired.",
+    "code": "",
+    "language": "",
+    "options": ["that", "which", "where", "why"],
+    "correctAnswer": 3,
+    "explanation": "'why' is the correct relative adverb for reason."
+  },
+  {
+    "id": 151,
+    "question": "What is the best way to complete this sentence? \"This is a big mistake ..........\"",
+    "code": "",
+    "language": "",
+    "options": ["which you should apologise.", "we to which you should apologise.", "for which you should apologise.", "which you should apologise to."],
+    "correctAnswer": 2,
+    "explanation": "'for which' is the correct preposition + relative pronoun structure."
+  },
+  {
+    "id": 152,
+    "question": "In which of the following can the relative pronoun be replaced with \"that\"?",
+    "code": "",
+    "language": "",
+    "options": ["The house which I want to buy is 250 square metres.", "I don't know what you mean.", "Reason, which is where I live, is known for its kind people.", "Do you know the man with whom I work?"],
+    "correctAnswer": 0,
+    "explanation": "'that' can replace 'which' in defining relative clauses."
+  },
+  {
+    "id": 153,
+    "question": "Which of the following sentences contains a relative clause?",
+    "code": "",
+    "language": "",
+    "options": ["Ahmed finished that homework quickly.", "The boy being honoured is my brother.", "Ahmed will travel that far tomorrow.", "The teacher asked who studied for the exam."],
+    "correctAnswer": 3,
+    "explanation": "The last option contains a relative clause introduced by 'who'."
+  },
+  {
+    "id": 154,
+    "question": "Complete: \"I work for ten hours a day, ..........\".",
+    "code": "",
+    "language": "",
+    "options": ["when I find very tiring", "in which I find exhausting", "which makes me suffer from burnout", "on which I waste a lot of energy unnecessarily"],
+    "correctAnswer": 2,
+    "explanation": "'which makes me suffer from burnout' correctly continues the sentence."
+  },
+  {
+    "id": 155,
+    "question": "Complete the following: \"I enjoy the company of my friend Hamdy ..........\"",
+    "code": "",
+    "language": "",
+    "options": ["who he is funny and helpful.", "whose funny jokes make me laugh.", "is very polite.", "I have known him lately."],
+    "correctAnswer": 1,
+    "explanation": "'whose funny jokes make me laugh' is the best relative clause."
+  },
+  {
+    "id": 156,
+    "question": "\"The people who lives are endangered need help.\" Which of the following corrects the mistake in this sentence?",
+    "code": "",
+    "language": "",
+    "options": ["who → whose", "live → lives", "friendly → friend", "here → there"],
+    "correctAnswer": 0,
+    "explanation": "It should be 'whose lives' to show possession."
+  },
+  {
+    "id": 157,
+    "question": "Which sentence means: \"My son likes football. He is 13.\"",
+    "code": "",
+    "language": "",
+    "options": ["My son, who is 13, likes football.", "My son, whose age is 13, likes football.", "My 13-year-old son likes football.", "All the above."],
+    "correctAnswer": 3,
+    "explanation": "All options convey the same meaning."
+  },
+  {
+    "id": 158,
+    "question": "Identify the incorrect sentence:",
+    "code": "",
+    "language": "",
+    "options": ["This is my daughter with whom I discuss everything.", "This is my daughter whom I discuss everything with.", "This is my daughter with who I discuss everything.", "This is my daughter who I discuss everything with."],
+    "correctAnswer": 2,
+    "explanation": "'with who' is grammatically incorrect; it should be 'with whom'."
+  },
+  {
+    "id": 159,
+    "question": "Which sentence is correctly structured?",
+    "code": "",
+    "language": "",
+    "options": ["I look forward to playing for the club where I support.", "Footballers who play in Saudi Arabia make a lot of money.", "I want to redecorate the flat where I live in.", "6th October is the day on when we celebrate our victory."],
+    "correctAnswer": 1,
+    "explanation": "The second sentence is grammatically correct."
+  },
+  {
+    "id": 160,
+    "question": "Identify the correct sentence:",
+    "code": "",
+    "language": "",
+    "options": ["I haven't ever put on the shirt what I bought last month.", "I sometimes chat with my uncle who works abroad.", "We want to know more about the man whom committed the crime.", "My car, that I drive to work, is an old Toyota."],
+    "correctAnswer": 1,
+    "explanation": "The second sentence uses 'who' correctly for people."
+  },
+  {
+    "id": 161,
+    "question": "If metals .........., they contract.",
+    "code": "",
+    "language": "",
+    "options": ["cools", "cool", "cooling", "are cooled"],
+    "correctAnswer": 1,
+    "explanation": "Zero conditional: present simple in both clauses."
+  },
+  {
+    "id": 162,
+    "question": "If you feel tired, .......... a rest for a few minutes.",
+    "code": "",
+    "language": "",
+    "options": ["will take", "take", "wouldn't take", "won't take"],
+    "correctAnswer": 1,
+    "explanation": "First conditional or imperative advice."
+  },
+  {
+    "id": 163,
+    "question": "I always .......... a severe headache if I spend much time on the computer.",
+    "code": "",
+    "language": "",
+    "options": ["will get", "get", "am getting", "got"],
+    "correctAnswer": 1,
+    "explanation": "Zero conditional for general truths."
+  },
+  {
+    "id": 164,
+    "question": "If she read the question carefully, she .......... the wrong answer.",
+    "code": "",
+    "language": "",
+    "options": ["would give", "will give", "wouldn't give", "won't give"],
+    "correctAnswer": 2,
+    "explanation": "Second conditional for hypothetical situation."
+  },
+  {
+    "id": 165,
+    "question": "If I were tall, I would play basketball. This means that I .......... tall.",
+    "code": "",
+    "language": "",
+    "options": ["am not", "am", "was not", "was"],
+    "correctAnswer": 0,
+    "explanation": "Second conditional implies the opposite of reality."
+  },
+  {
+    "id": 166,
+    "question": "If I had written work, I .......... it at once.",
+    "code": "",
+    "language": "",
+    "options": ["will do", "would do", "had done", "would have done"],
+    "correctAnswer": 1,
+    "explanation": "Second conditional."
+  },
+  {
+    "id": 167,
+    "question": "They will visit Malak if .......... .",
+    "code": "",
+    "language": "",
+    "options": ["is necessary", "necessary", "was necessary", "necessity"],
+    "correctAnswer": 1,
+    "explanation": "'if necessary' is the correct fixed phrase."
+  },
+  {
+    "id": 168,
+    "question": "If .......... for the role, he will need to relocate to a new city.",
+    "code": "",
+    "language": "",
+    "options": ["chosen", "chose", "choose", "choosing"],
+    "correctAnswer": 0,
+    "explanation": "Passive participle in if-clause."
+  },
+  {
+    "id": 169,
+    "question": "If the money I had, .......... enough, I'd have rented a better flat.",
+    "code": "",
+    "language": "",
+    "options": ["been", "was", "had", "had been"],
+    "correctAnswer": 3,
+    "explanation": "Third conditional structure."
+  },
+  {
+    "id": 170,
+    "question": ".......... we not succeed, the consequences would be disastrous.",
+    "code": "",
+    "language": "",
+    "options": ["Would", "Should", "Were", "Had"],
+    "correctAnswer": 2,
+    "explanation": "'Were' for inverted second conditional."
+  },
+  {
+    "id": 171,
+    "question": ".......... you to go to bed early, you would get up early.",
+    "code": "",
+    "language": "",
+    "options": ["Were", "If", "Should", "Unless"],
+    "correctAnswer": 0,
+    "explanation": "Inverted conditional with 'were'."
+  },
+  {
+    "id": 172,
+    "question": ".......... hard, he would join the main team.",
+    "code": "",
+    "language": "",
+    "options": ["If he trains", "Were he to train", "Unless he trained", "Had he trained"],
+    "correctAnswer": 1,
+    "explanation": "Inverted second conditional."
+  },
+  {
+    "id": 173,
+    "question": "But for his support, the project .......... .",
+    "code": "",
+    "language": "",
+    "options": ["wouldn't have been completed", "wouldn't have completed", "was completing", "may be completing"],
+    "correctAnswer": 0,
+    "explanation": "'But for' = if it weren't for (third conditional)."
+  },
+  {
+    "id": 174,
+    "question": "Take your umbrella .......... it rains heavily.",
+    "code": "",
+    "language": "",
+    "options": ["in case of", "in case", "unless", "but for"],
+    "correctAnswer": 1,
+    "explanation": "'in case' for precaution."
+  },
+  {
+    "id": 175,
+    "question": "Only open this door .......... an emergency.",
+    "code": "",
+    "language": "",
+    "options": ["in case", "in case of", "if", "as long as"],
+    "correctAnswer": 1,
+    "explanation": "'in case of' + noun."
+  },
+  {
+    "id": 176,
+    "question": ".......... you won a million pounds, what would you do?",
+    "code": "",
+    "language": "",
+    "options": ["Unless", "In case of", "Provide", "Imagine"],
+    "correctAnswer": 3,
+    "explanation": "'Imagine' fits the hypothetical question."
+  },
+  {
+    "id": 177,
+    "question": ".......... it rains tomorrow, what will we do?",
+    "code": "",
+    "language": "",
+    "options": ["Suppose", "Supposed", "Provide", "In case of"],
+    "correctAnswer": 0,
+    "explanation": "'Suppose' introduces a hypothetical."
+  },
+  {
+    "id": 178,
+    "question": "You can borrow my car .......... that you return it by ..........",
+    "code": "",
+    "language": "",
+    "options": ["unless", "if", "provided", "in case"],
+    "correctAnswer": 2,
+    "explanation": "'provided' means on the condition that."
+  },
+  {
+    "id": 179,
+    "question": ".......... I had a good memory, I .......... his name.",
+    "code": "",
+    "language": "",
+    "options": ["Were / would remember", "Had / would have remembered", "Should / would remember", "Had / would remember"],
+    "correctAnswer": 1,
+    "explanation": "Third conditional for past unreal."
+  },
+  {
+    "id": 180,
+    "question": "I'd have skilled employees if I .......... them carefully.",
+    "code": "",
+    "language": "",
+    "options": ["had chosen", "chose", "choose", "hadn't chosen"],
+    "correctAnswer": 0,
+    "explanation": "Mixed conditional."
+  },
+  {
+    "id": 181,
+    "question": "If you .......... difficulty understanding the instructions, call me.",
+    "code": "",
+    "language": "",
+    "options": ["have", "had had", "had", "has"],
+    "correctAnswer": 0,
+    "explanation": "First conditional / real present."
+  },
+  {
+    "id": 182,
+    "question": ".......... I taller, I'd play basketball.",
+    "code": "",
+    "language": "",
+    "options": ["If", "In case", "Were", "Had"],
+    "correctAnswer": 2,
+    "explanation": "Inverted second conditional."
+  },
+  {
+    "id": 183,
+    "question": "If you put this piece of wood on water, it .......... .",
+    "code": "",
+    "language": "",
+    "options": ["floats", "would float", "will float", "would have float"],
+    "correctAnswer": 0,
+    "explanation": "Zero conditional for general truth."
+  },
+  {
+    "id": 184,
+    "question": ".......... for his sincere advice, we would have a lot of troubles.",
+    "code": "",
+    "language": "",
+    "options": ["If it isn't", "If it weren't", "Unless it isn't", "If it hadn't been"],
+    "correctAnswer": 1,
+    "explanation": "Second conditional with 'but for' meaning."
+  },
+  {
+    "id": 185,
+    "question": "You will make mistakes .......... you are careful.",
+    "code": "",
+    "language": "",
+    "options": ["if", "unless", "without", "in case"],
+    "correctAnswer": 1,
+    "explanation": "'unless' = if not."
+  },{
+    "id": 186,
+    "question": "In a persuasive essay, the conclusion should .........",
+    "code": "",
+    "language": "",
+    "options": ["restate the thesis and encourage action", "Introduce new evidence", "start a new argument", "list unrelated facts"],
+    "correctAnswer": 0,
+    "explanation": "The conclusion of a persuasive essay should restate the thesis and encourage the reader to take action."
+  },
+  {
+    "id": 187,
+    "question": "A persuasive essay is different from argumentative essay because it .........",
+    "code": "",
+    "language": "",
+    "options": ["focuses more on emotional appeal", "uses no evidence", "avoids taking a stance", "is always shorter"],
+    "correctAnswer": 0,
+    "explanation": "Persuasive essays rely more heavily on emotional appeal compared to argumentative essays."
+  },
+  {
+    "id": 188,
+    "question": "A persuasive essay's main goal is to .........",
+    "code": "",
+    "language": "",
+    "options": ["inform", "entertain", "convince", "summarize"],
+    "correctAnswer": 2,
+    "explanation": "The primary goal of a persuasive essay is to convince the reader to agree with the writer's viewpoint."
+  },
+  {
+    "id": 189,
+    "question": "A/An ......... essay seeks to make the reader agree with the writer's point of view.",
+    "code": "",
+    "language": "",
+    "options": ["narrative", "descriptive", "expository", "persuasive"],
+    "correctAnswer": 3,
+    "explanation": "A persuasive essay aims to convince the reader to adopt the writer's perspective."
+  },
+  {
+    "id": 190,
+    "question": "A student writing an essay titled 'Why students should wear uniforms' is writing a/an ......... essay.",
+    "code": "",
+    "language": "",
+    "options": ["descriptive", "narrative", "persuasive", "reflective"],
+    "correctAnswer": 2,
+    "explanation": "The title indicates an attempt to convince the reader, making it a persuasive essay."
+  },
+  {
+    "id": 191,
+    "question": "Which sentence is a persuasive thesis statement?",
+    "code": "",
+    "language": "",
+    "options": ["Many students like sports.", "I strongly believe that homework should be limited.", "Some students enjoy music.", "Reading is fun."],
+    "correctAnswer": 1,
+    "explanation": "A strong persuasive thesis clearly states the writer's opinion and the position they want the reader to adopt."
+  },
+  {
+    "id": 192,
+    "question": "What is the main purpose of the introduction?",
+    "code": "",
+    "language": "",
+    "options": ["Summarize evidence", "Present examples", "Introduce the topic and opinion", "Refute the opposing view"],
+    "correctAnswer": 2,
+    "explanation": "The introduction should present the topic and the writer's opinion (thesis statement)."
+  },
+  {
+    "id": 193,
+    "question": "Which phrase can be used to state your opinion?",
+    "code": "",
+    "language": "",
+    "options": ["On the other hand...", "In my opinion...", "Firstly...", "For example..."],
+    "correctAnswer": 1,
+    "explanation": "'In my opinion...' is a common phrase used to express the writer's viewpoint."
+  },
+  {
+    "id": 194,
+    "question": "Which sentence gives supporting evidence?",
+    "code": "",
+    "language": "",
+    "options": ["Homework is time consuming.", "Some people say homework is helpful.", "I believe students should have less homework.", "For example, students spend 3 hours daily on assignments."],
+    "correctAnswer": 3,
+    "explanation": "Supporting evidence provides specific facts or examples, such as the time students spend on homework."
+  },
+  {
+    "id": 195,
+    "question": "Which of these is an example of persuasive language?",
+    "code": "",
+    "language": "",
+    "options": ["must, should, need to", "quickly, slowly, softly", "and, but, because", "before, after, during"],
+    "correctAnswer": 0,
+    "explanation": "Modal verbs like 'must', 'should', and 'need to' are commonly used in persuasive writing to influence the reader."
+  },
+  {
+    "id": 196,
+    "question": "In the beginning of a story, you should ......... the main character.",
+    "code": "",
+    "language": "",
+    "options": ["ignore", "introduce", "hide", "forget"],
+    "correctAnswer": 1,
+    "explanation": "In short story writing, the beginning (exposition) should introduce the main character(s)."
+  },{
+    "id": 197,
+    "question": "The time and place of the story are part of the .........",
+    "code": "",
+    "language": "",
+    "options": ["climax", "middle", "beginning", "setting"],
+    "correctAnswer": 3,
+    "explanation": "'Setting' refers to the time and place where the story occurs."
+  },
+  {
+    "id": 198,
+    "question": "In the middle of the story, you should show what happens or the .........",
+    "code": "",
+    "language": "",
+    "options": ["solution", "action", "title", "summary"],
+    "correctAnswer": 1,
+    "explanation": "The middle (rising action) develops the plot through events and action."
+  },
+  {
+    "id": 199,
+    "question": "The character tries to ......... the problem in the story.",
+    "code": "",
+    "language": "",
+    "options": ["ignore", "solve", "start", "forget"],
+    "correctAnswer": 1,
+    "explanation": "The main character works to solve or resolve the central conflict."
+  },
+  {
+    "id": 200,
+    "question": "Adding ......... or surprise makes the story more interesting.",
+    "code": "",
+    "language": "",
+    "options": ["tension", "sleep", "boredom", "business"],
+    "correctAnswer": 0,
+    "explanation": "Tension and surprise are key elements that engage readers in a story."
+  },
+  {
+    "id": 201,
+    "question": "The ending should ......... the problem clearly.",
+    "code": "",
+    "language": "",
+    "options": ["confuse", "hide", "start", "solve"],
+    "correctAnswer": 3,
+    "explanation": "A good ending resolves or solves the main problem/conflict."
+  },
+  {
+    "id": 202,
+    "question": "It ......... ending can be happy, sad, or unexpected.",
+    "code": "",
+    "language": "",
+    "options": ["ending", "under", "slow", "clear"],
+    "correctAnswer": 3,
+    "explanation": "The sentence refers to a 'clear ending' that can be happy, sad, or unexpected."
+  },
+  {
+    "id": 203,
+    "question": "In a story, it is good to show what the character ......... or feels.",
+    "code": "",
+    "language": "",
+    "options": ["thinks", "learns", "ignores", "hides"],
+    "correctAnswer": 0,
+    "explanation": "Revealing the character's thoughts and feelings helps develop the character."
+  },
+  {
+    "id": 204,
+    "question": "Use ......... paragraphs when writing a short story.",
+    "code": "",
+    "language": "",
+    "options": ["long", "boring", "short", "having"],
+    "correctAnswer": 2,
+    "explanation": "Short paragraphs improve readability and pacing in short stories."
+  },
+  {
+    "id": 205,
+    "question": "Add feeling words ......... to make the story interesting.",
+    "code": "",
+    "language": "",
+    "options": ["scared, excited, proud, sleepy, quiet, calm", "bored, lazy, tired", "angry, mean, upset"],
+    "correctAnswer": 0,
+    "explanation": "Descriptive feeling words (emotions) help bring characters and scenes to life."
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "question": "The chef prepared a ......... three-course meal for the special occasion.",
+    "code": "",
+    "language": "",
+    "options": ["delicious", "exquisite", "plain"],
+    "correctAnswer": 1,
+    "explanation": "Exquisite means extremely beautiful, delicate, and of high quality, perfect for describing a special meal."
+  },
+  {
+    "id": 2,
+    "question": "I prefer ......... cuisine because it's lighter and healthier than heavy dishes.",
+    "code": "",
+    "language": "",
+    "options": ["Mediterranean", "fried", "processed"],
+    "correctAnswer": 0,
+    "explanation": "Mediterranean cuisine is known for being light, healthy, and featuring fresh ingredients."
+  },
+  {
+    "id": 3,
+    "question": "The ......... of garlic and herbs in the sauce made the dish unforgettable.",
+    "code": "",
+    "language": "",
+    "options": ["flavor", "aroma", "taste"],
+    "correctAnswer": 1,
+    "explanation": "Aroma refers to the pleasant smell of food, particularly fitting for garlic and herbs."
+  },
+  {
+    "id": 4,
+    "question": "This restaurant is known for its ......... fish prepared fresh daily.",
+    "code": "",
+    "language": "",
+    "options": ["frozen", "grilled", "stale"],
+    "correctAnswer": 1,
+    "explanation": "Grilled is a common cooking method that brings out the flavor of fresh fish."
+  },
+  {
+    "id": 5,
+    "question": "The dessert was ......... with layers of chocolate and cream.",
+    "code": "",
+    "language": "",
+    "options": ["sparse", "elaborate", "simple"],
+    "correctAnswer": 1,
+    "explanation": "Elaborate means carefully and skillfully made with many details, fitting for a fancy dessert."
+  },
+  {
+    "id": 6,
+    "question": "She has a ......... for spicy food and always orders the hottest dishes on the menu.",
+    "code": "",
+    "language": "",
+    "options": ["dislike", "preference", "weakness"],
+    "correctAnswer": 2,
+    "explanation": "A weakness means a fondness or inability to resist something, which describes a strong liking."
+  },
+  {
+    "id": 7,
+    "question": "The ......... was perfectly ripe and sweet, making it the best fruit salad ever.",
+    "code": "",
+    "language": "",
+    "options": ["mango", "bread", "soda"],
+    "correctAnswer": 0,
+    "explanation": "Mango is a tropical fruit that becomes ripe, sweet, and perfect for fruit salads."
+  },
+  {
+    "id": 8,
+    "question": "This wine pairs ......... with aged cheese and dark chocolate.",
+    "code": "",
+    "language": "",
+    "options": ["poorly", "wonderfully", "miserably"],
+    "correctAnswer": 1,
+    "explanation": "Wonderfully means in an excellent or pleasing way, describing a good food and wine pairing."
+  },
+  {
+    "id": 9,
+    "question": "The restaurant's ......... list offers options for vegetarians and vegans.",
+    "code": "",
+    "language": "",
+    "options": ["menu", "bill", "receipt"],
+    "correctAnswer": 0,
+    "explanation": "Menu is the list of dishes available at a restaurant."
+  },
+  {
+    "id": 10,
+    "question": "The ingredients were ......... from local farmers to ensure freshness and quality.",
+    "code": "",
+    "language": "",
+    "options": ["imported", "sourced", "invented"],
+    "correctAnswer": 1,
+    "explanation": "Sourced means obtaining from a particular place or supplier, fitting for farm-fresh ingredients."
+  }
+]

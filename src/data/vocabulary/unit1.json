@@ -1,0 +1,1344 @@
+[
+  {
+    "id": 1,
+    "question": "The computer programmer has the difficult .......... of organizing the information.",
+    "code": "",
+    "language": "",
+    "options": [
+      "task",
+      "profession",
+      "position",
+      "work"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The expression 'has the difficult task of' is the correct and natural collocation."
+  },
+  {
+    "id": 2,
+    "question": "I use my life .......... in my work.",
+    "code": "",
+    "language": "",
+    "options": [
+      "force",
+      "sentence",
+      "insurance",
+      "experience"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Life experience' is the correct expression meaning knowledge gained from life."
+  },
+  {
+    "id": 3,
+    "question": "He asked me so many .......... questions to which I couldn't answer.",
+    "code": "",
+    "language": "",
+    "options": [
+      "confused",
+      "confusing",
+      "confusion",
+      "confuses"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Confusing questions' means questions that cause confusion."
+  },
+  {
+    "id": 4,
+    "question": "The noise outside has made me .......... so I couldn't concentrate.",
+    "code": "",
+    "language": "",
+    "options": [
+      "confusion",
+      "confusing",
+      "confused",
+      "confuse"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A person feels 'confused'; something else is 'confusing'."
+  },
+  {
+    "id": 5,
+    "question": "Who will take .......... when the present manager retires?",
+    "code": "",
+    "language": "",
+    "options": [
+      "over",
+      "at",
+      "off",
+      "out"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Take over' means to assume control or responsibility."
+  },
+  {
+    "id": 6,
+    "question": "One of my qualities is that I can work under .......... .",
+    "code": "",
+    "language": "",
+    "options": [
+      "leisure",
+      "texture",
+      "pressure",
+      "treasure"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Work under pressure' is a common expression."
+  },
+  {
+    "id": 7,
+    "question": "If you want to see the doctor, you will need to make an .......... .",
+    "code": "",
+    "language": "",
+    "options": [
+      "application",
+      "department",
+      "appointment",
+      "employment"
+    ],
+    "correctAnswer": 2,
+    "explanation": "You make an appointment to see a doctor."
+  },
+  {
+    "id": 8,
+    "question": "You should .......... your hand if you want to answer the teacher's question.",
+    "code": "",
+    "language": "",
+    "options": [
+      "arouse",
+      "arise",
+      "raise",
+      "rise"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Raise your hand' is the correct expression."
+  },
+  {
+    "id": 9,
+    "question": "The announcement caused a lot of .......... among the students.",
+    "code": "",
+    "language": "",
+    "options": [
+      "confuse",
+      "confused",
+      "confusing",
+      "confusion"
+    ],
+    "correctAnswer": 3,
+    "explanation": "After 'a lot of' we need a noun, so 'confusion' is correct."
+  },
+  {
+    "id": 10,
+    "question": "Doctors must use care when .......... the vaccine to elderly people.",
+    "code": "",
+    "language": "",
+    "options": [
+      "taking",
+      "making",
+      "doing",
+      "administering"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Doctors administer vaccines to patients."
+  },
+  {
+    "id": 11,
+    "question": "By the time the .......... was raised, the robbers had escaped.",
+    "code": "",
+    "language": "",
+    "options": [
+      "alarm",
+      "bell",
+      "clock",
+      "watch"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Raise the alarm' means to warn people of danger."
+  },
+  {
+    "id": 12,
+    "question": "My brother promised to .......... me with my project tomorrow.",
+    "code": "",
+    "language": "",
+    "options": [
+      "resist",
+      "insist",
+      "assist",
+      "persist"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Assist' means help."
+  },
+  {
+    "id": 13,
+    "question": "When driving, it's important to pay .......... to the road and avoid distractions.",
+    "code": "",
+    "language": "",
+    "options": [
+      "access",
+      "attention",
+      "dimension",
+      "intention"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The correct expression is 'pay attention'."
+  },
+  {
+    "id": 14,
+    "question": "The .......... of the microwave indicated the food was ready.",
+    "code": "",
+    "language": "",
+    "options": [
+      "sweep",
+      "beat",
+      "beep",
+      "ring"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Microwaves typically make a 'beep' when finished."
+  },
+  {
+    "id": 15,
+    "question": "Yesterday, the refrigerator started to .......... loudly.",
+    "code": "",
+    "language": "",
+    "options": [
+      "move",
+      "buzz",
+      "shout",
+      "yell"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Buzz' is the sound commonly made by electrical appliances."
+  },
+  {
+    "id": 16,
+    "question": "After a long .......... in teaching, he decided to retire.",
+    "code": "",
+    "language": "",
+    "options": [
+      "career",
+      "job",
+      "employment",
+      "work"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Career' refers to a long-term profession or occupation over many years."
+  },
+  {
+    "id": 17,
+    "question": "The puzzle .......... even the smartest students.",
+    "code": "",
+    "language": "",
+    "options": [
+      "changed",
+      "defeated",
+      "sounded",
+      "challenged"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Challenged' means it was difficult and tested their abilities."
+  },
+  {
+    "id": 18,
+    "question": "The room was in .......... after the party.",
+    "code": "",
+    "language": "",
+    "options": [
+      "loss",
+      "miss",
+      "chaos",
+      "buzz"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'In chaos' means in a state of complete disorder."
+  },
+  {
+    "id": 19,
+    "question": "The sudden .......... of the old bridge caused the death of 20 people.",
+    "code": "",
+    "language": "",
+    "options": [
+      "construction",
+      "collapse",
+      "establishment",
+      "building"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A bridge can suddenly 'collapse', causing accidents."
+  },
+  {
+    "id": 20,
+    "question": "When she regained .........., she found herself in a hospital bed.",
+    "code": "",
+    "language": "",
+    "options": [
+      "resuscitation",
+      "conscience",
+      "breathing",
+      "consciousness"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Regain consciousness' means to wake up after being unconscious."
+  },
+  {
+    "id": 21,
+    "question": "CPR is an abbreviation of .......... Resuscitation.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Chemical",
+      "Cardinal",
+      "Cardiopulmonary",
+      "Casual"
+    ],
+    "correctAnswer": 2,
+    "explanation": "CPR stands for Cardiopulmonary Resuscitation."
+  },
+  {
+    "id": 22,
+    "question": "The fire was a / an .......... that needed quick response.",
+    "code": "",
+    "language": "",
+    "options": [
+      "coincidence",
+      "emergency",
+      "deficiency",
+      "agency"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A fire requiring immediate action is an emergency."
+  },
+  {
+    "id": 23,
+    "question": "He groaned and slapped his .........., as if suddenly remembering something obvious.",
+    "code": "",
+    "language": "",
+    "options": [
+      "arms",
+      "wrist",
+      "shoulder",
+      "forehead"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Slap one's forehead' is a common expression when realizing a mistake."
+  },
+  {
+    "id": 24,
+    "question": "The little boy .......... onto his mother's leg and wouldn't let go.",
+    "code": "",
+    "language": "",
+    "options": [
+      "grabbed",
+      "guarded",
+      "gained",
+      "graded"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Grabbed onto' means held tightly."
+  },
+  {
+    "id": 25,
+    "question": "The wounded man .......... in pain.",
+    "code": "",
+    "language": "",
+    "options": [
+      "grew",
+      "gained",
+      "increased",
+      "groaned"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Groaned' means made a low sound because of pain."
+  },
+  {
+    "id": 26,
+    "question": "Her illness has not responded to .......... .",
+    "code": "",
+    "language": "",
+    "options": [
+      "communication",
+      "dedication",
+      "medication",
+      "connection"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Respond to medication' is the correct medical expression."
+  },
+  {
+    "id": 27,
+    "question": "The injured man was .......... and had to be taken to hospital.",
+    "code": "",
+    "language": "",
+    "options": [
+      "minding",
+      "moaning",
+      "recovering",
+      "relaxing"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Moaning' indicates pain or suffering."
+  },
+  {
+    "id": 28,
+    "question": "Every .......... carries essential life-saving equipment.",
+    "code": "",
+    "language": "",
+    "options": [
+      "paramedic",
+      "diver",
+      "nurse",
+      "assistant"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Paramedics carry emergency medical equipment."
+  },
+  {
+    "id": 29,
+    "question": "The doctor listened to my breathing and checked my .......... .",
+    "code": "",
+    "language": "",
+    "options": [
+      "talk",
+      "speech",
+      "plus",
+      "pulse"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Doctors commonly check a patient's pulse."
+  },
+  {
+    "id": 30,
+    "question": "The doctor used a .......... to examine my stomach.",
+    "code": "",
+    "language": "",
+    "options": [
+      "stick",
+      "scoop",
+      "scope",
+      "string"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A scope is a medical instrument used for examination."
+  },
+  {
+    "id": 31,
+    "question": "He requested a / an .......... change so he could attend his classes.",
+    "code": "",
+    "language": "",
+    "options": [
+      "employment",
+      "shift",
+      "position",
+      "period"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Shift change' is a common workplace expression."
+  },
+  {
+    "id": 32,
+    "question": "After the accident, he had to have 10 .......... in his head.",
+    "code": "",
+    "language": "",
+    "options": [
+      "stitches",
+      "bandages",
+      "needles",
+      "thread"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Cuts and wounds are closed with stitches."
+  },
+  {
+    "id": 33,
+    "question": "She .......... the pill with a glass of water.",
+    "code": "",
+    "language": "",
+    "options": [
+      "breathed",
+      "digested",
+      "chewed",
+      "swallowed"
+    ],
+    "correctAnswer": 3,
+    "explanation": "People usually swallow pills with water."
+  },
+  {
+    "id": 34,
+    "question": "After the .......... were installed, the applications worked well.",
+    "code": "",
+    "language": "",
+    "options": [
+      "screen",
+      "software",
+      "updates",
+      "hardware"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Applications often work properly after software updates are installed."
+  },
+  {
+    "id": 35,
+    "question": "We're going to discuss a matter of great .......... .",
+    "code": "",
+    "language": "",
+    "options": [
+      "irrelevancy",
+      "urgency",
+      "decency",
+      "frequency"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'A matter of great urgency' means something that needs immediate attention."
+  },
+  {
+    "id": 36,
+    "question": "The news she received was .......... . She cried a lot.",
+    "code": "",
+    "language": "",
+    "options": [
+      "heartbreaking",
+      "heartwarming",
+      "joyful",
+      "pleasing"
+    ],
+    "correctAnswer": 0,
+    "explanation": "If she cried a lot because of sadness, the news was heartbreaking."
+  },
+  {
+    "id": 37,
+    "question": "This novel will take you on a .......... of many different emotions from heart-breaking sadness to happiness.",
+    "code": "",
+    "language": "",
+    "options": [
+      "roller",
+      "roll",
+      "poll",
+      "roller-coaster"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'A roller-coaster of emotions' is a common expression."
+  },
+  {
+    "id": 38,
+    "question": "Heart attack .......... stand a better chance if they are treated immediately.",
+    "code": "",
+    "language": "",
+    "options": [
+      "humans",
+      "beings",
+      "victims",
+      "individuals"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Heart attack victims' is the natural and correct collocation."
+  },
+  {
+    "id": 39,
+    "question": "A career in medicine is satisfying as well as financially .......... .",
+    "code": "",
+    "language": "",
+    "options": [
+      "worthless",
+      "rewarding",
+      "valueless",
+      "unsatisfactory"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Financially rewarding' means it provides good financial benefits."
+  },
+  {
+    "id": 40,
+    "question": "While running, he suddenly felt a sharp pain in his .......... and found it difficult to breathe.",
+    "code": "",
+    "language": "",
+    "options": [
+      "chest",
+      "foot",
+      "knee",
+      "leg"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Chest pain is commonly associated with breathing difficulties."
+  },
+  {
+    "id": 41,
+    "question": "The young boy .......... his mother's hand.",
+    "code": "",
+    "language": "",
+    "options": [
+      "stitched",
+      "snatched",
+      "clutched",
+      "attached"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Clutched' means held tightly."
+  },
+  {
+    "id": 42,
+    "question": "After walking in the pouring rain without an umbrella, we were .......... to the skin.",
+    "code": "",
+    "language": "",
+    "options": [
+      "stuck",
+      "soaked",
+      "submerged",
+      "immersed"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Soaked to the skin' is a common expression meaning completely wet."
+  },
+  {
+    "id": 43,
+    "question": "His face went as .......... as a ghost when he saw the burglar in his house.",
+    "code": "",
+    "language": "",
+    "options": [
+      "pale",
+      "white",
+      "black",
+      "hollow"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'As pale as a ghost' is the correct idiomatic expression."
+  },
+  {
+    "id": 44,
+    "question": "She always goes the .......... mile to help her friends and family whenever they need it.",
+    "code": "",
+    "language": "",
+    "options": [
+      "complete",
+      "remaining",
+      "last",
+      "extra"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Go the extra mile' means to make a special effort."
+  },
+  {
+    "id": 45,
+    "question": "I am so sorry I am late; it was raining cats and .......... and the road I normally take was closed.",
+    "code": "",
+    "language": "",
+    "options": [
+      "mice",
+      "rabbits",
+      "dogs",
+      "ducks"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Raining cats and dogs' means raining very heavily."
+  },
+  {
+    "id": 46,
+    "question": "Firefighters need to be able to .......... into action whenever they are called.",
+    "code": "",
+    "language": "",
+    "options": [
+      "sing",
+      "spring",
+      "string",
+      "stop"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Spring into action' means to start acting immediately."
+  },
+  {
+    "id": 47,
+    "question": "When the child fell, a young man .......... into action to help him.",
+    "code": "",
+    "language": "",
+    "options": [
+      "jumped",
+      "dropped",
+      "left",
+      "walked"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Jumped into action' means reacted quickly to help."
+  },
+  {
+    "id": 48,
+    "question": "The coach always reminded the players that teamwork makes the dream .......... .",
+    "code": "",
+    "language": "",
+    "options": [
+      "wake",
+      "fail",
+      "achieve",
+      "work"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Teamwork makes the dream work' is a well-known saying."
+  },
+  {
+    "id": 49,
+    "question": "Starting a business is a lot of hard work, but no pain, no .......... .",
+    "code": "",
+    "language": "",
+    "options": [
+      "dollar",
+      "currency",
+      "gain",
+      "money"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'No pain, no gain' is a common proverb."
+  },
+  {
+    "id": 50,
+    "question": "The .......... of the new bridge was completed in record time.",
+    "code": "",
+    "language": "",
+    "options": [
+      "constructively",
+      "constructed",
+      "construction",
+      "constructive"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The noun 'construction' is needed after 'The'."
+  },
+  {
+    "id": 51,
+    "question": "I felt completely .......... after finishing the job.",
+    "code": "",
+    "language": "",
+    "options": [
+      "exhaust",
+      "exhausted",
+      "exhausting",
+      "exhaustion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A person feels 'exhausted'; something causing tiredness is 'exhausting'."
+  },{
+
+    "id": 52,
+    "question": "The heat was unbearable, and I felt so ............",
+    "code": "",
+    "language": "",
+    "options": [
+      "relaxed",
+      "dizzy",
+      "delighted",
+      "sighed"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The word 'unbearable' implies a negative physical sensation. 'Dizzy' fits the context of feeling unwell due to heat."
+  },
+  {
+    "id": 53,
+    "question": "He ......... numerous cases in which the disease was spread from animals to humans.",
+    "code": "",
+    "language": "",
+    "options": [
+      "commented",
+      "documented",
+      "remarked",
+      "signaled"
+    ],
+    "correctAnswer": 1,
+    "explanation": "To 'document' means to record in detail, which fits the context of recording cases of a disease."
+  },
+  {
+    "id": 54,
+    "question": "This ......... shows the company's annual profits.",
+    "code": "",
+    "language": "",
+    "options": [
+      "charter",
+      "type",
+      "shape",
+      "chart"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A 'chart' is a graphical representation of data, such as annual profits."
+  },
+  {
+    "id": 55,
+    "question": "You need to ......... the report for errors before you submit it.",
+    "code": "",
+    "language": "",
+    "options": [
+      "change",
+      "type",
+      "check",
+      "write"
+    ],
+    "correctAnswer": 2,
+    "explanation": "You 'check' a report for errors to ensure accuracy before submission."
+  },
+  {
+    "id": 56,
+    "question": "I discussed the project with one of my ......... who made some useful suggestions.",
+    "code": "",
+    "language": "",
+    "options": [
+      "cellmates",
+      "operators",
+      "guards",
+      "colleagues"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Colleagues' are people you work with, making them the appropriate people to discuss a project with."
+  },
+  {
+    "id": 57,
+    "question": "The ......... of these files will save a lot of space on your computer.",
+    "code": "",
+    "language": "",
+    "options": [
+      "division",
+      "operation",
+      "compression",
+      "pressure"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Compression' reduces the size of files, thereby saving space."
+  },
+  {
+    "id": 58,
+    "question": "We remember with ......... those who died defending our country.",
+    "code": "",
+    "language": "",
+    "options": [
+      "disregard",
+      "gratitude",
+      "inattention",
+      "carelessness"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Gratitude' means thankfulness, which is the appropriate sentiment for remembering those who died for their country."
+  },
+  {
+    "id": 59,
+    "question": "After finishing her work, she ......... for home.",
+    "code": "",
+    "language": "",
+    "options": [
+      "led",
+      "went",
+      "stood",
+      "headed"
+    ],
+    "correctAnswer": 3,
+    "explanation": "To 'head for' a place means to go in that direction. 'Headed for home' is a common phrase."
+  },
+  {
+    "id": 60,
+    "question": "The event is free and ......... off at 10 a.m.",
+    "code": "",
+    "language": "",
+    "options": [
+      "checks",
+      "kicks",
+      "takes",
+      "goes"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The phrasal verb 'kick off' means to start or begin, often used for events."
+  },
+  {
+    "id": 61,
+    "question": "Technicians ......... the engine's performance during the test.",
+    "code": "",
+    "language": "",
+    "options": [
+      "remember",
+      "regard",
+      "monitor",
+      "memorize"
+    ],
+    "correctAnswer": 2,
+    "explanation": "To 'monitor' means to observe and check the progress or quality of something over a period of time."
+  },
+  {
+    "id": 62,
+    "question": "Taking care of a baby is / an ......... task.",
+    "code": "",
+    "language": "",
+    "options": [
+      "never-ending",
+      "useless",
+      "inessential",
+      "insignificant"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Taking care of a baby is a continuous job, often described as 'never-ending'."
+  },
+  {
+    "id": 63,
+    "question": "In the emergency room, doctors have to ......... quick decisions to save a patient's life.",
+    "code": "",
+    "language": "",
+    "options": [
+      "perform",
+      "arrange",
+      "organize",
+      "make"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The correct collocation is to 'make a decision'."
+  },
+  {
+    "id": 64,
+    "question": "Everyone ......... out into the street to see what was happening.",
+    "code": "",
+    "language": "",
+    "options": [
+      "crashed",
+      "pushed",
+      "rushed",
+      "crushed"
+    ],
+    "correctAnswer": 2,
+    "explanation": "To 'rush out' means to move quickly and urgently, fitting the context of seeing what is happening."
+  },
+  {
+    "id": 65,
+    "question": "The old man ......... when he saw smoke coming out of the engine.",
+    "code": "",
+    "language": "",
+    "options": [
+      "panicked",
+      "backed",
+      "blocked",
+      "locked"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Seeing smoke from an engine is alarming, causing someone to 'panic' (feel sudden uncontrollable fear)."
+  },
+  {
+    "id": 66,
+    "question": "The surgical instruments must be ......... before use.",
+    "code": "",
+    "language": "",
+    "options": [
+      "fertile",
+      "fragile",
+      "sterile",
+      "immobile"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Surgical instruments must be 'sterile' (free from bacteria or other living microorganisms) to prevent infection."
+  },
+  {
+    "id": 67,
+    "question": "This powerful cleaner will ......... most stains from clothes.",
+    "code": "",
+    "language": "",
+    "options": [
+      "release",
+      "remove",
+      "avoid",
+      "protect"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Cleaners are used to 'remove' stains."
+  },
+  {
+    "id": 68,
+    "question": "This job ......... a college degree and a knowledge of computers.",
+    "code": "",
+    "language": "",
+    "options": [
+      "requires",
+      "acquires",
+      "inquires",
+      "enquires"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A job 'requires' (needs) certain qualifications like a degree."
+  },
+  {
+    "id": 69,
+    "question": "The window ......... open during the storm.",
+    "code": "",
+    "language": "",
+    "options": [
+      "threw",
+      "jumped",
+      "ran",
+      "flew"
+    ],
+    "correctAnswer": 3,
+    "explanation": "In strong winds (storm), a window can 'fly' open (open suddenly and violently)."
+  },{
+    "id": 70,
+    "question": "The pills should be started within the first five days after ......... begin.",
+    "code": "",
+    "language": "",
+    "options": [
+      "signals",
+      "symptoms",
+      "remarks",
+      "rest"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Medication is typically started after 'symptoms' (signs of illness) appear."
+  },
+  {
+    "id": 71,
+    "question": "I'm calling to ......... an appointment with Dr. Ali for my annual check-up.",
+    "code": "",
+    "language": "",
+    "options": [
+      "make",
+      "do",
+      "perform",
+      "order"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The correct collocation is to 'make an appointment'."
+  },
+  {
+    "id": 72,
+    "question": "While attempting to ......... his children from the fire, he tragically died.",
+    "code": "",
+    "language": "",
+    "options": [
+      "restrict",
+      "provide",
+      "invite",
+      "rescue"
+    ],
+    "correctAnswer": 3,
+    "explanation": "To 'rescue' means to save someone from a dangerous situation like a fire."
+  },
+  {
+    "id": 73,
+    "question": "A computer can ......... many tasks at once.",
+    "code": "",
+    "language": "",
+    "options": [
+      "form",
+      "make",
+      "carry out",
+      "at"
+    ],
+    "correctAnswer": 2,
+    "explanation": "To 'carry out' a task means to perform or complete it."
+  },
+  {
+    "id": 74,
+    "question": "Smokers are well aware ......... the dangers to their own health.",
+    "code": "",
+    "language": "",
+    "options": [
+      "from",
+      "of",
+      "on",
+      "into"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The adjective 'aware' is followed by the preposition 'of'."
+  },
+  {
+    "id": 75,
+    "question": "A big fire broke ......... in a forest and all the animals started to run away.",
+    "code": "",
+    "language": "",
+    "options": [
+      "out",
+      "away",
+      "in",
+      "relieve"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The phrasal verb 'break out' is used for fires or wars starting suddenly."
+  },
+  {
+    "id": 76,
+    "question": "Regular exercise can ......... depression and anxiety.",
+    "code": "",
+    "language": "",
+    "options": [
+      "increase",
+      "enhance",
+      "promote",
+      "relieve"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Exercise helps to 'relieve' (reduce or alleviate) negative feelings like depression."
+  },
+  {
+    "id": 77,
+    "question": "The airport was buzzing ......... activity as families gathered for holiday travel.",
+    "code": "",
+    "language": "",
+    "options": [
+      "on",
+      "with",
+      "by",
+      "from"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The phrase 'buzzing with activity' means full of energetic movement."
+  },
+  {
+    "id": 78,
+    "question": "I've never ......... fulfilled in this job, so I've finally decided to quit.",
+    "code": "",
+    "language": "",
+    "options": [
+      "sensed",
+      "realized",
+      "thought",
+      "felt"
+    ],
+    "correctAnswer": 3,
+    "explanation": "One 'feels' fulfilled (an emotional state)."
+  },
+  {
+    "id": 79,
+    "question": "The doctor used a ......... to listen to the patient's heartbeat.",
+    "code": "",
+    "language": "",
+    "options": [
+      "scalpel",
+      "tube",
+      "monitor",
+      "stethoscope"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A 'stethoscope' is the medical instrument used for listening to internal sounds of the body."
+  },
+  {
+    "id": 80,
+    "question": "In difficult moments, good people often appear to ......... hope to their communities.",
+    "code": "",
+    "language": "",
+    "options": [
+      "rise",
+      "get",
+      "take",
+      "bring"
+    ],
+    "correctAnswer": 3,
+    "explanation": "People 'bring' hope to others."
+  },
+  {
+    "id": 81,
+    "question": "It's the school's responsibility to care ......... the children during the day.",
+    "code": "",
+    "language": "",
+    "options": [
+      "for",
+      "on",
+      "with",
+      "in"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The phrasal verb 'care for' means to look after or provide for someone."
+  },
+  {
+    "id": 82,
+    "question": "You should focus ......... your studies to improve your grades.",
+    "code": "",
+    "language": "",
+    "options": [
+      "at",
+      "in",
+      "on",
+      "about"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The verb 'focus' is followed by the preposition 'on'."
+  },
+  {
+    "id": 83,
+    "question": "The doctor informed me that I had a severe ......... cold and prescribed plenty of rest.",
+    "code": "",
+    "language": "",
+    "options": [
+      "viral",
+      "mild",
+      "slight",
+      "trivial"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A 'viral' cold is caused by a virus. 'Severe' contradicts 'mild', 'slight', and 'trivial'."
+  },
+  {
+    "id": 84,
+    "question": "To avoid muscle strain, ......... sure to warm up before lifting weights.",
+    "code": "",
+    "language": "",
+    "options": [
+      "stay",
+      "make",
+      "do",
+      "have"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The phrase is 'make sure'."
+  },
+  {
+    "id": 85,
+    "question": "It took her a long time to recover ......... her illness.",
+    "code": "",
+    "language": "",
+    "options": [
+      "on",
+      "from",
+      "about",
+      "over"
+    ],
+    "correctAnswer": 1,
+    "explanation": "To 'recover from' an illness means to get better after being sick."
+  },
+  {
+    "id": 86,
+    "question": "People should learn to reflect ......... the importance of protecting the environment.",
+    "code": "",
+    "language": "",
+    "options": [
+      "at",
+      "in",
+      "on",
+      "with"
+    ],
+    "correctAnswer": 2,
+    "explanation": "To 'reflect on' something means to think deeply about it."
+  },
+  {
+    "id": 87,
+    "question": "She decided to trade her old car ......... a new model.",
+    "code": "",
+    "language": "",
+    "options": [
+      "at",
+      "in",
+      "on",
+      "for"
+    ],
+    "correctAnswer": 3,
+    "explanation": "To 'trade [something] for [something else]' means to exchange one thing for another."
+  },{
+    "id": 88,
+    "question": "She wept ......... relief when the doctor said the treatment was successful.",
+    "code": "",
+    "language": "",
+    "options": [
+      "with",
+      "in",
+      "on",
+      "for"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The correct preposition to use with 'wept' in this context is 'with', indicating the cause of the weeping (relief)."
+  },
+  {
+    "id": 89,
+    "question": "Prices continue to ......... despite government efforts.",
+    "code": "",
+    "language": "",
+    "options": [
+      "arise",
+      "rise",
+      "arouse",
+      "raise"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Rise' is an intransitive verb meaning to go up, which fits the context of prices increasing."
+  },
+  {
+    "id": 90,
+    "question": "Conflicts often ......... when communication fails.",
+    "code": "",
+    "language": "",
+    "options": [
+      "arise",
+      "rise",
+      "arouse",
+      "raise"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Arise' means to emerge or occur, which fits the context of conflicts appearing."
+  },
+  {
+    "id": 91,
+    "question": "The charity hopes to ......... enough money for the new hospital.",
+    "code": "",
+    "language": "",
+    "options": [
+      "arise",
+      "rise",
+      "arouse",
+      "raise"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Raise' is a transitive verb meaning to collect or gather (money)."
+  },
+  {
+    "id": 92,
+    "question": "I attended a ......... meeting, which was very exhausting.",
+    "code": "",
+    "language": "",
+    "options": [
+      "four-hour",
+      "four hours",
+      "four hours'",
+      "four hour's"
+    ],
+    "correctAnswer": 0,
+    "explanation": "When a number and a noun form a compound adjective before another noun, they are hyphenated and the noun is singular (e.g., 'four-hour meeting')."
+  },
+  {
+    "id": 93,
+    "question": "A nurse came to his room to administer the medication. The synonym of 'administer' is .........",
+    "code": "",
+    "language": "",
+    "options": [
+      "stop",
+      "remove",
+      "give",
+      "avoid"
+    ],
+    "correctAnswer": 2,
+    "explanation": "To 'administer' medication means to give or apply it."
+  },
+  {
+    "id": 94,
+    "question": "Snow and ice have caused chaos on the roads. The antonym of 'chaos' is .........",
+    "code": "",
+    "language": "",
+    "options": [
+      "confusion",
+      "discomfort",
+      "disorder",
+      "harmony"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Chaos' means complete disorder. Its antonym is 'harmony' or order."
+  },
+  {
+    "id": 95,
+    "question": "They had to finish the construction work on time. The synonym of 'construction' is .........",
+    "code": "",
+    "language": "",
+    "options": [
+      "building",
+      "demolition",
+      "destruction",
+      "devastation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Construction' refers to the building of something."
+  },
+  {
+    "id": 96,
+    "question": "The news of her father's death was heartbreaking. The antonym of 'heartbreaking' is .........",
+    "code": "",
+    "language": "",
+    "options": [
+      "uplifting",
+      "destructive",
+      "painful",
+      "sorrowful"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Heartbreaking' means causing great sadness. 'Uplifting' means inspiring happiness or hope."
+  }
+]

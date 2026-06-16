@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "question": "She said that she ......... to the party next weekend.",
+    "code": "",
+    "language": "",
+    "options": ["is going", "was going", "goes", "will go"],
+    "correctAnswer": 1,
+    "explanation": "In reported speech, future reference shifts back one tense. 'will go' becomes 'was going'."
+  },
+  {
+    "id": 2,
+    "question": "He told me he ......... the project last week.",
+    "code": "",
+    "language": "",
+    "options": ["finished", "has finished", "had finished", "finishes"],
+    "correctAnswer": 2,
+    "explanation": "In reported speech, Present Perfect becomes Past Perfect when the reporting verb is past."
+  },
+  {
+    "id": 3,
+    "question": "'I love chocolate,' she said. -> She said (that) she ......... chocolate.",
+    "code": "",
+    "language": "",
+    "options": ["loves", "loved", "has loved", "would love"],
+    "correctAnswer": 1,
+    "explanation": "Present Simple in direct speech becomes Past Simple in reported speech (with past reporting verb)."
+  },
+  {
+    "id": 4,
+    "question": "'I can help you,' he said. -> He said (that) he ......... me.",
+    "code": "",
+    "language": "",
+    "options": ["can help", "could help", "would help", "helped"],
+    "correctAnswer": 1,
+    "explanation": "Modal 'can' becomes 'could' in reported speech when the reporting verb is past."
+  },
+  {
+    "id": 5,
+    "question": "'I am studying hard,' the student said. -> The student said (that) he ......... hard.",
+    "code": "",
+    "language": "",
+    "options": ["is studying", "was studying", "studies", "studied"],
+    "correctAnswer": 1,
+    "explanation": "Present Continuous becomes Past Continuous in reported speech."
+  },
+  {
+    "id": 6,
+    "question": "'I have never been to Paris,' she said. -> She said (that) she ......... never ......... to Paris.",
+    "code": "",
+    "language": "",
+    "options": ["has / been", "had / been", "have / been", "would / go"],
+    "correctAnswer": 1,
+    "explanation": "Present Perfect becomes Past Perfect in reported speech with past reporting verb."
+  },
+  {
+    "id": 7,
+    "question": "'I must finish this today,' he said. -> He said (that) he ......... finish it that day.",
+    "code": "",
+    "language": "",
+    "options": ["must", "had to", "could", "would"],
+    "correctAnswer": 1,
+    "explanation": "Modal 'must' becomes 'had to' in reported speech with past reporting verb."
+  },
+  {
+    "id": 8,
+    "question": "'I'll call you tomorrow,' she promised. -> She promised (that) she ......... me the next day.",
+    "code": "",
+    "language": "",
+    "options": ["will call", "would call", "calls", "called"],
+    "correctAnswer": 1,
+    "explanation": "Future Simple becomes conditional 'would' in reported speech with past reporting verb."
+  },
+  {
+    "id": 9,
+    "question": "The teacher asked the student, 'What ......... you ......... ?'",
+    "code": "",
+    "language": "",
+    "options": ["do / do", "are / doing", "did / do", "will / do"],
+    "correctAnswer": 1,
+    "explanation": "In questions, reported speech uses the same tense shift but maintains question word and structure."
+  },
+  {
+    "id": 10,
+    "question": "'I should have studied more,' he said. -> He said (that) he ......... studied more.",
+    "code": "",
+    "language": "",
+    "options": ["should have", "should", "had should", "could have"],
+    "correctAnswer": 0,
+    "explanation": "Modal perfects like 'should have' remain unchanged in reported speech when reporting verb is past."
+  }
+]

@@ -1,0 +1,1220 @@
+[
+   {
+    "id": 90,
+    "question": "The .............. refers to the whole space, including all stars and planets.",
+    "code": "",
+    "language": "",
+    "options": ["earth", "globe", "world", "universe"],
+    "correctAnswer": 3,
+    "explanation": "The universe includes all matter, stars, planets, galaxies, and space."
+  },
+  {
+    "id": 91,
+    "question": "His letter was so confusing that I could hardly .............. any sense of it at all.",
+    "code": "",
+    "language": "",
+    "options": ["gain", "lack", "do", "make"],
+    "correctAnswer": 3,
+    "explanation": "The correct expression is 'make sense of', meaning to understand something."
+  },
+  {
+    "id": 92,
+    "question": "It is hard to walk in space because there is no ..............",
+    "code": "",
+    "language": "",
+    "options": ["spin", "gravity", "weight", "air"],
+    "correctAnswer": 1,
+    "explanation": "Walking normally is difficult in space because of the lack of gravity."
+  },
+  {
+    "id": 93,
+    "question": "People were astonished on watching the spacecraft .............. into the sky.",
+    "code": "",
+    "language": "",
+    "options": ["lunch", "launch", "loss", "loan"],
+    "correctAnswer": 1,
+    "explanation": "'Launch' is the correct word used for sending a spacecraft into space."
+  },
+  {
+    "id": 94,
+    "question": "Space .............. costs a fortune.",
+    "code": "",
+    "language": "",
+    "options": ["explanation", "exemption", "exploration", "expectation"],
+    "correctAnswer": 2,
+    "explanation": "'Space exploration' refers to investigating outer space and is very expensive."
+  },
+  {
+    "id": 95,
+    "question": "The prime minister is going on an urgent .............. to Japan tomorrow.",
+    "code": "",
+    "language": "",
+    "options": ["mission", "mansion", "mention", "motion"],
+    "correctAnswer": 0,
+    "explanation": "A mission is an important official task or journey."
+  },
+  {
+    "id": 96,
+    "question": "The air around us is .............. . We can't see it.",
+    "code": "",
+    "language": "",
+    "options": ["incredible", "incorrect", "invisible", "impossible"],
+    "correctAnswer": 2,
+    "explanation": "'Invisible' means unable to be seen."
+  },
+  {
+    "id": 97,
+    "question": "I was .............. by Nelson Mandela as he was a great man.",
+    "code": "",
+    "language": "",
+    "options": ["prescribed", "inspired", "described", "interested"],
+    "correctAnswer": 1,
+    "explanation": "'Inspired' means motivated or influenced positively by someone."
+  },
+  {
+    "id": 98,
+    "question": ".............. cars are cheap nowadays.",
+    "code": "",
+    "language": "",
+    "options": ["Use", "Using", "Misuse", "Used"],
+    "correctAnswer": 3,
+    "explanation": "'Used cars' means second-hand cars that have been owned before."
+  },
+  {
+    "id": 99,
+    "question": "Astronomers study .............. as their gravity is so strong that not even light can escape.",
+    "code": "",
+    "language": "",
+    "options": ["misconceptions", "boundaries", "opportunities", "black holes"],
+    "correctAnswer": 3,
+    "explanation": "Black holes have gravitational forces so strong that even light cannot escape."
+  },
+  {
+    "id": 100,
+    "question": "The prisoner made a daring .............. through a tunnel he had secretly dug.",
+    "code": "",
+    "language": "",
+    "options": ["curiosity", "robbery", "escape", "horizon"],
+    "correctAnswer": 2,
+    "explanation": "'Escape' means getting free from confinement or imprisonment."
+  },
+  {
+    "id": 101,
+    "question": "The cause of the strange lights over the forest remains a complete ..............",
+    "code": "",
+    "language": "",
+    "options": ["dimension", "mystery", "trapdoor", "gateway"],
+    "correctAnswer": 1,
+    "explanation": "A mystery is something difficult or impossible to explain or understand."
+  },
+  {
+    "id": 102,
+    "question": "The river acts as a natural .............. separating the two regions.",
+    "code": "",
+    "language": "",
+    "options": ["boundary", "balance", "ability", "gateway"],
+    "correctAnswer": 0,
+    "explanation": "A boundary is a line or feature that separates two areas."
+  }, {
+    "id": 103,
+    "question": "Scientists say that nothing can return once it crosses the ............ of a black hole.",
+    "code": "",
+    "language": "",
+    "options": [
+      "limit",
+      "river",
+      "dimension",
+      "event horizon"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Event horizon' is the boundary around a black hole beyond which nothing, not even light, can escape."
+  },
+  {
+    "id": 104,
+    "question": "Winning that scholarship gave her an incredible ............ to study at a world-class university.",
+    "code": "",
+    "language": "",
+    "options": [
+      "river",
+      "guardian",
+      "opportunity",
+      "universe"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Opportunity' means a chance or favourable circumstance, fitting the context of studying at a top university."
+  },
+  {
+    "id": 105,
+    "question": "Some scientists believe there are hidden ............ beyond those we can perceive.",
+    "code": "",
+    "language": "",
+    "options": [
+      "monster",
+      "boundaries",
+      "bridges",
+      "dimensions"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Dimensions' refers to planes of existence beyond our perceptible three-dimensional world, a concept in theoretical physics."
+  },
+  {
+    "id": 106,
+    "question": "His endless ............ led him to explore abandoned buildings just to see what was inside.",
+    "code": "",
+    "language": "",
+    "options": [
+      "foolishness",
+      "fascination",
+      "stupidity",
+      "curiosity"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Curiosity' describes a strong desire to know or learn something, motivating the exploration described."
+  },
+  {
+    "id": 107,
+    "question": "The magician disappeared through a hidden ............ in the stage floor.",
+    "code": "",
+    "language": "",
+    "options": [
+      "boundary",
+      "trapdoor",
+      "road",
+      "lane"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Trapdoor' is a hinged or removable section of a floor or stage, commonly used by magicians."
+  },
+  {
+    "id": 108,
+    "question": "As the sun went down, the sky turned red near the ............",
+    "code": "",
+    "language": "",
+    "options": [
+      "horizon",
+      "gateway",
+      "opportunity",
+      "mystery"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Horizon' is the line where the sky meets the earth, where the sun appears to set."
+  },
+  {
+    "id": 109,
+    "question": "The idea that the Moon gives off its own light is a common ............",
+    "code": "",
+    "language": "",
+    "options": [
+      "opportunity",
+      "curiosity",
+      "misconception",
+      "boundary"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Misconception' means a false or incorrect belief; the Moon reflects sunlight rather than producing its own light."
+  },
+  {
+    "id": 110,
+    "question": "The air inside the tank was so tightly packed that it became ............",
+    "code": "",
+    "language": "",
+    "options": [
+      "dense",
+      "cosmic",
+      "invisible",
+      "compressed"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Compressed' describes air or gas that has been squeezed into a smaller space under pressure."
+  },
+  {
+    "id": 111,
+    "question": "Professional ............ often spend years observing distant stars and galaxies.",
+    "code": "",
+    "language": "",
+    "options": [
+      "photographers",
+      "astronauts",
+      "astronomers",
+      "astrologers"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Astronomers' are scientists who study celestial objects such as stars and galaxies."
+  },
+  {
+    "id": 112,
+    "question": "Be careful not to ............ the metal rod; it's supposed to stay perfectly straight.",
+    "code": "",
+    "language": "",
+    "options": [
+      "shake",
+      "bend",
+      "stretch",
+      "snap"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Bend' means to force something into a curve or angle, which would ruin a rod meant to stay straight."
+  },
+  {
+    "id": 113,
+    "question": "A tall mountain cast a long ............ over the village at sunset.",
+    "code": "",
+    "language": "",
+    "options": [
+      "shadow",
+      "beam",
+      "glow",
+      "ray"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Shadow' is the dark area produced when an object blocks light, as a mountain would at sunset."
+  },
+  {
+    "id": 114,
+    "question": "Some scientists have proposed new ............ to explain black holes.",
+    "code": "",
+    "language": "",
+    "options": [
+      "facts",
+      "discoveries",
+      "rules",
+      "theories"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Theories' are sets of reasoned explanations for phenomena, appropriate when scientists propose ideas about black holes."
+  },
+  {
+    "id": 115,
+    "question": "The company earned a good ............ for its honesty and quality products.",
+    "code": "",
+    "language": "",
+    "options": [
+      "appearance",
+      "advertisement",
+      "reputation",
+      "influence"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Reputation' is the general opinion held about a person or company based on past actions."
+  },
+  {
+    "id": 116,
+    "question": "Astronomers study ............ events that occur far beyond Earth's atmosphere.",
+    "code": "",
+    "language": "",
+    "options": [
+      "local",
+      "cosmic",
+      "magnetic",
+      "digital"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Cosmic' relates to the universe or outer space, fitting events studied by astronomers beyond Earth."
+  },
+  {
+    "id": 117,
+    "question": "Lead is a very ............ metal, much heavier than aluminium.",
+    "code": "",
+    "language": "",
+    "options": [
+      "flexible",
+      "dense",
+      "soft",
+      "smooth"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Dense' describes a substance with a high mass per unit volume; lead is notably denser than aluminium."
+  },
+  {
+    "id": 118,
+    "question": "A black hole's ............ is a point where all its mass is concentrated.",
+    "code": "",
+    "language": "",
+    "options": [
+      "surface",
+      "ring",
+      "singularity",
+      "cloud"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Singularity' is the point at the centre of a black hole where density becomes infinite and known physics breaks down."
+  },
+  {
+    "id": 119,
+    "question": "Scientists discovered several new ............ beyond our own.",
+    "code": "",
+    "language": "",
+    "options": [
+      "galaxies",
+      "comets",
+      "clouds",
+      "asteroids"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Galaxies' are vast systems of stars; discovering ones beyond our own Milky Way fits this astronomical context."
+  },
+  {
+    "id": 120,
+    "question": "Our solar system is part of the ............ known as the Milky Way.",
+    "code": "",
+    "language": "",
+    "options": [
+      "planet",
+      "constellation",
+      "nebula",
+      "galaxy"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Galaxy' is the correct term; the Milky Way is the galaxy containing our solar system."
+  },{
+    "id": 121,
+    "question": "Many people have an irrational ............ of flying, even though it's very safe.",
+    "code": "",
+    "language": "",
+    "options": [
+      "fear",
+      "space",
+      "star",
+      "chance"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Fear' describes an irrational emotional response to something perceived as dangerous, here applied to flying."
+  },
+  {
+    "id": 122,
+    "question": "Ancient legends tell of terrible ............ that lived beneath the mountains.",
+    "code": "",
+    "language": "",
+    "options": [
+      "galaxies",
+      "telescopes",
+      "monsters",
+      "guardians"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Monsters' are terrifying fictional creatures commonly described in ancient legends and myths."
+  },
+  {
+    "id": 123,
+    "question": "The huge snake tried to ............ its prey in one quick motion.",
+    "code": "",
+    "language": "",
+    "options": [
+      "remain",
+      "swallow",
+      "drink",
+      "imagine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Swallow' means to cause food or prey to pass down the throat, which is what a snake does with its prey."
+  },
+  {
+    "id": 124,
+    "question": "The castle gate was watched day and night by a loyal ............",
+    "code": "",
+    "language": "",
+    "options": [
+      "tragedian",
+      "historian",
+      "comedian",
+      "guardian"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Guardian' is a person who guards or protects, fitting someone watching a castle gate day and night."
+  },
+  {
+    "id": 125,
+    "question": "............ spend years perfecting visual effects to make their films realistic.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Moviemakers",
+      "Guardians",
+      "Explorers",
+      "Scientists"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Moviemakers' are the people who create films and would logically spend years perfecting visual effects."
+  },
+  {
+    "id": 126,
+    "question": "The red rose is often used to ............ love and beauty.",
+    "code": "",
+    "language": "",
+    "options": [
+      "remind",
+      "present",
+      "represent",
+      "recycle"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Represent' means to symbolise or stand for something; the red rose is a classic symbol of love and beauty."
+  },
+  {
+    "id": 127,
+    "question": "Climbing the ice mountain was full of excitement and real ............",
+    "code": "",
+    "language": "",
+    "options": [
+      "feature",
+      "danger",
+      "safety",
+      "understanding"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Danger' refers to the possibility of harm or risk, which is real when climbing an ice mountain."
+  },
+  {
+    "id": 128,
+    "question": "Traveling alone through the desert was the greatest ............ of her life.",
+    "code": "",
+    "language": "",
+    "options": [
+      "adventure",
+      "myth",
+      "stability",
+      "routine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Adventure' describes an exciting or daring experience, perfectly matching a solo desert journey."
+  },
+  {
+    "id": 129,
+    "question": "The telescope captured light from distant ............ billions of years old.",
+    "code": "",
+    "language": "",
+    "options": [
+      "valleys",
+      "villages",
+      "horizons",
+      "galaxies"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Galaxies' are vast collections of stars billions of light-years away, observable through powerful telescopes."
+  },
+  {
+    "id": 130,
+    "question": "Her strongest ............ was to travel the world and see every continent.",
+    "code": "",
+    "language": "",
+    "options": [
+      "desire",
+      "fear",
+      "phobia",
+      "attention"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Desire' means a strong wish or longing, fitting her deep motivation to travel the world."
+  },
+  {
+    "id": 131,
+    "question": "The stranger gave me a ............ smile that made me wonder what he was thinking.",
+    "code": "",
+    "language": "",
+    "options": [
+      "symbolic",
+      "safe",
+      "dangerous",
+      "mysterious"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Mysterious' describes something that is difficult to understand or explain, fitting a smile that made someone wonder."
+  },
+  {
+    "id": 132,
+    "question": "Astronauts must train to survive in the freezing emptiness of ............",
+    "code": "",
+    "language": "",
+    "options": [
+      "vacuum",
+      "space",
+      "location",
+      "place"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Space' is the vast, cold, airless expanse beyond Earth's atmosphere where astronauts operate."
+  },
+  {
+    "id": 133,
+    "question": "Powerful ............ allow scientists to observe planets far beyond our solar system.",
+    "code": "",
+    "language": "",
+    "options": [
+      "telescopes",
+      "telegrams",
+      "glasses",
+      "eyes"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Telescopes' are optical instruments used to observe distant objects in space."
+  },
+  {
+    "id": 134,
+    "question": "The live news ............ was interrupted by a sudden power failure.",
+    "code": "",
+    "language": "",
+    "options": [
+      "service",
+      "broadsword",
+      "broadband",
+      "broadcast"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Broadcast' refers to a live transmission of news or programmes on television or radio."
+  },
+  {
+    "id": 135,
+    "question": "We need to ............ old equipment with new technology to improve efficiency.",
+    "code": "",
+    "language": "",
+    "options": [
+      "reuse",
+      "recycle",
+      "replace",
+      "represent"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Replace' means to substitute something old with something new, fitting the context of upgrading equipment."
+  },
+  {
+    "id": 136,
+    "question": "The story of the giant sea serpent turned out to be just a / an ............",
+    "code": "",
+    "language": "",
+    "options": [
+      "myth",
+      "legend",
+      "fable",
+      "monster"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Myth' is a traditional story often involving supernatural creatures, fitting a tale of a giant sea serpent."
+  },
+  {
+    "id": 137,
+    "question": "Scientists found clear ............ that water once existed on Mars.",
+    "code": "",
+    "language": "",
+    "options": [
+      "example",
+      "evidence",
+      "reason",
+      "explanation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Evidence' refers to facts or signs that indicate something is true, here supporting the existence of water on Mars."
+  },
+  {
+    "id": 138,
+    "question": "Due to bad weather, the rocket launch had to be ............ until next week.",
+    "code": "",
+    "language": "",
+    "options": [
+      "postponed",
+      "hidden",
+      "revealed",
+      "accepted"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Postponed' means delayed to a later time, which is what happens to a launch rescheduled due to bad weather."
+  },{
+    "id": 139,
+    "question": "The idea that time can flow backward is fascinating but still ............",
+    "code": "",
+    "language": "",
+    "options": [
+      "unpacked",
+      "unpaid",
+      "unplaced",
+      "unproven"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Unproven' means not yet established as true or valid, fitting an idea that remains scientifically unconfirmed."
+  },
+  {
+    "id": 140,
+    "question": "Astronauts performed a dangerous ............ outside the spacecraft to make repairs.",
+    "code": "",
+    "language": "",
+    "options": [
+      "spaceship",
+      "spacewalk",
+      "spacesuit",
+      "spacebar"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Spacewalk' is the term for an activity performed by an astronaut outside a spacecraft in space."
+  },
+  {
+    "id": 141,
+    "question": "She decided to ............ in astrophysics during her studies.",
+    "code": "",
+    "language": "",
+    "options": [
+      "specialize",
+      "generalize",
+      "realize",
+      "emphasize"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Specialize' means to concentrate on a particular subject or skill, fitting a student focusing on astrophysics."
+  },
+  {
+    "id": 142,
+    "question": "The telescope managed to ............ a clear image of the black hole.",
+    "code": "",
+    "language": "",
+    "options": [
+      "catch",
+      "capture",
+      "hold",
+      "keep"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Capture' means to record or obtain something, commonly used when a telescope records an image."
+  },
+  {
+    "id": 143,
+    "question": "The ancient volcano created a ............ sound as it erupted.",
+    "code": "",
+    "language": "",
+    "options": [
+      "fearsome",
+      "soft",
+      "angry",
+      "weak"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Fearsome' means causing great fear or awe, fitting the terrifying sound of a volcanic eruption."
+  },
+  {
+    "id": 144,
+    "question": "Scientists can sometimes ............ how stars will change over time.",
+    "code": "",
+    "language": "",
+    "options": [
+      "protect",
+      "predict",
+      "prevent",
+      "protest"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Predict' means to forecast or estimate a future event based on knowledge, which scientists do with stellar evolution."
+  },
+  {
+    "id": 145,
+    "question": "A ............ black hole can contain the mass of billions of suns.",
+    "code": "",
+    "language": "",
+    "options": [
+      "minor",
+      "minute",
+      "supermassive",
+      "little"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Supermassive' describes black holes of extraordinary size and mass, billions of times that of the Sun."
+  },
+  {
+    "id": 146,
+    "question": "Stars are born, live, and die — they constantly ............",
+    "code": "",
+    "language": "",
+    "options": [
+      "revolve",
+      "involve",
+      "evolve",
+      "resolve"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Evolve' means to develop or change gradually over time, fitting the continuous lifecycle of stars."
+  },
+  {
+    "id": 147,
+    "question": "Earth's ............ pull keeps the moon moving in its orbit.",
+    "code": "",
+    "language": "",
+    "options": [
+      "organizational",
+      "gravitational",
+      "international",
+      "operational"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Gravitational' relates to gravity, the force responsible for keeping the Moon in orbit around Earth."
+  },
+  {
+    "id": 148,
+    "question": "The black hole is so strong that nothing can ............ its gravity.",
+    "code": "",
+    "language": "",
+    "options": [
+      "contain",
+      "avoid",
+      "escape",
+      "pass"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Escape' means to break free from a force or situation; nothing can escape a black hole's gravitational pull."
+  },
+  {
+    "id": 149,
+    "question": "The extreme pressure could ............ anything caught inside the black hole.",
+    "code": "",
+    "language": "",
+    "options": [
+      "splash",
+      "crash",
+      "crush",
+      "trash"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Crush' means to compress with great force, which is what the extreme pressure inside a black hole would do."
+  },
+  {
+    "id": 150,
+    "question": "Many galaxies, like the Milky Way, have a ............ shape.",
+    "code": "",
+    "language": "",
+    "options": [
+      "spiral",
+      "viral",
+      "naval",
+      "central"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Spiral' describes the distinctive pinwheel shape of galaxies like the Milky Way."
+  },
+  {
+    "id": 151,
+    "question": "A black hole is created when a ............ star collapses under its own gravity.",
+    "code": "",
+    "language": "",
+    "options": [
+      "tiny",
+      "burning",
+      "passive",
+      "massive"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Massive' means extremely large in size or mass; black holes form from the collapse of very massive stars."
+  },
+  {
+    "id": 152,
+    "question": "Some materials can ............ on water because they are less dense.",
+    "code": "",
+    "language": "",
+    "options": [
+      "float",
+      "swim",
+      "raise",
+      "fly"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Float' means to rest or move on the surface of a liquid, which less dense materials naturally do."
+  },
+  {
+    "id": 153,
+    "question": "The Sun makes up most of the total ............ of the Solar System.",
+    "code": "",
+    "language": "",
+    "options": [
+      "area",
+      "weight",
+      "mass",
+      "pressure"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Mass' refers to the amount of matter in an object; the Sun contains about 99.8% of the Solar System's total mass."
+  },
+  {
+    "id": 154,
+    "question": "............ is the line where the earth or the sky seems to meet.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Weather",
+      "Climate",
+      "Atmosphere",
+      "Horizon"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Horizon' is the apparent line that separates the earth from the sky when viewed from a distance."
+  },
+  {
+    "id": 155,
+    "question": "............ means the point in a black hole where matter is crushed to infinite density.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Plurality",
+      "Singularity",
+      "Equality",
+      "Quality"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Singularity' is the point at the centre of a black hole where density becomes infinite and the laws of physics break down."
+  },
+  {
+    "id": 156,
+    "question": "............ is the force that pulls objects toward each other, like Earth pulling us down.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Gravity",
+      "Density",
+      "Capacity",
+      "Diversity"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Gravity' is the fundamental force of attraction between objects with mass, keeping us on the ground."
+  },{
+    "id": 157,
+    "question": "............ is another word for the universe, often used in poetry or science.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Jupiter",
+      "Cosmos",
+      "Venus",
+      "Mercury"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Cosmos' is a term for the universe as a whole, commonly used in both scientific and poetic contexts."
+  },
+  {
+    "id": 158,
+    "question": "This invention opened many doors ............ new scientific opportunities.",
+    "code": "",
+    "language": "",
+    "options": [
+      "to",
+      "about",
+      "on",
+      "out"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'To' is the correct preposition here — 'opened doors to' is the standard collocation meaning gave access to new opportunities."
+  },
+  {
+    "id": 159,
+    "question": "The spacecraft stayed ............ around the planet for weeks.",
+    "code": "",
+    "language": "",
+    "options": [
+      "on orbit",
+      "to orbit",
+      "in orbit",
+      "through orbit"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'In orbit' is the correct phrase describing a spacecraft circling a planet."
+  },
+  {
+    "id": 160,
+    "question": "Scientists still cannot fully explain how stars give ............ energy for billions of years.",
+    "code": "",
+    "language": "",
+    "options": [
+      "up",
+      "in",
+      "away",
+      "off"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Give off' means to emit or radiate something, here referring to stars releasing energy over billions of years."
+  },
+  {
+    "id": 161,
+    "question": "The horror movie was so ............ that I couldn't sleep all night.",
+    "code": "",
+    "language": "",
+    "options": [
+      "frightened",
+      "frightening",
+      "frighten",
+      "fright"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Frightening' is an adjective describing something that causes fear; the movie itself is frightening, not frightened."
+  },
+  {
+    "id": 162,
+    "question": "Don't forget to ............ the alarm before you go to sleep.",
+    "code": "",
+    "language": "",
+    "options": [
+      "make",
+      "set",
+      "sit",
+      "put"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Set' is the correct collocate with 'alarm' — we say 'set the alarm', not make, sit, or put."
+  },
+  {
+    "id": 163,
+    "question": "The satellite managed to ............ a photograph of the first clear image of a black hole.",
+    "code": "",
+    "language": "",
+    "options": [
+      "do",
+      "make",
+      "capture",
+      "catch"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Capture' is the standard verb used when recording or obtaining an image with a camera or satellite."
+  },
+  {
+    "id": 164,
+    "question": "Some people think black holes can suck ............ everything near them.",
+    "code": "",
+    "language": "",
+    "options": [
+      "away",
+      "in",
+      "off",
+      "up"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Suck up' means to draw in or absorb completely, fitting the way black holes pull in surrounding matter."
+  },
+  {
+    "id": 165,
+    "question": "Scientists call the event horizon \"the point of ............\" beyond which nothing escapes.",
+    "code": "",
+    "language": "",
+    "options": [
+      "no return",
+      "no response",
+      "no end",
+      "no exist"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'No return' completes the phrase 'point of no return', meaning a threshold past which something cannot be undone or reversed."
+  },
+  {
+    "id": 166,
+    "question": "Hurry up! We've ............ time — the exam starts in five minutes!",
+    "code": "",
+    "language": "",
+    "options": [
+      "run out",
+      "run out of",
+      "run away",
+      "run off"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Run out of' is a phrasal verb meaning to have used up all of something, here referring to time."
+  },
+  {
+    "id": 167,
+    "question": "The detective found an important ............ that helped him identify the thief.",
+    "code": "",
+    "language": "",
+    "options": [
+      "glue",
+      "clue",
+      "role",
+      "claw"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Clue' is a piece of evidence or information that helps solve a mystery or crime."
+  },
+  {
+    "id": 168,
+    "question": "The newspaper article was completely ............ and gave the wrong impression.",
+    "code": "",
+    "language": "",
+    "options": [
+      "misleading",
+      "honest",
+      "helpful",
+      "reasonable"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Misleading' means giving a false or incorrect impression, which matches an article that gave the wrong impression."
+  },
+  {
+    "id": 169,
+    "question": "A famous ............ was called to investigate the mysterious disappearance.",
+    "code": "",
+    "language": "",
+    "options": [
+      "journalist",
+      "actor",
+      "lawyer",
+      "detective"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Detective' is someone who investigates crimes or mysterious events, fitting the context perfectly."
+  },
+  {
+    "id": 170,
+    "question": "Suddenly, the lights ............ and everyone screamed in surprise.",
+    "code": "",
+    "language": "",
+    "options": [
+      "went out",
+      "went wrong",
+      "went off",
+      "went away"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Went out' means the lights stopped working or were extinguished, causing everyone to scream in surprise."
+  },
+  {
+    "id": 171,
+    "question": "It took years to ............ the mystery of the missing scientist.",
+    "code": "",
+    "language": "",
+    "options": [
+      "hide",
+      "solve",
+      "imagine",
+      "cause"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Solve' means to find the answer or explanation for a problem or mystery."
+  },
+  {
+    "id": 172,
+    "question": "The film used several ............ to trick the audience into suspecting the wrong person.",
+    "code": "",
+    "language": "",
+    "options": [
+      "secrets",
+      "keys",
+      "red herrings",
+      "confessions"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Red herrings' are misleading clues designed to divert attention away from the truth, commonly used in mystery films."
+  },
+  {
+    "id": 173,
+    "question": "He finally admitted that he was ............ of stealing the painting and was sent to prison.",
+    "code": "",
+    "language": "",
+    "options": [
+      "innocent",
+      "doubtful",
+      "ashamed",
+      "guilty"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Guilty' means having committed a crime or offence; admitting guilt led to his imprisonment."
+  },
+  {
+    "id": 174,
+    "question": "The detective worked hard to ............ the truth hidden behind the lies.",
+    "code": "",
+    "language": "",
+    "options": [
+      "reveal",
+      "ignore",
+      "cover",
+      "hide"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Reveal' means to make known something that was previously hidden or secret, which is the detective's goal."
+  }, {
+    "id": 175,
+    "question": "A few of the jewels seem to have ............ missing from the box.",
+    "code": "",
+    "language": "",
+    "options": [
+      "left",
+      "done",
+      "gone",
+      "disappeared"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Gone' is correct here — 'seem to have gone missing' is a natural English collocation meaning they have disappeared."
+  },
+  {
+    "id": 176,
+    "question": "Look at that massive star. The synonym of \"massive\" is ............",
+    "code": "",
+    "language": "",
+    "options": [
+      "small",
+      "tiny",
+      "gigantic",
+      "narrow"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Gigantic' means extremely large, making it the correct synonym for 'massive'."
+  },
+  {
+    "id": 177,
+    "question": "The planet became invisible as it moved behind the sun. The antonym of \"invisible\" is ............",
+    "code": "",
+    "language": "",
+    "options": [
+      "unseen",
+      "hidden",
+      "seen",
+      "concealed"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Seen' means able to be perceived by the eye, which is the direct opposite (antonym) of 'invisible'."
+  },
+  {
+    "id": 178,
+    "question": "The film was so frightening. The synonym of \"frightening\" here is ............",
+    "code": "",
+    "language": "",
+    "options": [
+      "funny",
+      "relaxing",
+      "dreadful",
+      "peaceful"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Dreadful' means causing fear or terror, making it the correct synonym for 'frightening'."
+  },
+  {
+    "id": 179,
+    "question": "His disappearance remained mysterious. The synonym of \"mysterious\" here is ............",
+    "code": "",
+    "language": "",
+    "options": [
+      "known",
+      "obvious",
+      "normal",
+      "unknown"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Unknown' means not known or unexplained, closely matching the meaning of 'mysterious' in this context."
+  },
+  {
+    "id": 180,
+    "question": "He made a small mistake while writing his report. The synonym of \"mistake\" is ............",
+    "code": "",
+    "language": "",
+    "options": [
+      "success",
+      "truth",
+      "choice",
+      "error"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Error' means a mistake or inaccuracy, making it the correct synonym for 'mistake'."
+  },
+  {
+    "id": 181,
+    "question": "She decided to take the chance and travel alone. The synonym of \"chance\" is ............",
+    "code": "",
+    "language": "",
+    "options": [
+      "rule",
+      "mistake",
+      "plan",
+      "opportunity"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Opportunity' means a favourable situation or chance, making it the correct synonym for 'chance'."
+  }
+]

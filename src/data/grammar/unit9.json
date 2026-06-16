@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "question": "The girl ......... is playing in the garden is my sister.",
+    "code": "",
+    "language": "",
+    "options": ["who", "which", "that", "whose"],
+    "correctAnswer": 2,
+    "explanation": "Use 'that' or 'who' for people in relative clauses. 'that' is also acceptable here."
+  },
+  {
+    "id": 2,
+    "question": "The book ......... I bought last month is very interesting.",
+    "code": "",
+    "language": "",
+    "options": ["that", "which", "where", "whose"],
+    "correctAnswer": 0,
+    "explanation": "Use 'that' or 'which' for things. 'that' is more common in restrictive clauses."
+  },
+  {
+    "id": 3,
+    "question": "The man ......... we met yesterday is a doctor.",
+    "code": "",
+    "language": "",
+    "options": ["who", "whom", "that", "whose"],
+    "correctAnswer": 2,
+    "explanation": "'that' works for people as the object of a relative clause, though 'whom' is technically correct."
+  },
+  {
+    "id": 4,
+    "question": "This is the house ......... my parents were born.",
+    "code": "",
+    "language": "",
+    "options": ["where", "in which", "that", "which"],
+    "correctAnswer": 0,
+    "explanation": "Use 'where' for place, or 'in which' with preposition moved to the end."
+  },
+  {
+    "id": 5,
+    "question": "The student ......... father is a teacher studies very hard.",
+    "code": "",
+    "language": "",
+    "options": ["that", "who", "whose", "which"],
+    "correctAnswer": 2,
+    "explanation": "'whose' indicates possession or relationship between the student and his father."
+  },
+  {
+    "id": 6,
+    "question": "My phone, ......... I bought last year, is starting to break.",
+    "code": "",
+    "language": "",
+    "options": ["that", "which", "who", "where"],
+    "correctAnswer": 1,
+    "explanation": "Non-restrictive relative clause (with commas) uses 'which' for things in formal English."
+  },
+  {
+    "id": 7,
+    "question": "The reason ......... I called you is to tell you the good news.",
+    "code": "",
+    "language": "",
+    "options": ["why", "which", "that", "where"],
+    "correctAnswer": 0,
+    "explanation": "'why' is used for giving reasons in relative clauses."
+  },
+  {
+    "id": 8,
+    "question": "The company ......... I work for has won an award.",
+    "code": "",
+    "language": "",
+    "options": ["that", "which", "for which", "whose"],
+    "correctAnswer": 2,
+    "explanation": "When the preposition comes before the relative pronoun, use 'which' (formal)."
+  },
+  {
+    "id": 9,
+    "question": "The people ......... are waiting outside want to see the manager.",
+    "code": "",
+    "language": "",
+    "options": ["that", "who", "which", "whom"],
+    "correctAnswer": 1,
+    "explanation": "'who' is used for people as the subject of the relative clause."
+  },
+  {
+    "id": 10,
+    "question": "The time ......... we spent in Paris was wonderful.",
+    "code": "",
+    "language": "",
+    "options": ["that", "when", "which", "where"],
+    "correctAnswer": 0,
+    "explanation": "Use 'that' for time expressions in restrictive relative clauses, though 'when' is also possible."
+  }
+]

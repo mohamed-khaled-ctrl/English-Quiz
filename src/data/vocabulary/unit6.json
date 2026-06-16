@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "question": "The ......... examined the patient and diagnosed a common viral infection.",
+    "code": "",
+    "language": "",
+    "options": ["surgeon", "physician", "pharmacist"],
+    "correctAnswer": 1,
+    "explanation": "A physician is a medical doctor who examines patients and diagnoses illnesses."
+  },
+  {
+    "id": 2,
+    "question": "She needed ......... from the hospital after her surgery to ensure proper healing.",
+    "code": "",
+    "language": "",
+    "options": ["vacation", "recovery", "escape"],
+    "correctAnswer": 1,
+    "explanation": "Recovery is the period during which someone heals after surgery or illness."
+  },
+  {
+    "id": 3,
+    "question": "The doctor ......... antibiotics to treat the bacterial infection.",
+    "code": "",
+    "language": "",
+    "options": ["refused", "prescribed", "created"],
+    "correctAnswer": 1,
+    "explanation": "Prescribed means to recommend or order medication for a patient."
+  },
+  {
+    "id": 4,
+    "question": "Regular exercise and a healthy diet are ......... for preventing chronic diseases.",
+    "code": "",
+    "language": "",
+    "options": ["irrelevant", "essential", "optional"],
+    "correctAnswer": 1,
+    "explanation": "Essential means absolutely necessary or vital for achieving something, like disease prevention."
+  },
+  {
+    "id": 5,
+    "question": "The patient reported ......... symptoms including fever and persistent cough.",
+    "code": "",
+    "language": "",
+    "options": ["absent", "mild", "severe"],
+    "correctAnswer": 2,
+    "explanation": "Severe means very serious or intense, describing dangerous symptoms."
+  },
+  {
+    "id": 6,
+    "question": "The hospital's ......... team worked together to develop the best treatment plan.",
+    "code": "",
+    "language": "",
+    "options": ["catering", "medical", "security"],
+    "correctAnswer": 1,
+    "explanation": "The medical team includes doctors, nurses, and other healthcare professionals."
+  },
+  {
+    "id": 7,
+    "question": "He suffered a serious ......... that required emergency surgery and hospitalization.",
+    "code": "",
+    "language": "",
+    "options": ["dream", "injury", "complaint"],
+    "correctAnswer": 1,
+    "explanation": "An injury is damage to the body that requires medical treatment."
+  },
+  {
+    "id": 8,
+    "question": "The ......... of the medication should be taken exactly as written by the doctor.",
+    "code": "",
+    "language": "",
+    "options": ["color", "dosage", "brand"],
+    "correctAnswer": 1,
+    "explanation": "Dosage refers to the specific amount of medicine to be taken."
+  },
+  {
+    "id": 9,
+    "question": "Mental health is equally important as physical health for overall ......... .",
+    "code": "",
+    "language": "",
+    "options": ["strength", "appearance", "wellness"],
+    "correctAnswer": 2,
+    "explanation": "Wellness refers to the state of being in good health physically and mentally."
+  },
+  {
+    "id": 10,
+    "question": "The vaccine helped ......... people against serious diseases and complications.",
+    "code": "",
+    "language": "",
+    "options": ["expose", "protect", "harm"],
+    "correctAnswer": 1,
+    "explanation": "Protect means to keep safe from harm or disease, which is what vaccines do."
+  }
+]

@@ -1,0 +1,1077 @@
+[
+  {
+    "id": 1,
+    "question": "After I .......... the report, I checked it for mistakes.",
+    "code": "",
+    "language": "English",
+    "options": ["had finished", "had been finished", "had been finishing", "finishing"],
+    "correctAnswer": 0,
+    "explanation": "The past perfect 'had finished' is used for an action completed before another past action (checking the report)."
+  },
+  {
+    "id": 2,
+    "question": "After the report .......... , I checked it for mistakes.",
+    "code": "",
+    "language": "English",
+    "options": ["had finished", "had been finished", "had been finishing", "finishing"],
+    "correctAnswer": 1,
+    "explanation": "The passive past perfect 'had been finished' is used because the report was the object of the finishing action."
+  },
+  {
+    "id": 3,
+    "question": "After .......... the report, I checked it for mistakes.",
+    "code": "",
+    "language": "English",
+    "options": ["had finished", "had been finished", "had been finishing", "finishing"],
+    "correctAnswer": 3,
+    "explanation": "After the preposition 'After', we use the gerund 'finishing' when the subject is the same as the main clause."
+  },
+  {
+    "id": 4,
+    "question": "After .......... , the report was checked for mistakes.",
+    "code": "",
+    "language": "English",
+    "options": ["finishing", "had been finished", "being finished", "had been finishing"],
+    "correctAnswer": 2,
+    "explanation": "The passive gerund 'being finished' is used because the report (the subject of the main clause) was the object of the finishing action."
+  },
+  {
+    "id": 5,
+    "question": "After .......... the flat, Rana took a break.",
+    "code": "",
+    "language": "English",
+    "options": ["cleaning", "being cleaned", "she has cleaned", "had cleaned"],
+    "correctAnswer": 0,
+    "explanation": "The gerund 'cleaning' is used after 'After' because Rana (the subject of the main clause) performed the action."
+  },{
+    "id": 6,
+    "question": "After .............. by Rana, the flat looked spotless.",
+    "code": "",
+    "language": "",
+    "options": [
+      "cleaning",
+      "being cleaned",
+      "she has cleaned",
+      "had cleaned"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Being cleaned' is correct because the flat is the object receiving the action (passive), and after a preposition we use a gerund. 'Being cleaned' = passive gerund."
+  },
+  {
+    "id": 7,
+    "question": "As soon as we got out of the car, it .............. raining.",
+    "code": "",
+    "language": "",
+    "options": [
+      "has started",
+      "started",
+      "had been starting",
+      "had started"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Started' is correct. After 'as soon as' with a past simple in the main clause, we use past simple for the simultaneous event."
+  },
+  {
+    "id": 8,
+    "question": ".............. repaired my car, I was very happy.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Having",
+      "Having been",
+      "When",
+      "A&C"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'A&C' — both 'Having' and 'When' can be correct here. 'Having repaired my car' (perfect participle, active) and 'When I repaired my car' are both grammatically valid."
+  },
+  {
+    "id": 9,
+    "question": ".............. repaired, my car looked new.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Having",
+      "Having been",
+      "When",
+      "B&C"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'B&C' — both 'Having been repaired' (passive perfect participle) and 'When repaired' are correct. The car is the object being repaired, so the passive form is needed."
+  },
+  {
+    "id": 10,
+    "question": ".............. my car, I was very happy.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Repairing",
+      "Repaired",
+      "Repair",
+      "Had repaired"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Repairing' is correct. The subject (I) performed the action, so an active present participle 'Repairing my car, I was very happy' is used for simultaneous/preceding action."
+  },
+  {
+    "id": 11,
+    "question": ".............. at the mechanic's, my car looked new.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Repairing",
+      "Repaired",
+      "Repair",
+      "Had repaired"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Repaired' is correct. The car (subject) received the action, so a passive past participle 'Repaired at the mechanic's' is used."
+  },
+  {
+    "id": 12,
+    "question": "Having .............. in medicine, he became a doctor.",
+    "code": "",
+    "language": "",
+    "options": [
+      "graduate",
+      "graduated",
+      "been graduated",
+      "graduating"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Graduated' is correct. After 'Having', we use the past participle to form the perfect participle clause. 'Graduate' is intransitive and does not take a passive form."
+  },
+  {
+    "id": 13,
+    "question": "I didn't go shopping .............. I had finished the housework.",
+    "code": "",
+    "language": "",
+    "options": [
+      "by the time",
+      "before",
+      "until",
+      "after that"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Before' is correct. 'I didn't go shopping before I had finished the housework' — the shopping was postponed until after the housework was done."
+  },
+  {
+    "id": 14,
+    "question": "Abd Elghany ordered a cup of coffee. .............., he'd had his lunch.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Before",
+      "By the time",
+      "After that",
+      "Before that"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Before that' is correct. The lunch happened before the coffee order, so 'Before that, he'd had his lunch' fits the sequence of past events."
+  },
+  {
+    "id": 15,
+    "question": "Abd Elghany'd had his lunch. .............., he ordered a cup of coffee.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Before",
+      "By the time",
+      "After that",
+      "Before that"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'After that' is correct. The lunch came first, then the coffee order followed — 'After that, he ordered a cup of coffee.'"
+  },
+  {
+    "id": 16,
+    "question": "It .............. until Jana had got permission from father that she left for the club.",
+    "code": "",
+    "language": "",
+    "options": [
+      "didn't",
+      "wasn't",
+      "hasn't",
+      "hadn't"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Wasn't' is correct. The structure 'It wasn't until... that...' is a fixed emphatic construction used to highlight when something happened."
+  },
+  {
+    "id": 17,
+    "question": "I didn't go shopping until I .............. the housework.",
+    "code": "",
+    "language": "",
+    "options": [
+      "finish",
+      "finished",
+      "had finished",
+      "have finished"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Had finished' is correct. The housework was completed before the shopping, so Past Perfect is used to show the earlier action."
+  },
+  {
+    "id": 18,
+    "question": "He .............. to sit down until he had apologized.",
+    "code": "",
+    "language": "",
+    "options": [
+      "didn't allow",
+      "wasn't allowed",
+      "hadn't allowed",
+      "doesn't allow"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Wasn't allowed' is correct. The subject (He) received the permission (passive), and the past simple passive 'wasn't allowed' is used for the main event."
+  },
+  {
+    "id": 19,
+    "question": "I didn't send the report until it .............. well.",
+    "code": "",
+    "language": "",
+    "options": [
+      "had revised",
+      "was revising",
+      "have been revised",
+      "had been revised"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Had been revised' is correct. The report (passive) was revised before being sent — Past Perfect Passive shows the earlier completed passive action."
+  },
+  {
+    "id": 20,
+    "question": ".............. his company, he became rich.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Founded",
+      "Found",
+      "Finding",
+      "Founding"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Founded' is correct here as a past participle in a reduced passive clause — 'Having founded his company' (active perfect participle) is also acceptable, but 'Founded' works as an introductory participle."
+  },
+  {
+    "id": 21,
+    "question": "Mona was tired yesterday because she .............. for the test all day.",
+    "code": "",
+    "language": "",
+    "options": [
+      "has revised",
+      "had been revising",
+      "revising",
+      "revised"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Had been revising' is correct. The Past Perfect Continuous shows an action that was ongoing throughout a past period (all day) before another past event (being tired yesterday)."
+  },{
+    "id": 22,
+    "question": "I bought a new car, but before that, I .............. many sites to choose a good model.",
+    "code": "",
+    "language": "",
+    "options": [
+      "searched",
+      "had searched",
+      "search",
+      "would search"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Had searched' is correct. The searching happened before buying the car, so Past Perfect is used to show the earlier completed action."
+  },
+  {
+    "id": 23,
+    "question": "When I returned home, I discovered that I .............. my mobile in the office.",
+    "code": "",
+    "language": "",
+    "options": [
+      "have left",
+      "had left",
+      "had been leaving",
+      "was left"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Had left' is correct. Leaving the mobile happened before returning home and discovering it — Past Perfect is used for the earlier past action."
+  },
+  {
+    "id": 24,
+    "question": "By 2019, building this flyover bridge ....................",
+    "code": "",
+    "language": "",
+    "options": [
+      "finished",
+      "had finished",
+      "had been finished",
+      "has been finishing"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Had been finished' is correct. 'By 2019' signals Past Perfect Passive — the building (object) had been completed by that point in the past."
+  },
+  {
+    "id": 25,
+    "question": "No sooner .............. the noise than we rushed to the spot.",
+    "code": "",
+    "language": "",
+    "options": [
+      "had we hear",
+      "we did hear",
+      "we had heard",
+      "did we hear"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Did we hear' is correct. 'No sooner' triggers subject-auxiliary inversion with Past Simple: 'No sooner did we hear... than...'"
+  },
+  {
+    "id": 26,
+    "question": "Hardly .............. in the town when he was robbed of his money.",
+    "code": "",
+    "language": "",
+    "options": [
+      "he arrived",
+      "have he arrived",
+      "had he arrived",
+      "he had arrived"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Had he arrived' is correct. 'Hardly' triggers inversion with Past Perfect: 'Hardly had he arrived... when...'"
+  },
+  {
+    "id": 27,
+    "question": "No until he called .............. the truth.",
+    "code": "",
+    "language": "",
+    "options": [
+      "I knew",
+      "did I know",
+      "I have known",
+      "I had known"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Did I know' is correct. 'Not until' triggers subject-auxiliary inversion in the main clause: 'Not until he called did I know the truth.'"
+  },
+  {
+    "id": 28,
+    "question": "I would rather you ......... this book last week. It was cheap.",
+    "code": "",
+    "language": "",
+    "options": [
+      "had bought",
+      "to buy",
+      "bought",
+      "will buy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Had bought' is correct. 'Would rather' + past subject takes Past Perfect when referring to a past wish/regret: 'I would rather you had bought it.'"
+  },
+  {
+    "id": 29,
+    "question": "Jana read her aunt's letter that .............. to her the day before.",
+    "code": "",
+    "language": "",
+    "options": [
+      "had been sent",
+      "had sent",
+      "has been sent",
+      "was sent"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Had been sent' is correct. The letter (passive) was sent before Jana read it — Past Perfect Passive shows the earlier passive action."
+  },
+  {
+    "id": 30,
+    "question": "I .............. nobody until Ali had arrived.",
+    "code": "",
+    "language": "",
+    "options": [
+      "met",
+      "didn't meet",
+      "hadn't met",
+      "wasn't met"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Hadn't met' is correct. The negative Past Perfect 'hadn't met' shows that no meeting occurred before Ali's arrival."
+  },
+  {
+    "id": 31,
+    "question": "Before he started his career as a journalist, he .............. as a teacher for six months.",
+    "code": "",
+    "language": "",
+    "options": [
+      "has worked",
+      "worked",
+      "works",
+      "had been working"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Had been working' is correct. Past Perfect Continuous shows an ongoing action (teaching for six months) that was in progress before another past event (starting journalism)."
+  },
+  {
+    "id": 32,
+    "question": "Really, it was the most amazing novel I ....................",
+    "code": "",
+    "language": "",
+    "options": [
+      "will ever read",
+      "was ever reading",
+      "have ever been read",
+      "had ever read"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Had ever read' is correct. After a superlative in a past context, Past Perfect is used: 'the most amazing novel I had ever read.'"
+  },
+  {
+    "id": 33,
+    "question": "I was very angry because when I arrived at the station, the train ....................",
+    "code": "",
+    "language": "",
+    "options": [
+      "had left",
+      "has left",
+      "is leaving",
+      "leaves"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Had left' is correct. The train left before I arrived — Past Perfect shows the earlier completed action in a past narrative."
+  },
+  {
+    "id": 34,
+    "question": ".............., my car was sold for a higher price.",
+    "code": "",
+    "language": "",
+    "options": [
+      "After it had fixed",
+      "Having fixed",
+      "Having been fixed",
+      "After fixing"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Having been fixed' is correct. The car (subject of main clause) received the action of fixing — passive perfect participle 'Having been fixed' is required."
+  },
+  {
+    "id": 35,
+    "question": "She arrived at the cinema late. The movie .............. twenty minutes earlier.",
+    "code": "",
+    "language": "",
+    "options": [
+      "was beginning",
+      "began",
+      "has begun",
+      "had begun"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Had begun' is correct. The movie started before she arrived — Past Perfect shows the earlier completed action."
+  },
+  {
+    "id": 36,
+    "question": "I was really sad when the thieves stole my car; I .............. it for years.",
+    "code": "",
+    "language": "",
+    "options": [
+      "have been owning",
+      "have owned",
+      "had been owning",
+      "had owned"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Had owned' is correct. 'Own' is a stative verb (not used in continuous forms), and Past Perfect is needed to show the ownership existed before the theft."
+  },
+  {
+    "id": 37,
+    "question": "He .............. by the police once already before committing his crime.",
+    "code": "",
+    "language": "",
+    "options": [
+      "is warned",
+      "had been warned",
+      "has warned",
+      "had warned"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Had been warned' is correct. The warning (passive) happened before the crime was committed — Past Perfect Passive shows the earlier passive action."
+  },{
+    "id": 38,
+    "question": "I was exhausted at the end of the exam. I ......... for over two hours.",
+    "code": "",
+    "language": "",
+    "options": [
+      "had been writing",
+      "have been writing",
+      "was writing",
+      "have written"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Had been writing' is correct. Past Perfect Continuous shows an ongoing action (writing) that continued over a period of time before a past result (being exhausted)."
+  },
+  {
+    "id": 39,
+    "question": "I was exhausted at the end of the exam. I ......... two essays for over two hours.",
+    "code": "",
+    "language": "",
+    "options": [
+      "had been writing",
+      "have been writing",
+      "had written",
+      "have written"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Had written' is correct. The focus here is on the completed result (two essays finished) before the past state of exhaustion — Past Perfect emphasises completion."
+  },
+  {
+    "id": 40,
+    "question": "Ali .............. for work for over a year before he finally got a job.",
+    "code": "",
+    "language": "",
+    "options": [
+      "has been looking",
+      "had looked",
+      "has looked",
+      "had been looking"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Had been looking' is correct. Past Perfect Continuous shows an ongoing action (looking for work) over a duration before another past event (getting a job)."
+  },
+  {
+    "id": 41,
+    "question": "I wish I .............. that food yesterday; I got very sick because of it.",
+    "code": "",
+    "language": "",
+    "options": [
+      "had eaten",
+      "didn't eat",
+      "hadn't eaten",
+      "would eat"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Hadn't eaten' is correct. 'I wish' + Past Perfect expresses regret about a past action. The speaker regrets eating the food, so the negative form 'hadn't eaten' is used."
+  },
+  {
+    "id": 42,
+    "question": "By the time we .............., we had been flying for six hours.",
+    "code": "",
+    "language": "",
+    "options": [
+      "arrival",
+      "had arrived",
+      "arrived",
+      "arriving"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Arrived' is correct. 'By the time' with a past reference uses Past Simple in the time clause, while the main clause uses Past Perfect (Continuous)."
+  },
+  {
+    "id": 43,
+    "question": "I couldn't know who asked about me since I .............. my mobile.",
+    "code": "",
+    "language": "",
+    "options": [
+      "had been losing",
+      "have lost",
+      "had lost",
+      "was losing"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Had lost' is correct. The mobile was lost before the asking happened — Past Perfect shows the earlier completed action."
+  },
+  {
+    "id": 44,
+    "question": "My father retired last week. He .............. for the same company all his life.",
+    "code": "",
+    "language": "",
+    "options": [
+      "had been working",
+      "had worked",
+      "worked",
+      "has worked"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Had been working' is correct. Past Perfect Continuous emphasises the ongoing duration of working for the same company throughout his life before retiring."
+  },
+  {
+    "id": 45,
+    "question": "I saw my friend Ali last week. I .............. him since 2019.",
+    "code": "",
+    "language": "",
+    "options": [
+      "hadn't seen",
+      "haven't seen",
+      "didn't see",
+      "won't see"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Hadn't seen' is correct. The not-seeing lasted from 2019 until the past meeting — Past Perfect is used for the period before another past event."
+  },
+  {
+    "id": 46,
+    "question": "I .............. that manager for years before I worked with him in that company.",
+    "code": "",
+    "language": "",
+    "options": [
+      "had been knowing",
+      "had known",
+      "have been knowing",
+      "was knowing"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Had known' is correct. 'Know' is a stative verb (not used in continuous forms), and Past Perfect shows that knowing him preceded working with him."
+  },
+  {
+    "id": 47,
+    "question": "First, my brother .............. a visa. Then, he booked a flight to Canada.",
+    "code": "",
+    "language": "",
+    "options": [
+      "was getting",
+      "has got",
+      "had got",
+      "got"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Got' is correct. Two sequential past actions narrated in order use Past Simple: first he got a visa, then he booked a flight."
+  },
+  {
+    "id": 48,
+    "question": "Omar felt better after he .............. the right medicine for his illness.",
+    "code": "",
+    "language": "",
+    "options": [
+      "had given",
+      "had been given",
+      "giving",
+      "has been given"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Had been given' is correct. Omar received the medicine (passive), and it happened before he felt better — Past Perfect Passive is needed."
+  },
+  {
+    "id": 49,
+    "question": "It was only when she'd remembered the accident .............. she cried.",
+    "code": "",
+    "language": "",
+    "options": [
+      "than",
+      "that",
+      "when",
+      "until"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'That' is correct. The structure 'It was only when... that...' is a fixed emphatic cleft construction."
+  },
+  {
+    "id": 50,
+    "question": "When father returned home, my mother ......... dinner.",
+    "code": "",
+    "language": "",
+    "options": [
+      "was making",
+      "had made",
+      "was being made",
+      "a&b"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'A&B' — both 'was making' (Past Continuous — action in progress when he arrived) and 'had made' (Past Perfect — dinner already completed before he arrived) are grammatically correct depending on context."
+  },
+  {
+    "id": 51,
+    "question": "Tim was very upset yesterday because he .............. that he .............. his wallet.",
+    "code": "",
+    "language": "",
+    "options": [
+      "has realised / lost",
+      "had realised / lost",
+      "realised / had lost",
+      "realises / loses"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Realised / had lost' is correct. 'Realised' is Past Simple for the main discovery, and 'had lost' is Past Perfect for the earlier event (losing the wallet happened before realising it)."
+  },
+  {
+    "id": 52,
+    "question": "My brother said that he had been to Fayoum and .............. Quaron Lake.",
+    "code": "",
+    "language": "",
+    "options": [
+      "see",
+      "saw",
+      "seen",
+      "has seen"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Seen' is correct. In reported speech with 'had been... and', the second verb also takes the past participle form to match the Past Perfect: 'had been... and seen.'"
+  },
+  {
+    "id": 53,
+    "question": "She invited me to dinner. But it ............ two years since I ............ to her house. So I lost my way.",
+    "code": "",
+    "language": "",
+    "options": [
+      "is / have gone",
+      "was / had gone",
+      "is / went",
+      "has been / went"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Was / had gone' is correct. In a past narrative context, 'it was... since' takes Past Simple, and the earlier visit uses Past Perfect 'had gone'."
+  },
+  {
+    "id": 54,
+    "question": "When she .............. home last night, she realized that Ali .............. a nice candle-lit dinner for her.",
+    "code": "",
+    "language": "",
+    "options": [
+      "had arrived / was preparing",
+      "was arriving / had prepared",
+      "arrived / was preparing",
+      "arrived / had prepared"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Arrived / had prepared' is correct. 'Arrived' is Past Simple for the main event, and 'had prepared' is Past Perfect for the action already completed before she arrived."
+  }, {
+    "id": 55,
+    "question": "She .............. no replies until one day, she got a letter.",
+    "code": "",
+    "language": "",
+    "options": ["receives", "had received", "has received", "hadn't received"],
+    "correctAnswer": 3,
+    "explanation": "Past Perfect Negative is needed because she got no replies before receiving the letter."
+  },
+  {
+    "id": 56,
+    "question": "I realised I .............. my watch in the office when I .............. home.",
+    "code": "",
+    "language": "",
+    "options": [
+      "have left / returned",
+      "was leaving / returned",
+      "left / had returned",
+      "had left / returned"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The watch was left before returning home, so Past Perfect + Past Simple is required."
+  },
+  {
+    "id": 57,
+    "question": "By the time Ali .............. from the army, he .............. involved in three separate riots.",
+    "code": "",
+    "language": "",
+    "options": [
+      "retires / would be",
+      "retired / had been",
+      "has retired / was",
+      "had retired / had been"
+    ],
+    "correctAnswer": 1,
+    "explanation": "After 'By the time' in a past context, the earlier action takes Past Perfect: 'had been involved'."
+  },
+  {
+    "id": 58,
+    "question": "What is the best way to complete this sentence? '.............. for only an hour when you called me.'",
+    "code": "",
+    "language": "",
+    "options": [
+      "I've been sleeping",
+      "I'd been sleeping",
+      "I'd have been sleeping",
+      "I've been slept"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Past Perfect Continuous fits because the action was ongoing before another past action."
+  },
+  {
+    "id": 59,
+    "question": "Which of the following sentences is incorrect?",
+    "code": "",
+    "language": "",
+    "options": [
+      "I wasn't able to decide until I had had the data required.",
+      "I didn't be able to decide until I had had the data required.",
+      "I couldn't decide until I had had the data required.",
+      "I was able to decide when I had had the data required."
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Didn't be able to' is grammatically incorrect. It should be 'wasn't able to' or 'couldn't'."
+  },
+  {
+    "id": 60,
+    "question": "What is the best way to complete this sentence? 'As .............., I did not go to school.'",
+    "code": "",
+    "language": "",
+    "options": [
+      "I was ill",
+      "I was being ill",
+      "I had been ill",
+      "I had been being ill"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'As I was ill' correctly expresses the reason."
+  },
+  {
+    "id": 61,
+    "question": "Which of the following sentences is incorrect?",
+    "code": "",
+    "language": "",
+    "options": [
+      "He had no sooner gone out then he heard his mobile ringing.",
+      "He had no sooner gone out than he heard his mobile ringing.",
+      "He had hardly gone out when he heard his mobile ringing.",
+      "He had scarcely gone out before he heard his mobile ringing."
+    ],
+    "correctAnswer": 0,
+    "explanation": "The correct expression is 'No sooner ... than', not 'then'."
+  },
+  {
+    "id": 62,
+    "question": "Identify the correct sentence:",
+    "code": "",
+    "language": "",
+    "options": [
+      "Sara didn't answer my call as she had slept for 8 hours already.",
+      "Sara didn't answer my call since she's been sleeping for 8 hours.",
+      "Sara didn't answer my call as she was sleeping.",
+      "Sara doesn't answer my call as she had slept for 8 hours."
+    ],
+    "correctAnswer": 2,
+    "explanation": "This is the only sentence that is grammatically correct and logically consistent."
+  },
+  {
+    "id": 63,
+    "question": "Which of the following gives the meaning of: 'Having been attached to the charger, the charging signal appeared on the screen of the mobile'?",
+    "code": "",
+    "language": "",
+    "options": [
+      "After I had attached the mobile to the charger, the charging signal appeared on the screen.",
+      "After attaching the mobile to the charger, the charging signal appeared on the screen.",
+      "Attaching the mobile to the charger, the charging signal appeared on the screen.",
+      "All the above."
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Having attached' means one action was completed before another, best expressed by 'After I had attached...'."
+  },
+  {
+    "id": 64,
+    "question": "What is the best way to complete this sentence? 'As .............., I didn't know what time it was.'",
+    "code": "",
+    "language": "",
+    "options": [
+      "I'd been sleeping",
+      "I've been sleeping",
+      "I'd been slept",
+      "I've been slept"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Past Perfect Continuous ('I'd been sleeping') explains a state before a past event."
+  },{
+    "id": 65,
+    "question": "What is the best way to complete this sentence? '.............. working on the farm since the early morning when you arrived.'",
+    "code": "",
+    "language": "",
+    "options": ["He's been", "He'd been", "He'd be", "He was being"],
+    "correctAnswer": 1,
+    "explanation": "Past Perfect Continuous is needed because the action was ongoing before another past action."
+  },
+  {
+    "id": 66,
+    "question": "\"She had been studied for three hours before the exam.\" Which of the following corrects the mistake in this sentence?",
+    "code": "",
+    "language": "",
+    "options": ["studied → studying", "before → after", "exam → exams", "hours → hour"],
+    "correctAnswer": 0,
+    "explanation": "The correct form is 'had been studying', not 'had been studied'."
+  },
+  {
+    "id": 67,
+    "question": "Which sentence is correctly structured?",
+    "code": "",
+    "language": "",
+    "options": [
+      "Before going to bed, homework had been done.",
+      "Before I went to bed, I had done my homework.",
+      "Before I went to bed, I have done my homework.",
+      "Before bedtime, I had been done my homework."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Past Perfect + Past Simple correctly shows the sequence of past actions."
+  },
+  {
+    "id": 68,
+    "question": "Which of the following is the correct active voice form of 'Our lunch had been eaten by three o'clock yesterday'?",
+    "code": "",
+    "language": "",
+    "options": [
+      "We ate our lunch by three o'clock yesterday.",
+      "We had had our lunch by three o'clock yesterday.",
+      "Our lunch had had by three o'clock yesterday.",
+      "We have had our lunch by three o'clock yesterday."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Past Perfect Passive changes to Past Perfect Active: 'We had had our lunch...'."
+  },
+  {
+    "id": 69,
+    "question": "Which of the following sentences is incorrect?",
+    "code": "",
+    "language": "",
+    "options": [
+      "Hardly had Nada turned on her mobile when she got my message.",
+      "Nada had hardly turned on her mobile when she got my message.",
+      "Hardly Nada had turned on her mobile when she got my message.",
+      "Hardly had Nada turned on her mobile before she got my message."
+    ],
+    "correctAnswer": 2,
+    "explanation": "After 'Hardly', inversion is required: 'Hardly had Nada...'."
+  },
+  {
+    "id": 70,
+    "question": "Identify the correct sentence:",
+    "code": "",
+    "language": "",
+    "options": [
+      "The car had been breaking down before I reached Alexandria.",
+      "I had been receiving an email and replied to it.",
+      "Remas had been arriving at home before lunchtime.",
+      "My uncle had sent the email before I left the office."
+    ],
+    "correctAnswer": 3,
+    "explanation": "This sentence correctly uses Past Perfect for the earlier action."
+  },
+  {
+    "id": 71,
+    "question": "Which sentence is grammatically correct?",
+    "code": "",
+    "language": "",
+    "options": [
+      "I was exhausted because I had been working hard all day without a break.",
+      "I had been exhausted because I worked hard all day without a break.",
+      "I was exhausted, so I had worked hard all day without a break.",
+      "I had been exhausted, so I worked hard all day without a break."
+    ],
+    "correctAnswer": 0,
+    "explanation": "Past Perfect Continuous explains the cause of exhaustion."
+  },
+  {
+    "id": 72,
+    "question": "Identify the incorrect sentence:",
+    "code": "",
+    "language": "",
+    "options": [
+      "Once I had received the email, I replied to it.",
+      "I replied to the email once I had received it.",
+      "On receiving the email, I replied to it.",
+      "Once I received the email, I had replied to it."
+    ],
+    "correctAnswer": 3,
+    "explanation": "The sequence of tenses is incorrect. The reply happened after receiving the email."
+  },
+  {
+    "id": 73,
+    "question": "Identify the correct sentence:",
+    "code": "",
+    "language": "",
+    "options": [
+      "Yesterday, I have carried out all my tasks.",
+      "This time yesterday, I will have carried out all my tasks.",
+      "By this time yesterday, I had carried out all my tasks.",
+      "At this time yesterday, I have carried out all my tasks."
+    ],
+    "correctAnswer": 2,
+    "explanation": "'By this time yesterday' requires Past Perfect."
+  },
+  {
+    "id": 74,
+    "question": "Identify the sentence with the correct structure:",
+    "code": "",
+    "language": "",
+    "options": [
+      "I had no sooner had my meal than I have started to work again.",
+      "I have hardly had my meal than I started to work again.",
+      "I had no sooner had my meal when I started to work again.",
+      "I had no sooner had my meal than I started to work again."
+    ],
+    "correctAnswer": 3,
+    "explanation": "The correct pattern is 'No sooner ... than ...'."
+  },
+  {
+    "id": 75,
+    "question": "Which sentence is grammatically correct?",
+    "code": "",
+    "language": "",
+    "options": [
+      "The bus had been stopping before the passengers could get off.",
+      "I had been meeting three clients each at a time before I took a break.",
+      "I had been sending all the peaches messages to all our customers.",
+      "Mariam had been talking to Nada when I arrived home."
+    ],
+    "correctAnswer": 3,
+    "explanation": "This sentence correctly uses Past Perfect Continuous with a past action."
+  },
+  {
+    "id": 76,
+    "question": "Which sentence is grammatically incorrect?",
+    "code": "",
+    "language": "",
+    "options": [
+      "After he had been examined, the patient is given some medicine.",
+      "After he had been examined, the patient was given some medicine.",
+      "Having been examined, the patient was given some medicine.",
+      "Having examined the patient, the doctor gave him some medicine."
+    ],
+    "correctAnswer": 0,
+    "explanation": "The tenses are inconsistent. It should be 'was given', not 'is given'."
+  },
+  {
+    "id": 77,
+    "question": "Which of the following sentences correctly uses the Past Perfect?",
+    "code": "",
+    "language": "",
+    "options": [
+      "He'd finish the report before the meeting started.",
+      "He finished the report before the meeting started yesterday.",
+      "He'd finished the report before the meeting started.",
+      "He finishes the report before the meeting."
+    ],
+    "correctAnswer": 2,
+    "explanation": "'He'd finished' is the Past Perfect form."
+  },
+  {
+    "id": 78,
+    "question": "What is the best way to complete this sentence? '.............. by the time she went to bed.'",
+    "code": "",
+    "language": "",
+    "options": [
+      "Alaa has written two essays",
+      "Alaa was written two essays",
+      "Alaa had written two essays",
+      "Alaa had been written two essays"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'By the time she went to bed' requires Past Perfect."
+  },
+  {
+    "id": 79,
+    "question": "Complete the sentence: 'I did the housework. After that, ..............'",
+    "code": "",
+    "language": "",
+    "options": [
+      "I had had a shower",
+      "Had I had a shower",
+      "I have had a shower",
+      "I showered"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The next completed past action should be in the Past Simple."
+  },
+  {
+    "id": 80,
+    "question": "Complete the sentence: '.............., I had done my homework.'",
+    "code": "",
+    "language": "",
+    "options": [
+      "Yesterday",
+      "Last Friday",
+      "At five",
+      "Before bedtime"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Before bedtime' naturally fits with the Past Perfect action."
+  }
+]

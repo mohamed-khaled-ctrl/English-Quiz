@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "question": "She is interested ......... painting and sculpture.",
+    "code": "",
+    "language": "",
+    "options": ["in", "on", "at", "for"],
+    "correctAnswer": 0,
+    "explanation": "'interested in' is the correct collocation for showing interest in something."
+  },
+  {
+    "id": 2,
+    "question": "I arrived ......... the station ......... 5 PM.",
+    "code": "",
+    "language": "",
+    "options": ["at / at", "to / at", "at / on", "in / in"],
+    "correctAnswer": 0,
+    "explanation": "Use 'at' for specific locations (station) and times (5 PM)."
+  },
+  {
+    "id": 3,
+    "question": "The book is ......... the table ......... the living room.",
+    "code": "",
+    "language": "",
+    "options": ["on / in", "on / on", "in / on", "at / in"],
+    "correctAnswer": 0,
+    "explanation": "'on' for surface (table), 'in' for enclosed spaces (room)."
+  },
+  {
+    "id": 4,
+    "question": "She is afraid ......... spiders and insects.",
+    "code": "",
+    "language": "",
+    "options": ["of", "for", "about", "in"],
+    "correctAnswer": 0,
+    "explanation": "'afraid of' is the correct preposition for expressing fear."
+  },
+  {
+    "id": 5,
+    "question": "I walked ......... the park ......... my dog this morning.",
+    "code": "",
+    "language": "",
+    "options": ["through / with", "in / with", "along / with", "across / with"],
+    "correctAnswer": 0,
+    "explanation": "'through' means passing within, 'with' indicates accompaniment."
+  },
+  {
+    "id": 6,
+    "question": "She is responsible ......... managing the team ......... difficult projects.",
+    "code": "",
+    "language": "",
+    "options": ["for / on", "of / on", "for / with", "of / at"],
+    "correctAnswer": 2,
+    "explanation": "'responsible for' (duty) and 'with' (involvement with)."
+  },
+  {
+    "id": 7,
+    "question": "The picture is ......... the wall ......... the left side of the room.",
+    "code": "",
+    "language": "",
+    "options": ["on / on", "in / in", "at / on", "on / at"],
+    "correctAnswer": 0,
+    "explanation": "'on' the wall (surface) and 'on' the left side (position)."
+  },
+  {
+    "id": 8,
+    "question": "He is good ......... mathematics but bad ......... languages.",
+    "code": "",
+    "language": "",
+    "options": ["at / at", "on / at", "in / at", "with / with"],
+    "correctAnswer": 0,
+    "explanation": "'good at' and 'bad at' are the correct collocations."
+  },
+  {
+    "id": 9,
+    "question": "I'm looking forward ......... the meeting ......... next week.",
+    "code": "",
+    "language": "",
+    "options": ["to / on", "to / in", "for / in", "at / at"],
+    "correctAnswer": 0,
+    "explanation": "'look forward to' (anticipation) and 'in' for future time periods."
+  },
+  {
+    "id": 10,
+    "question": "She is waiting ......... the bus ......... the station ......... an hour.",
+    "code": "",
+    "language": "",
+    "options": ["for / at / for", "on / in / at", "at / in / for", "of / at / in"],
+    "correctAnswer": 0,
+    "explanation": "'wait for' (object), 'at' (location), 'for' (duration)."
+  }
+]
