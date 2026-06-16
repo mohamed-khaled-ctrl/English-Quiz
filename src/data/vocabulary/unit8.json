@@ -1,798 +1,92 @@
 [
-   {
+  {
     "id": 1,
-    "question": "I'm afraid you did your best but your .............. in the project isn't good enough.",
+    "question": "The ......... ecosystem includes plants, animals, and microorganisms living together.",
     "code": "",
     "language": "",
-    "options": ["community", "sound", "neighborhood", "achievement"],
-    "correctAnswer": 3,
-    "explanation": "'Achievement' means something successfully accomplished. It best fits the context of performance in a project."
+    "options": ["urban", "forest", "digital"],
+    "correctAnswer": 1,
+    "explanation": "A forest ecosystem contains diverse plants and animals interdependent on each other."
   },
   {
     "id": 2,
-    "question": "All the Egyptians should cooperate to save the country from any foreign ..............",
+    "question": "Deforestation has ......... the natural habitats of many endangered species.",
     "code": "",
     "language": "",
-    "options": ["evaluation", "invasion", "excavation", "exploration"],
+    "options": ["improved", "destroyed", "created"],
     "correctAnswer": 1,
-    "explanation": "'Invasion' means entering a country by force. It is the only suitable choice in this context."
+    "explanation": "Destroyed means to ruin or eliminate, which is what deforestation does to habitats."
   },
   {
     "id": 3,
-    "question": "Some drivers have a sat-nav system in their cars to help them find their best ..............",
+    "question": "She is passionate about ......... the environment by reducing plastic waste.",
     "code": "",
     "language": "",
-    "options": ["root", "routine", "route", "rout"],
-    "correctAnswer": 2,
-    "explanation": "'Route' means the path or way to a destination, which is what a sat-nav helps drivers find."
+    "options": ["harming", "protecting", "ignoring"],
+    "correctAnswer": 1,
+    "explanation": "Protecting means defending or keeping safe, appropriate for environmental conservation."
   },
   {
     "id": 4,
-    "question": "This map shows the exact .............. of the project.",
+    "question": "The river's ......... has improved significantly since the new pollution control measures.",
     "code": "",
     "language": "",
-    "options": ["existence", "destination", "location", "generation"],
-    "correctAnswer": 2,
-    "explanation": "'Location' means the specific place where something is situated."
+    "options": ["level", "quality", "depth"],
+    "correctAnswer": 1,
+    "explanation": "Water quality refers to the purity and safety of water for various uses."
   },
   {
     "id": 5,
-    "question": "The city was chosen .............. to control key trade routes.",
+    "question": "Climate change is a serious ......... that requires immediate global action.",
     "code": "",
     "language": "",
-    "options": ["strategically", "swiftly", "accidentally", "roughly"],
-    "correctAnswer": 0,
-    "explanation": "'Strategically' means according to a plan designed to achieve an important goal."
+    "options": ["joke", "threat", "benefit"],
+    "correctAnswer": 1,
+    "explanation": "Threat refers to a danger or risk, which climate change certainly poses."
   },
   {
     "id": 6,
-    "question": "A / An .............. is a landform almost surrounded by water but still connected to the mainland.",
+    "question": "The national park serves as a ......... for endangered species and rare plants.",
     "code": "",
     "language": "",
-    "options": ["plateau", "island", "valley", "peninsula"],
-    "correctAnswer": 3,
-    "explanation": "A peninsula is nearly surrounded by water but remains connected to the mainland."
+    "options": ["prison", "sanctuary", "marketplace"],
+    "correctAnswer": 1,
+    "explanation": "Sanctuary is a safe place of refuge and protection for wildlife."
   },
   {
     "id": 7,
-    "question": "Ancient farmers used a / an .............. to direct water to their fields.",
+    "question": "We must ......... natural resources for future generations to use responsibly.",
     "code": "",
     "language": "",
-    "options": ["ventilation", "irrigation system", "barrier", "elevator"],
+    "options": ["waste", "conserve", "destroy"],
     "correctAnswer": 1,
-    "explanation": "An irrigation system is used to supply and direct water to agricultural land."
+    "explanation": "Conserve means to protect and use resources carefully and sustainably."
   },
   {
     "id": 8,
-    "question": "The ancient .............. was responsible for writing records and maintaining archives.",
+    "question": "Renewable energy sources like solar and wind are ......... alternatives to fossil fuels.",
     "code": "",
     "language": "",
-    "options": ["scribe", "messenger", "architect", "warrior"],
-    "correctAnswer": 0,
-    "explanation": "A scribe was a person whose job was writing documents and keeping records."
+    "options": ["harmful", "expensive", "sustainable"],
+    "correctAnswer": 2,
+    "explanation": "Sustainable means able to be maintained long-term without harming the environment."
   },
   {
     "id": 9,
-    "question": "The .............. outlined the laws that governed the ancient city.",
+    "question": "The ......... of species is accelerating due to habitat loss and pollution.",
     "code": "",
     "language": "",
-    "options": ["legal code", "manifesto", "sermon", "contract"],
-    "correctAnswer": 0,
-    "explanation": "A legal code is a collection of laws and regulations."
+    "options": ["growth", "extinction", "multiplication"],
+    "correctAnswer": 1,
+    "explanation": "Extinction is the permanent disappearance of a species from Earth."
   },
   {
     "id": 10,
-    "question": "The towering .............. served as a place of worship and city landmark.",
+    "question": "Recycling is one of the most effective ways to reduce our environmental ......... .",
     "code": "",
     "language": "",
-    "options": ["pyramid", "obelisk", "ziggurat", "cathedral"],
-    "correctAnswer": 2,
-    "explanation": "A ziggurat was a massive temple structure in ancient Mesopotamia used for worship."
-  },
-  {
-    "id": 11,
-    "question": "Farming thrived thanks to the .............., which was rich and nourishing.",
-    "code": "",
-    "language": "",
-    "options": ["fertile soil", "arid desert", "rocky cliff", "icy tundra"],
-    "correctAnswer": 0,
-    "explanation": "Fertile soil contains nutrients that support healthy plant growth."
-  },
-  {
-    "id": 12,
-    "question": "The region's .............. climate benefits its fishing and shipping industries.",
-    "code": "",
-    "language": "",
-    "options": ["tropical", "inland", "mountainous", "maritime"],
-    "correctAnswer": 3,
-    "explanation": "A maritime climate is influenced by the sea and often supports fishing and shipping activities."
-  },
-  {
-    "id": 13,
-    "question": "The building's .............. was carefully laid to ensure stability.",
-    "code": "",
-    "language": "",
-    "options": ["decoration", "foundation", "framework", "veneer"],
+    "options": ["benefit", "footprint", "improvement"],
     "correctAnswer": 1,
-    "explanation": "The foundation is the base structure that supports a building."
-  },
-  {
-    "id": 14,
-    "question": "The city became the main .............. for trade between continents.",
-    "code": "",
-    "language": "",
-    "options": ["tower", "gateway", "fortress", "temple"],
-    "correctAnswer": 1,
-    "explanation": "'Gateway' is commonly used to describe a key point of access or connection for trade and transportation."
-  },
-  {
-    "id": 15,
-    "question": "The valley was described as a .............. because of its natural beauty.",
-    "code": "",
-    "language": "",
-    "options": ["paradise", "desert", "swamp", "wasteland"],
-    "correctAnswer": 0,
-    "explanation": "'Paradise' refers to an exceptionally beautiful and pleasant place."
-  },{
-    "id": 16,
-    "question": "The artifact was .............., differing from anything previously discovered.",
-    "code": "",
-    "language": "",
-    "options": ["typical", "ordinary", "common", "unique"],
-    "correctAnswer": 3,
-    "explanation": "'Unique' means one of a kind and unlike anything else."
-  },
-  {
-    "id": 17,
-    "question": "Visitors found the ancient temple's size and detail truly ..............",
-    "code": "",
-    "language": "",
-    "options": ["forgettable", "mediocre", "impressive", "insignificant"],
-    "correctAnswer": 2,
-    "explanation": "'Impressive' means causing admiration because of size, quality, or skill."
-  },
-  {
-    "id": 18,
-    "question": "The village lies at the .............. of two rivers, giving it rich resources.",
-    "code": "",
-    "language": "",
-    "options": ["confluence", "apex", "slope", "edge"],
-    "correctAnswer": 0,
-    "explanation": "'Confluence' is the place where two rivers meet."
-  },
-  {
-    "id": 19,
-    "question": "Since the computer was used in schools, .............. progress in education has been made.",
-    "code": "",
-    "language": "",
-    "options": ["equal", "ordinary", "common", "remarkable"],
-    "correctAnswer": 3,
-    "explanation": "'Remarkable progress' is a common expression meaning significant or notable improvement."
-  },
-  {
-    "id": 20,
-    "question": "The Suez Canal enhances Egypt's .............. position as a link between Europe and Asia.",
-    "code": "",
-    "language": "",
-    "options": ["political", "military", "geographical", "economic"],
-    "correctAnswer": 2,
-    "explanation": "'Geographical position' refers to a country's location and its strategic importance."
-  },
-  {
-    "id": 21,
-    "question": "The Qin .............. was known for unifying China under a single ruler.",
-    "code": "",
-    "language": "",
-    "options": ["republic", "colony", "alliance", "dynasty"],
-    "correctAnswer": 3,
-    "explanation": "The Qin Dynasty unified China in 221 BCE."
-  },
-  {
-    "id": 22,
-    "question": "The company's latest .............. changed the way people communicate worldwide.",
-    "code": "",
-    "language": "",
-    "options": ["tradition", "misunderstanding", "innovation", "hesitation"],
-    "correctAnswer": 2,
-    "explanation": "'Innovation' means a new idea, method, or invention."
-  },
-  {
-    "id": 23,
-    "question": "The .............. connected Asia and Europe through trade and cultural exchange.",
-    "code": "",
-    "language": "",
-    "options": ["highway", "Silk Road", "canal", "bridge"],
-    "correctAnswer": 1,
-    "explanation": "The Silk Road was the historic trade network linking Asia and Europe."
-  },
-  {
-    "id": 24,
-    "question": "The artist shaped the wet .............. into a graceful statue of a soldier.",
-    "code": "",
-    "language": "",
-    "options": ["terracotta", "marble", "wooden", "plastic"],
-    "correctAnswer": 0,
-    "explanation": "Terracotta clay is shaped while wet and then hardened by firing."
-  },
-  {
-    "id": 25,
-    "question": "Fine .............. was highly prized for its beauty and durability in ancient China.",
-    "code": "",
-    "language": "",
-    "options": ["glass", "paper", "metal", "porcelain"],
-    "correctAnswer": 3,
-    "explanation": "Chinese porcelain became famous worldwide for its quality and beauty."
-  },
-  {
-    "id": 26,
-    "question": "Many ancient .............. were passed down orally from generation to generation.",
-    "code": "",
-    "language": "",
-    "options": ["inventions", "laws", "traditions", "problems"],
-    "correctAnswer": 2,
-    "explanation": "Traditions are customs and beliefs often transmitted orally."
-  },
-  {
-    "id": 27,
-    "question": "The Yellow River is often called the .............. of Chinese civilization.",
-    "code": "",
-    "language": "",
-    "options": ["birthplace", "end", "ruin", "outpost"],
-    "correctAnswer": 0,
-    "explanation": "The Yellow River is known as the birthplace of Chinese civilization."
-  },
-  {
-    "id": 28,
-    "question": "Ancient sailors used the .............. to navigate across the oceans safely.",
-    "code": "",
-    "language": "",
-    "options": ["map", "telescope", "clock", "compass"],
-    "correctAnswer": 3,
-    "explanation": "A compass helps determine direction during navigation."
-  },
-  {
-    "id": 29,
-    "question": "Although the technology .............. in the UK, it has been developed in the US.",
-    "code": "",
-    "language": "",
-    "options": ["disappeared", "vanished", "originated", "concluded"],
-    "correctAnswer": 2,
-    "explanation": "'Originated' means began or was first created in a particular place."
-  },
-  {
-    "id": 30,
-    "question": "She wrote about her personal experiences each night in a ..............",
-    "code": "",
-    "language": "",
-    "options": ["newspaper", "diary", "novel", "speech"],
-    "correctAnswer": 1,
-    "explanation": "A diary is a personal record of daily experiences and thoughts."
-  },
-  {
-    "id": 31,
-    "question": "The ancient city acted as a / an .............. for merchants from different cultures to meet and trade.",
-    "code": "",
-    "language": "",
-    "options": ["confinement", "meeting point", "obstacle", "rivalry"],
-    "correctAnswer": 1,
-    "explanation": "'Meeting point' best describes a place where traders gather and exchange goods."
-  },
-  {
-    "id": 32,
-    "question": "The emperor's .............. on the battlefield determined the outcome of the war.",
-    "code": "",
-    "language": "",
-    "options": ["withdrawal", "ignorance", "confusion", "position"],
-    "correctAnswer": 3,
-    "explanation": "The emperor's strategic position could influence the result of a battle."
-  },
-  {
-    "id": 33,
-    "question": "The harbor was designed to .............. both military and commercial ships efficiently.",
-    "code": "",
-    "language": "",
-    "options": ["hinder", "neglect", "serve", "block"],
-    "correctAnswer": 2,
-    "explanation": "'Serve' means to provide for or accommodate the needs of ships."
-  },{
-    "id": 34,
-    "question": "One of the .............. of the port was its protection from storms.",
-    "code": "",
-    "language": "",
-    "options": ["weaknesses", "disadvantages", "advantages", "failures"],
-    "correctAnswer": 2,
-    "explanation": "'Advantages' refers to beneficial features. Protection from storms is a positive characteristic of a port."
-  },
-  {
-    "id": 35,
-    "question": "Control of the area was .............. for maintaining power over trade routes.",
-    "code": "",
-    "language": "",
-    "options": ["strategic", "trivial", "accidental", "optional"],
-    "correctAnswer": 0,
-    "explanation": "'Strategic' means important for achieving a particular goal, especially in politics, trade, or military affairs."
-  },
-  {
-    "id": 36,
-    "question": "The careful .............. of troops ensured success in battle.",
-    "code": "",
-    "language": "",
-    "options": ["fleeing", "retreating", "hesitating", "positioning"],
-    "correctAnswer": 3,
-    "explanation": "'Positioning' troops correctly is essential for military success."
-  },
-  {
-    "id": 37,
-    "question": "The invention was a .............. step in improving agricultural practices.",
-    "code": "",
-    "language": "",
-    "options": ["irrelevant", "failing", "crucial", "minor"],
-    "correctAnswer": 2,
-    "explanation": "'Crucial' means extremely important or necessary."
-  },
-  {
-    "id": 38,
-    "question": "The seasonal .............. of birds attracted scientists to the region.",
-    "code": "",
-    "language": "",
-    "options": ["isolation", "mitigation", "migration", "abandonment"],
-    "correctAnswer": 2,
-    "explanation": "'Migration' refers to the regular seasonal movement of animals or birds."
-  },
-  {
-    "id": 39,
-    "question": "The new roads gave easier .............. to remote villages.",
-    "code": "",
-    "language": "",
-    "options": ["access", "blockade", "obstruction", "restriction"],
-    "correctAnswer": 0,
-    "explanation": "'Access' means the ability or opportunity to reach a place."
-  },
-  {
-    "id": 40,
-    "question": "The city was a / an .............. trading hub on important international sea lanes.",
-    "code": "",
-    "language": "",
-    "options": ["insignificant", "hidden", "minor", "major"],
-    "correctAnswer": 3,
-    "explanation": "'Major trading hub' is a common expression describing an important center of trade."
-  },
-  {
-    "id": 41,
-    "question": "Ships passed through .............. that linked different continents.",
-    "code": "",
-    "language": "",
-    "options": ["forest tracks", "mountain paths", "shipping routes", "desert trails"],
-    "correctAnswer": 2,
-    "explanation": "'Shipping routes' are established sea paths used by ships for transportation and trade."
-  },
-  {
-    "id": 42,
-    "question": "Modern tools .............. many outdated manual processes.",
-    "code": "",
-    "language": "",
-    "options": ["eliminate", "preserve", "maintain", "restore"],
-    "correctAnswer": 0,
-    "explanation": "'Eliminate' means to remove or get rid of something."
-  },
-  {
-    "id": 43,
-    "question": "Fertile land is .............. for growing crops successfully.",
-    "code": "",
-    "language": "",
-    "options": ["infertile", "barren", "productive", "useless"],
-    "correctAnswer": 2,
-    "explanation": "'Productive' means capable of producing large amounts of crops."
-  },
-  {
-    "id": 44,
-    "question": "The river's .............. was strong after the heavy rains.",
-    "code": "",
-    "language": "",
-    "options": ["flow", "drought", "stillness", "dryness"],
-    "correctAnswer": 0,
-    "explanation": "'Flow' refers to the movement of water in a river."
-  },
-  {
-    "id": 45,
-    "question": "The river acted as a / an .............. for commerce and daily life.",
-    "code": "",
-    "language": "",
-    "options": ["boundary", "obstacle", "barrier", "lifeline"],
-    "correctAnswer": 3,
-    "explanation": "'Lifeline' means something essential for survival, support, or success."
-  },
-  {
-    "id": 46,
-    "question": "The settlers crossed over from the .............. to the island by boat.",
-    "code": "",
-    "language": "",
-    "options": ["mountain", "peninsula", "mainland", "desert"],
-    "correctAnswer": 2,
-    "explanation": "'Mainland' refers to the main part of a continent or large landmass."
-  },
-  {
-    "id": 47,
-    "question": "Maps often highlight .............. features such as mountains and rivers.",
-    "code": "",
-    "language": "",
-    "options": ["political", "physical", "imaginary", "abstract"],
-    "correctAnswer": 1,
-    "explanation": "'Physical features' are natural geographical features like mountains, rivers, and valleys."
-  },
-  {
-    "id": 48,
-    "question": "Natural .............. like hills and valleys shaped settlement patterns.",
-    "code": "",
-    "language": "",
-    "options": ["issues", "problems", "features", "challenges"],
-    "correctAnswer": 2,
-    "explanation": "'Features' refers to natural characteristics of the landscape."
-  },
-  {
-    "id": 49,
-    "question": "Leaders worked hard to .............. the public to support the new policy.",
-    "code": "",
-    "language": "",
-    "options": ["dismiss", "confuse", "convince", "alienate"],
-    "correctAnswer": 2,
-    "explanation": "'Convince' means to persuade someone to believe or do something."
-  },
-  {
-    "id": 50,
-    "question": "The .............. aimed to reduce pollution in the urban areas.",
-    "code": "",
-    "language": "",
-    "options": ["contradiction", "challenge", "confusion", "campaign"],
-    "correctAnswer": 3,
-    "explanation": "A 'campaign' is an organized series of actions intended to achieve a particular goal."
-  },
-  {
-    "id": 51,
-    "question": "The ancient .............. built magnificent temples and palaces.",
-    "code": "",
-    "language": "",
-    "options": ["civilization", "wilderness", "abandonment", "isolation"],
-    "correctAnswer": 0,
-    "explanation": "'Civilization' refers to an advanced society with developed culture and architecture."
-  },{
-    "id": 52,
-    "question": "Records were inscribed on .............. that have lasted thousands of years.",
-    "code": "",
-    "language": "",
-    "options": ["wooden planks", "paper sheets", "clay tablets", "metal plates"],
-    "correctAnswer": 2,
-    "explanation": "Clay tablets were widely used in ancient civilizations and have survived for thousands of years."
-  },
-  {
-    "id": 53,
-    "question": "Farmers increased yields by using chemical ..............",
-    "code": "",
-    "language": "",
-    "options": ["detergents", "pesticides", "herbicides", "fertilizers"],
-    "correctAnswer": 3,
-    "explanation": "Fertilizers add nutrients to the soil and help increase crop production."
-  },
-  {
-    "id": 54,
-    "question": "The warehouse was used to .............. surplus goods safely.",
-    "code": "",
-    "language": "",
-    "options": ["break", "store", "discard", "transport"],
-    "correctAnswer": 1,
-    "explanation": "A warehouse is a place used to store goods."
-  },
-  {
-    "id": 55,
-    "question": "The .............. held ceremonies and made key decisions for the city.",
-    "code": "",
-    "language": "",
-    "options": ["royal family", "merchants", "workers", "craftsmen"],
-    "correctAnswer": 0,
-    "explanation": "The royal family often led important ceremonies and governmental affairs."
-  },
-  {
-    "id": 56,
-    "question": "The .............. was respected for his wisdom and fairness.",
-    "code": "",
-    "language": "",
-    "options": ["ruler", "peasant", "merchant", "builder"],
-    "correctAnswer": 0,
-    "explanation": "A ruler is expected to govern with wisdom and fairness."
-  },
-  {
-    "id": 57,
-    "question": "The two languages share many .............., making learning easier.",
-    "code": "",
-    "language": "",
-    "options": ["disagreements", "conflicts", "similarities", "differences"],
-    "correctAnswer": 2,
-    "explanation": "'Similarities' make it easier to learn and compare languages."
-  },
-  {
-    "id": 58,
-    "question": "The convoy struggled to move the heavy .............. through difficult terrain.",
-    "code": "",
-    "language": "",
-    "options": ["passengers", "cargo", "luggage", "mail"],
-    "correctAnswer": 1,
-    "explanation": "'Cargo' refers to goods being transported, especially in large quantities."
-  },
-  {
-    "id": 59,
-    "question": "The city grew up where two highways met, making it a busy ..............",
-    "code": "",
-    "language": "",
-    "options": ["street", "sanctuary", "crossroads", "desert"],
-    "correctAnswer": 2,
-    "explanation": "A crossroads is a place where roads meet and often becomes a center of activity."
-  },
-  {
-    "id": 60,
-    "question": "The artist hoped to .............. the old building into a modern gallery.",
-    "code": "",
-    "language": "",
-    "options": ["transform", "ruin", "ignore", "forget"],
-    "correctAnswer": 0,
-    "explanation": "'Transform' means to change something completely into a different form."
-  },
-  {
-    "id": 61,
-    "question": "The project was considered .............. owing to its positive impact on the local economy.",
-    "code": "",
-    "language": "",
-    "options": ["irrelevant", "minor", "significant", "pointless"],
-    "correctAnswer": 2,
-    "explanation": "'Significant' means important enough to have a noticeable effect."
-  },
-  {
-    "id": 62,
-    "question": "The general was a / an .............. leader respected for his wisdom and strength.",
-    "code": "",
-    "language": "",
-    "options": ["powerful", "weak", "insignificant", "minor"],
-    "correctAnswer": 0,
-    "explanation": "'Powerful' best describes a respected military leader with strength and influence."
-  },
-  {
-    "id": 63,
-    "question": "The king's .............. was challenged by rebellious nobles.",
-    "code": "",
-    "language": "",
-    "options": ["defeat", "peace", "rule", "collapse"],
-    "correctAnswer": 2,
-    "explanation": "'Rule' refers to the king's authority and governance."
-  },
-  {
-    "id": 64,
-    "question": "The empire controlled multiple .............. across the continent.",
-    "code": "",
-    "language": "",
-    "options": ["islands", "territories", "caves", "swamps"],
-    "correctAnswer": 1,
-    "explanation": "'Territories' are areas of land under the control of a ruler or state."
-  },
-  {
-    "id": 65,
-    "question": "Early use of .............. helped soldiers improve their weaponry.",
-    "code": "",
-    "language": "",
-    "options": ["chalk", "ink", "gunpowder", "stone"],
-    "correctAnswer": 2,
-    "explanation": "Gunpowder revolutionized warfare and weapon development."
-  },
-  {
-    "id": 66,
-    "question": "The river's .............. changed over time due to natural shifts.",
-    "code": "",
-    "language": "",
-    "options": ["height", "course", "temperature", "speed"],
-    "correctAnswer": 1,
-    "explanation": "A river's course is the path it follows, which can change naturally over time."
-  },
-  {
-    "id": 67,
-    "question": ".............. carried goods and information across continents.",
-    "code": "",
-    "language": "",
-    "options": ["Merchants", "Soldiers", "Farmers", "Teachers"],
-    "correctAnswer": 0,
-    "explanation": "Merchants transported goods and often spread ideas and information between regions."
-  },
-  {
-    "id": 68,
-    "question": "University .............. studied and taught classical texts.",
-    "code": "",
-    "language": "",
-    "options": ["scholars", "athletes", "architects", "merchants"],
-    "correctAnswer": 0,
-    "explanation": "Scholars are academics who study and teach subjects in universities."
-  },
-  {
-    "id": 69,
-    "question": "The city's .............. population increased rapidly due to industrialization.",
-    "code": "",
-    "language": "",
-    "options": ["shrinking", "deserted", "growing", "static"],
-    "correctAnswer": 2,
-    "explanation": "'Growing population' means the number of inhabitants is increasing."
-  },{
-    "id": 70,
-    "question": "The museum featured .............. sculptures of rulers and gods.",
-    "code": "",
-    "language": "",
-    "options": ["life-sized", "miniature", "fake", "shattered"],
-    "correctAnswer": 0,
-    "explanation": "'Life-sized' means the sculptures were the same size as real people."
-  },
-  {
-    "id": 71,
-    "question": "The .............. protected the palace from invaders.",
-    "code": "",
-    "language": "",
-    "options": ["villagers", "warriors", "priests", "merchants"],
-    "correctAnswer": 1,
-    "explanation": "Warriors are trained fighters responsible for defending places from enemies."
-  },
-  {
-    "id": 72,
-    "question": "The pottery showed exceptional .............. in detail and design.",
-    "code": "",
-    "language": "",
-    "options": ["carelessness", "laziness", "disorder", "craftsmanship"],
-    "correctAnswer": 3,
-    "explanation": "'Craftsmanship' refers to great skill in making things by hand."
-  },
-  {
-    "id": 73,
-    "question": "The school taught practical skills like cooking and sewing in ..............",
-    "code": "",
-    "language": "",
-    "options": ["home economics", "geography", "physics", "history"],
-    "correctAnswer": 0,
-    "explanation": "Home economics is the subject that teaches practical household skills."
-  },
-  {
-    "id": 74,
-    "question": "The museum displayed rare .............. carved from marble.",
-    "code": "",
-    "language": "",
-    "options": ["texts", "coins", "sculptures", "paintings"],
-    "correctAnswer": 2,
-    "explanation": "Marble is commonly used for making sculptures."
-  },
-  {
-    "id": 75,
-    "question": "The two armies clashed in a fierce .............. by the river.",
-    "code": "",
-    "language": "",
-    "options": ["peace", "dance", "festival", "battle"],
-    "correctAnswer": 3,
-    "explanation": "A clash between armies is called a battle."
-  },
-  {
-    "id": 76,
-    "question": "The team made an important .............. at the ancient ruins.",
-    "code": "",
-    "language": "",
-    "options": ["rumor", "mistake", "guess", "archaeological find"],
-    "correctAnswer": 3,
-    "explanation": "An archaeological find is a discovery made during archaeological research."
-  },
-  {
-    "id": 77,
-    "question": "A .............. is a person who writes or records important information.",
-    "code": "",
-    "language": "",
-    "options": ["tribe", "scribe", "skeleton", "script"],
-    "correctAnswer": 1,
-    "explanation": "A scribe is someone whose job is writing and keeping records."
-  },
-  {
-    "id": 78,
-    "question": "A / An .............. is a ruler's family line.",
-    "code": "",
-    "language": "",
-    "options": ["ancestor", "descendant", "dynasty", "forefather"],
-    "correctAnswer": 2,
-    "explanation": "A dynasty is a sequence of rulers from the same family."
-  },
-  {
-    "id": 79,
-    "question": "The .............. is a long-distance trade route connecting East and West.",
-    "code": "",
-    "language": "",
-    "options": ["Highway", "Motorway", "Freeway", "Silk Road"],
-    "correctAnswer": 3,
-    "explanation": "The Silk Road was the historic trade network linking Asia and Europe."
-  },
-  {
-    "id": 80,
-    "question": "The new road provides access .............. remote mountain villages.",
-    "code": "",
-    "language": "",
-    "options": ["of", "with", "to", "on"],
-    "correctAnswer": 2,
-    "explanation": "The correct collocation is 'access to'."
-  },
-  {
-    "id": 81,
-    "question": "The village was surrounded .............. green fields and tall palm trees.",
-    "code": "",
-    "language": "",
-    "options": ["in", "about", "on", "by"],
-    "correctAnswer": 3,
-    "explanation": "The correct preposition is 'surrounded by'."
-  },
-  {
-    "id": 82,
-    "question": "His research is related .............. ancient civilizations.",
-    "code": "",
-    "language": "",
-    "options": ["into", "to", "for", "at"],
-    "correctAnswer": 1,
-    "explanation": "The correct expression is 'related to'."
-  },
-  {
-    "id": 83,
-    "question": "Mesopotamians traded .............. nearby regions for wood and metal.",
-    "code": "",
-    "language": "",
-    "options": ["on", "in", "with", "about"],
-    "correctAnswer": 2,
-    "explanation": "The verb 'trade' is commonly followed by 'with' when referring to trading partners."
-  },
-  {
-    "id": 84,
-    "question": "The internet .............. an impact on every part of modern life.",
-    "code": "",
-    "language": "",
-    "options": ["cause", "do", "has", "play"],
-    "correctAnswer": 2,
-    "explanation": "The correct expression is 'has an impact on'."
-  },
-  {
-    "id": 85,
-    "question": "Students have to pay high .............. at private universities.",
-    "code": "",
-    "language": "",
-    "options": ["payments", "wages", "salaries", "fees"],
-    "correctAnswer": 3,
-    "explanation": "'Fees' are amounts of money paid for education or services."
-  },
-  {
-    "id": 86,
-    "question": "The Egyptian monuments are 'unique'. The synonym of 'unique' here is ..............",
-    "code": "",
-    "language": "",
-    "options": ["usual", "ordinary", "exceptional", "common"],
-    "correctAnswer": 2,
-    "explanation": "'Exceptional' is the closest synonym to 'unique', meaning unusual and outstanding."
-  },{
-    "id": 87,
-    "question": "The valley is known for its 'fertile' soil. The synonym of 'fertile' here is ..............",
-    "code": "",
-    "language": "",
-    "options": ["barren", "productive", "dry", "empty"],
-    "correctAnswer": 1,
-    "explanation": "'Productive' is a synonym of 'fertile' because fertile soil produces crops successfully."
-  },
-  {
-    "id": 88,
-    "question": "The 'confluence' of two rivers created a great place for wildlife. The synonym of 'confluence' here is ..............",
-    "code": "",
-    "language": "",
-    "options": ["separation", "division", "junction", "conflict"],
-    "correctAnswer": 2,
-    "explanation": "'Junction' means a point where things join together, which matches the meaning of 'confluence'."
-  },
-  {
-    "id": 89,
-    "question": "The castle was very 'impressive'. The antonym of 'impressive' here is ..............",
-    "code": "",
-    "language": "",
-    "options": ["dull", "amazing", "spectacular", "grand"],
-    "correctAnswer": 0,
-    "explanation": "'Dull' is the opposite of 'impressive' because it means boring and uninteresting."
+    "explanation": "Footprint refers to the total environmental impact or effect someone has."
   }
 ]
