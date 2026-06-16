@@ -1,92 +1,966 @@
 [
-  {
+   {
     "id": 1,
-    "question": "She said that she ......... to the party next weekend.",
+    "question": "Our block of flats .............. in 2022. (Grammar: Past Simple — Passive)",
     "code": "",
     "language": "",
-    "options": ["is going", "was going", "goes", "will go"],
-    "correctAnswer": 1,
-    "explanation": "In reported speech, future reference shifts back one tense. 'will go' becomes 'was going'."
+    "options": ["have painted", "has been painted", "was painted", "were painted"],
+    "correctAnswer": 2,
+    "explanation": "'Was painted' is the Past Simple Passive because the action happened in a finished time (2022) and 'block' is singular."
   },
   {
     "id": 2,
-    "question": "He told me he ......... the project last week.",
+    "question": "They reported that two people .............. in the explosion. (Grammar: Past Simple — Passive)",
     "code": "",
     "language": "",
-    "options": ["finished", "has finished", "had finished", "finishes"],
-    "correctAnswer": 2,
-    "explanation": "In reported speech, Present Perfect becomes Past Perfect when the reporting verb is past."
+    "options": ["were killed", "killed", "have killed", "are to kill"],
+    "correctAnswer": 0,
+    "explanation": "'Were killed' is the correct Passive form because the people received the action during the explosion."
   },
   {
     "id": 3,
-    "question": "'I love chocolate,' she said. -> She said (that) she ......... chocolate.",
+    "question": "Everybody .............. by the terrible news yesterday morning. (Grammar: Past Simple — Passive)",
     "code": "",
     "language": "",
-    "options": ["loves", "loved", "has loved", "would love"],
+    "options": ["were shocked", "was shocked", "are shocked", "is shocked"],
     "correctAnswer": 1,
-    "explanation": "Present Simple in direct speech becomes Past Simple in reported speech (with past reporting verb)."
+    "explanation": "'Everybody' is treated as a singular subject, so 'was shocked' is the correct Past Simple Passive form."
   },
   {
     "id": 4,
-    "question": "'I can help you,' he said. -> He said (that) he ......... me.",
+    "question": "My mother is very angry because some paint .............. on the carpet in the living room. (Grammar: Present Perfect — Passive)",
     "code": "",
     "language": "",
-    "options": ["can help", "could help", "would help", "helped"],
-    "correctAnswer": 1,
-    "explanation": "Modal 'can' becomes 'could' in reported speech when the reporting verb is past."
+    "options": ["has been spilt", "was spilling", "had been spilt", "will spill"],
+    "correctAnswer": 0,
+    "explanation": "'Has been spilt' is Present Perfect Passive, showing a recent action with a present result."
   },
   {
     "id": 5,
-    "question": "'I am studying hard,' the student said. -> The student said (that) he ......... hard.",
+    "question": "A passenger plane flying from Jordan to London .............. by the terrorists this morning. (Grammar: Past Perfect — Passive)",
     "code": "",
     "language": "",
-    "options": ["is studying", "was studying", "studies", "studied"],
-    "correctAnswer": 1,
-    "explanation": "Present Continuous becomes Past Continuous in reported speech."
+    "options": ["had been hijacked", "hijacked", "will hijack", "has been hijacked"],
+    "correctAnswer": 0,
+    "explanation": "'Had been hijacked' is the Past Perfect Passive form used to describe an action completed before another past reference point."
   },
   {
     "id": 6,
-    "question": "'I have never been to Paris,' she said. -> She said (that) she ......... never ......... to Paris.",
+    "question": "The news that her lost cat .............. was a great happiness to her. (Grammar: Past Simple — Passive)",
     "code": "",
     "language": "",
-    "options": ["has / been", "had / been", "have / been", "would / go"],
+    "options": ["is found", "was found", "was going to find", "did find"],
     "correctAnswer": 1,
-    "explanation": "Present Perfect becomes Past Perfect in reported speech with past reporting verb."
+    "explanation": "'Was found' is the correct Past Simple Passive form because the cat received the action of being found."
   },
   {
     "id": 7,
-    "question": "'I must finish this today,' he said. -> He said (that) he ......... finish it that day.",
+    "question": "The box .............. by someone. I cannot open it. (Grammar: Present Perfect — Passive)",
     "code": "",
     "language": "",
-    "options": ["must", "had to", "could", "would"],
-    "correctAnswer": 1,
-    "explanation": "Modal 'must' becomes 'had to' in reported speech with past reporting verb."
+    "options": ["is locked", "have been locked", "has been locked", "has to be locked"],
+    "correctAnswer": 2,
+    "explanation": "'Has been locked' is Present Perfect Passive, indicating a completed action with a present effect."
   },
   {
     "id": 8,
-    "question": "'I'll call you tomorrow,' she promised. -> She promised (that) she ......... me the next day.",
+    "question": "It .............. that a new pyramid has been found at Saqqara. (Grammar: Present Perfect — Passive Reporting Verb)",
     "code": "",
     "language": "",
-    "options": ["will call", "would call", "calls", "called"],
-    "correctAnswer": 1,
-    "explanation": "Future Simple becomes conditional 'would' in reported speech with past reporting verb."
-  },
-  {
+    "options": ["has been said", "has said", "says", "is saying"],
+    "correctAnswer": 0,
+    "explanation": "'Has been said' is the correct Present Perfect Passive reporting structure: 'It has been said that...'."
+  },{
     "id": 9,
-    "question": "The teacher asked the student, 'What ......... you ......... ?'",
+    "question": "Their business .............. over by a new company last year. (Grammar: Past Simple — Passive)",
     "code": "",
     "language": "",
-    "options": ["do / do", "are / doing", "did / do", "will / do"],
-    "correctAnswer": 1,
-    "explanation": "In questions, reported speech uses the same tense shift but maintains question word and structure."
+    "options": ["is to be taken", "has to be taken", "has been taken", "was taken"],
+    "correctAnswer": 3,
+    "explanation": "'Was taken' is the Past Simple Passive because the action happened at a finished time in the past ('last year')."
   },
   {
     "id": 10,
-    "question": "'I should have studied more,' he said. -> He said (that) he ......... studied more.",
+    "question": "No announcement about the results .............. so far. (Grammar: Present Perfect — Passive)",
     "code": "",
     "language": "",
-    "options": ["should have", "should", "had should", "could have"],
+    "options": ["have been made", "has been made", "was made", "hasn't been made"],
+    "correctAnswer": 1,
+    "explanation": "'Has been made' is the Present Perfect Passive. 'So far' is a common signal for the Present Perfect."
+  },
+  {
+    "id": 11,
+    "question": "Don't touch the wall. It .............. . (Grammar: Present Perfect — Passive)",
+    "code": "",
+    "language": "",
+    "options": ["has just been painted", "has painted", "is painted", "had been painted"],
     "correctAnswer": 0,
-    "explanation": "Modal perfects like 'should have' remain unchanged in reported speech when reporting verb is past."
+    "explanation": "'Has just been painted' is the Present Perfect Passive. 'Just' indicates a recently completed action."
+  },
+  {
+    "id": 12,
+    "question": "I took the bus to work because my car .............. at that moment. (Grammar: Past Continuous — Passive)",
+    "code": "",
+    "language": "",
+    "options": ["was being serviced", "is being serviced", "is serviced", "was serviced"],
+    "correctAnswer": 0,
+    "explanation": "'Was being serviced' is the Past Continuous Passive because the action was in progress at a specific moment in the past."
+  },
+  {
+    "id": 13,
+    "question": ".............. arrested, the thief was taken to prison. (Grammar: Passive Participle Clause)",
+    "code": "",
+    "language": "",
+    "options": ["On being", "Having been", "While being", "During"],
+    "correctAnswer": 0,
+    "explanation": "'On being arrested' means immediately after he was arrested. It is the correct passive participle structure."
+  },
+  {
+    "id": 14,
+    "question": "English .............. at state schools as a compulsory lesson for 20 years until last year. (Grammar: Past Perfect — Passive)",
+    "code": "",
+    "language": "",
+    "options": ["is taught", "has been taught", "was being taught", "had been taught"],
+    "correctAnswer": 3,
+    "explanation": "'Had been taught' is the Past Perfect Passive because the action continued before a specific point in the past ('until last year')."
+  },
+  {
+    "id": 15,
+    "question": "The deadline for the job had already .............. once before. (Grammar: Past Perfect — Passive)",
+    "code": "",
+    "language": "",
+    "options": ["been extended", "extended", "extends", "to be extended"],
+    "correctAnswer": 0,
+    "explanation": "'Had already been extended' is the correct Past Perfect Passive form."
+  },
+  {
+    "id": 16,
+    "question": "He .............. until he had cleaned the car well. (Grammar: Past Simple — Passive)",
+    "code": "",
+    "language": "",
+    "options": ["didn't reward", "doesn't rewarded", "won't be rewarded", "wasn't rewarded"],
+    "correctAnswer": 3,
+    "explanation": "'Wasn't rewarded' is the correct Past Simple Passive form because the sentence refers to a past situation."
+  },
+  {
+    "id": 17,
+    "question": ".............. of the terrible news, she fainted. (Grammar: Perfect Passive Participle)",
+    "code": "",
+    "language": "",
+    "options": ["Been informed", "After informing", "Having informed", "Having been informed"],
+    "correctAnswer": 3,
+    "explanation": "'Having been informed' shows that she received the information before fainting."
+  },
+  {
+    "id": 18,
+    "question": "Security measures .............. before the Prime Minister visited the factory. (Grammar: Past Perfect — Passive)",
+    "code": "",
+    "language": "",
+    "options": ["has been taken", "had been taken", "had taken", "has taken"],
+    "correctAnswer": 1,
+    "explanation": "'Had been taken' is the Past Perfect Passive because the action happened before another past action."
+  },
+  {
+    "id": 19,
+    "question": ".............. by the police, the thief was sent to prison. (Grammar: Passive Participle Clause)",
+    "code": "",
+    "language": "",
+    "options": ["Being arrested", "Be arrested", "Arresting", "Having arrested"],
+    "correctAnswer": 0,
+    "explanation": "'Being arrested' is the correct passive participle phrase describing the thief."
+  },
+  {
+    "id": 20,
+    "question": "I think more desert land will .............. by 2030. (Grammar: Future Perfect — Passive)",
+    "code": "",
+    "language": "",
+    "options": ["have been reclaimed", "have reclaimed", "reclaim", "be reclaiming"],
+    "correctAnswer": 0,
+    "explanation": "'Will have been reclaimed' is the Future Perfect Passive form used with a future deadline ('by 2030')."
+  },
+  {
+    "id": 21,
+    "question": "More schools .............. all over Egypt next summer as planned. (Grammar: Future Passive)",
+    "code": "",
+    "language": "",
+    "options": ["were to be built", "are going to be built", "are building", "will be building"],
+    "correctAnswer": 1,
+    "explanation": "'Are going to be built' is the correct Future Passive form for a planned future action."
+  },
+  {
+    "id": 22,
+    "question": "In your opinion, will traditional books .............. by e-books? (Grammar: Future Simple — Passive)",
+    "code": "",
+    "language": "",
+    "options": ["be replaced", "replace", "have to replace", "have replaced"],
+    "correctAnswer": 0,
+    "explanation": "'Will be replaced' is the Future Simple Passive structure: will + be + past participle."
+  },{
+    "id": 23,
+    "question": "The visitors .............. at the station tomorrow by my secretary. (Grammar: Future Continuous — Passive)",
+    "code": "",
+    "language": "",
+    "options": ["are met", "have been met", "are being met", "will have been met"],
+    "correctAnswer": 3,
+    "explanation": "'Will have been met' is the Future Perfect Passive form used for an action that will be completed by a future time."
+  },
+  {
+    "id": 24,
+    "question": "Only half of the exercises .............. so far, but the rest .............. by Saturday. (Grammar: Present Perfect Passive + Future Perfect Passive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "have done / will be finished",
+      "done / have been finished",
+      "were done / are going to be finished",
+      "have been done / will have been finished"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Have been done' is Present Perfect Passive with 'so far', and 'will have been finished' is Future Perfect Passive with 'by Saturday'."
+  },
+  {
+    "id": 25,
+    "question": "Amr .............. for his repeated bad behaviour. (Grammar: Future Passive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "is punishing",
+      "will be punishing",
+      "is going to punish",
+      "is going to be punished"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Is going to be punished' is the correct Future Passive form because Amr receives the action."
+  },
+  {
+    "id": 26,
+    "question": "Stop making noise, or you .............. . (Grammar: Future Simple Passive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "has been punished",
+      "will be punishing",
+      "will be punished",
+      "will punish"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Will be punished' is the correct Future Simple Passive form used in warnings and threats."
+  },
+  {
+    "id": 27,
+    "question": "Nothing .............. because it was very foggy and raining heavily. (Grammar: Modal Passive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "is seen",
+      "wasn't seen",
+      "could be seen",
+      "didn't see"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Could be seen' expresses inability to see due to the fog and rain."
+  },
+  {
+    "id": 28,
+    "question": "All enquiries should .............. to our customer services team. (Grammar: Modal Passive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "be sent",
+      "to be sent",
+      "send",
+      "been sent"
+    ],
+    "correctAnswer": 0,
+    "explanation": "After a modal verb ('should'), the passive structure is 'be + past participle'."
+  },
+  {
+    "id": 29,
+    "question": "All candidates have to .............. by the manager. (Grammar: Passive Infinitive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "approve",
+      "have approved",
+      "been approved",
+      "be approved"
+    ],
+    "correctAnswer": 3,
+    "explanation": "After 'have to', the passive infinitive form is 'be approved'."
+  },
+  {
+    "id": 30,
+    "question": "A mystery is something that can't .............. . (Grammar: Modal Passive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "be explained",
+      "explain",
+      "be explaining",
+      "explains"
+    ],
+    "correctAnswer": 0,
+    "explanation": "After 'can't', the passive form is 'be explained'."
+  },
+  {
+    "id": 31,
+    "question": "The firework display will be the highlight of the night; it is not .............. . (Grammar: Passive Infinitive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "to missed",
+      "to be missed",
+      "very missed",
+      "been missed"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The expression 'not to be missed' means something is so good that people should not miss it."
+  },
+  {
+    "id": 32,
+    "question": "I wish I .............. by my teacher yesterday. (Grammar: Past Perfect Passive after Wish)",
+    "code": "",
+    "language": "",
+    "options": [
+      "hadn't punished",
+      "wasn't punished",
+      "hadn't been punished",
+      "didn't punish"
+    ],
+    "correctAnswer": 2,
+    "explanation": "After 'wish' about a past event, we use the Past Perfect. The passive form is 'hadn't been punished'."
+  },
+  {
+    "id": 33,
+    "question": "The engines .............. checked regularly, but somehow they weren't. (Grammar: Passive Expectation)",
+    "code": "",
+    "language": "",
+    "options": [
+      "were to",
+      "had been",
+      "were",
+      "were to have been"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Were to have been checked' expresses an expected action that did not happen."
+  },
+  {
+    "id": 34,
+    "question": "They suggested .............. to the cinema by their mother. (Grammar: Gerund Passive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "being taken",
+      "taking",
+      "to be take",
+      "being taking"
+    ],
+    "correctAnswer": 0,
+    "explanation": "After 'suggested', we use a gerund. Since the subject receives the action, the passive gerund 'being taken' is correct."
+  },
+  {
+    "id": 35,
+    "question": "I don't enjoy .............. by other people. (Grammar: Passive Gerund)",
+    "code": "",
+    "language": "",
+    "options": [
+      "be watched",
+      "being watched",
+      "watched",
+      "watching"
+    ],
+    "correctAnswer": 1,
+    "explanation": "After 'enjoy', we use a gerund. The passive form is 'being watched'."
+  },
+  {
+    "id": 36,
+    "question": "Two people were reported .............. seriously injured in the accident. (Grammar: Perfect Passive Infinitive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "to have been",
+      "to have",
+      "that they were",
+      "that were"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The reporting structure is 'were reported to have been seriously injured'."
+  },
+  {
+    "id": 37,
+    "question": "The car seems .............. repaired. (Grammar: Perfect Passive Infinitive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "having been",
+      "to have been",
+      "to having been",
+      "been"
+    ],
+    "correctAnswer": 1,
+    "explanation": "After 'seems', we use the perfect passive infinitive 'to have been repaired'."
+  },{
+    "id": 38,
+    "question": "My horse needs .............. five times a day. (Grammar: Passive Infinitive)",
+    "code": "",
+    "language": "",
+    "options": ["to be fed", "to being fed", "feeding", "a & c"],
+    "correctAnswer": 3,
+    "explanation": "After 'need', both 'to be fed' and the gerund form 'feeding' are acceptable in passive meaning."
+  },
+  {
+    "id": 39,
+    "question": "My horse needn't .............. five times a day. (Grammar: Passive Infinitive)",
+    "code": "",
+    "language": "",
+    "options": ["to be fed", "to being fed", "be fed", "a & c"],
+    "correctAnswer": 2,
+    "explanation": "After modal verbs such as 'needn't', we use the base passive form 'be + past participle' → 'be fed'."
+  },
+  {
+    "id": 40,
+    "question": "The challenging test made the students .............. stressed and overwhelmed. (Grammar: Causative Verb)",
+    "code": "",
+    "language": "",
+    "options": ["feel", "feeling", "were feeling", "to feeling"],
+    "correctAnswer": 0,
+    "explanation": "After 'make' in the active voice, we use the bare infinitive: 'made the students feel'."
+  },
+  {
+    "id": 41,
+    "question": "The project was .............. by unforeseen circumstances. (Grammar: Passive Causative)",
+    "code": "",
+    "language": "",
+    "options": [
+      "caused to delay",
+      "delay to cause",
+      "causing delay",
+      "caused to be delayed"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Was caused to be delayed' is the correct passive structure."
+  },
+  {
+    "id": 42,
+    "question": "The new manager allow employees .............. additional vacation days. (Grammar: Passive Infinitive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "to grant",
+      "to be granting",
+      "to be granted",
+      "grant"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Employees receive the action, so the passive infinitive 'to be granted' is required."
+  },
+  {
+    "id": 43,
+    "question": "Over the years, significant improvement in technology .............. in our schools. (Grammar: Present Perfect Passive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "have been implemented",
+      "had been implementing",
+      "have been implementing",
+      "has been implemented"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Improvement' is singular, and 'over the years' suggests the Present Perfect Passive: 'has been implemented'."
+  },
+  {
+    "id": 44,
+    "question": "Yousef said someone stole his car; is that true? No, it .............. . I've just seen him driving it. (Grammar: Modal Perfect Passive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "can't have been stolen",
+      "can be stolen",
+      "can't have stolen",
+      "can have been stolen"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The evidence proves the car was not stolen, so we use 'can't have been stolen'."
+  },
+  {
+    "id": 45,
+    "question": "We did not see Aya at the party yesterday. She .............. . (Grammar: Modal Perfect Passive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "can't be invited",
+      "may not be invited",
+      "must have been invited",
+      "mightn't have been invited"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Mightn't have been invited' expresses a possible reason in the past for her absence."
+  },
+  {
+    "id": 46,
+    "question": "The ancient manuscript .............. by scholars for centuries. (Grammar: Passive with Used To)",
+    "code": "",
+    "language": "",
+    "options": [
+      "used to have studied",
+      "used to being studied",
+      "used to be studied",
+      "used to be studying"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Used to be studied' is the correct passive structure after 'used to'."
+  },
+  {
+    "id": 47,
+    "question": "The missing documents .............. during the office renovation. They can't find them. (Grammar: Modal Perfect Passive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "must have misplaced",
+      "must have been misplaced",
+      "can't have been misplaced",
+      "can't have misplaced"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Must have been misplaced' expresses a strong logical conclusion in the passive voice."
+  },
+  {
+    "id": 48,
+    "question": "The novels .............. by Mahfouz are still read by a lot of people. (Grammar: Reduced Relative Clause)",
+    "code": "",
+    "language": "",
+    "options": [
+      "writing",
+      "written",
+      "were written",
+      "which written"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Written by Mahfouz' is a reduced passive relative clause describing the novels."
+  },
+  {
+    "id": 49,
+    "question": "The scientist, .............. in his field, had his research findings published all over the world. (Grammar: Relative Clause — Passive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "who is widely respecting",
+      "who is widely respected",
+      "whom is widely respected",
+      "who has widely respected"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Who is widely respected' is the correct passive relative clause."
+  },
+  {
+    "id": 50,
+    "question": "The play, .............. by a celebrated playwright, has been performed in theaters worldwide. (Grammar: Relative Clause — Possessive Passive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "which script was written",
+      "whose script written",
+      "where script was written",
+      "whose script was written"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Whose script was written by a celebrated playwright' is the grammatically correct relative clause."
+  },
+  {
+    "id": 51,
+    "question": "The ancient artifact, .............. in the remote cave, has been carefully preserved in the museum. (Grammar: Relative Clause — Passive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "found",
+      "which is found",
+      "which were found",
+      "which found"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Found in the remote cave' is a reduced passive relative clause describing the artifact."
+  },{
+    "id": 52,
+    "question": "They reported that the product launch .............. due to unforeseen circumstances. (Grammar: Past Perfect Passive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "is delayed",
+      "has been delayed",
+      "had been delayed",
+      "had been delaying"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Had been delayed' is the Past Perfect Passive because the reporting verb is in the past and the delay happened before the report."
+  },
+  {
+    "id": 53,
+    "question": "The manager said, 'The project .............. by the expert team at the moment'. (Grammar: Present Continuous Passive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "has been handled",
+      "is being handled",
+      "was being handled",
+      "is handling"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Is being handled' is the Present Continuous Passive. The phrase 'at the moment' indicates an action in progress."
+  },
+  {
+    "id": 54,
+    "question": "The scientist mentioned, 'The experiment .............. before the equipment malfunctioned.' (Grammar: Past Perfect Passive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "had conducted",
+      "has been conducting",
+      "will conduct",
+      "had been conducted"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Had been conducted' is the Past Perfect Passive because the experiment was completed before another past action."
+  },
+  {
+    "id": 55,
+    "question": "The teacher said, 'The assignments .............. and will be returned tomorrow.' (Grammar: Present Perfect Passive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "would be corrected",
+      "have corrected",
+      "will be corrected",
+      "have been corrected"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Have been corrected' is the Present Perfect Passive, showing that the correction has already been completed."
+  },
+  {
+    "id": 56,
+    "question": "One reason for dams .............. is to produce electricity. (Grammar: Passive Gerund)",
+    "code": "",
+    "language": "",
+    "options": [
+      "are built",
+      "have built",
+      "being built",
+      "were built"
+    ],
+    "correctAnswer": 2,
+    "explanation": "After 'reason for', we use a gerund. Since dams receive the action, the passive gerund 'being built' is correct."
+  },
+  {
+    "id": 57,
+    "question": "Most furniture .............. from wood. (Grammar: Present Simple Passive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "made",
+      "is made",
+      "are made",
+      "have been made"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Furniture' is an uncountable singular noun, so the correct Present Simple Passive form is 'is made'."
+  },
+  {
+    "id": 58,
+    "question": "The ancient palace .............. last year. (Grammar: Past Simple)",
+    "code": "",
+    "language": "",
+    "options": [
+      "was collapsed",
+      "had collapsed",
+      "was being collapsed",
+      "collapsed"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Collapse' is normally an intransitive verb, so the correct form is the active Past Simple 'collapsed'."
+  },
+  {
+    "id": 59,
+    "question": "A: How do you get to work every day? B: I .............. to work every day by my husband. (Grammar: Present Simple Passive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "get driven",
+      "drive",
+      "am driven",
+      "a & c"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Both 'get driven' and 'am driven' are correct passive forms describing a habitual action."
+  },
+  {
+    "id": 60,
+    "question": "Don't touch that cable while the machine .............. . (Grammar: Present Continuous Passive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "was repaired",
+      "has been repaired",
+      "is being repaired",
+      "was being repaired"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Is being repaired' is the Present Continuous Passive, indicating an action happening now."
+  },
+  {
+    "id": 61,
+    "question": "He is known to .............. five people in the war four years ago. (Grammar: Perfect Infinitive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "be killed",
+      "have been killed",
+      "be killing",
+      "have killed"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Have killed' is the perfect infinitive used to refer to an action completed before the present."
+  },
+  {
+    "id": 62,
+    "question": ".............. to be patient and efficient. (Grammar: Reporting Structure)",
+    "code": "",
+    "language": "",
+    "options": [
+      "It is said",
+      "She is saying",
+      "She is said",
+      "She says"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'She is said to be patient and efficient' is the correct passive reporting structure."
+  },
+  {
+    "id": 63,
+    "question": "If you .............., report to the police. (Grammar: Get Passive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "robbed",
+      "were stolen",
+      "are robbing",
+      "get robbed"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Get robbed' is a common passive expression meaning 'be robbed'."
+  },
+  {
+    "id": 64,
+    "question": "My watch .............. down last week. (Grammar: Past Simple)",
+    "code": "",
+    "language": "",
+    "options": [
+      "had broken",
+      "broken",
+      "was broken",
+      "broke"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Break down' here means stop working. The correct Past Simple form is 'broke'."
+  },
+  {
+    "id": 65,
+    "question": "Mount Everest .............. to be the highest in the world. (Grammar: Reporting Structure)",
+    "code": "",
+    "language": "",
+    "options": [
+      "was known",
+      "is being known",
+      "is known",
+      "was being known"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Is known to be' is the standard passive reporting structure used for generally accepted facts."
+  },{
+    "id": 66,
+    "question": "Women .............. to be smarter than men. (Grammar: Reporting Structure — Passive)",
+    "code": "",
+    "language": "",
+    "options": ["is said", "said", "are said", "being said"],
+    "correctAnswer": 2,
+    "explanation": "'Women' is plural, so the correct reporting structure is 'are said to be'."
+  },
+  {
+    "id": 67,
+    "question": ".............. very ill, he needed an urgent operation. (Grammar: Participle Clause)",
+    "code": "",
+    "language": "",
+    "options": ["Been", "Being", "To be", "Be"],
+    "correctAnswer": 1,
+    "explanation": "'Being very ill' is the correct participle phrase explaining the reason."
+  },
+  {
+    "id": 68,
+    "question": "We met at 9 p.m. as .............. . (Grammar: Passive Expression)",
+    "code": "",
+    "language": "",
+    "options": ["planning", "is planned", "was planning", "planned"],
+    "correctAnswer": 3,
+    "explanation": "'As planned' is a fixed expression meaning 'according to the plan'."
+  },
+  {
+    "id": 69,
+    "question": "If .............., metals expand. (Grammar: Passive Participle Clause)",
+    "code": "",
+    "language": "",
+    "options": ["heats", "heated", "heating", "are heating"],
+    "correctAnswer": 1,
+    "explanation": "'If heated' means 'if they are heated' and is a reduced passive clause."
+  },
+  {
+    "id": 70,
+    "question": "\"Mum bought a silk blouse and gave it to me.\" What does this mean? (Grammar: Passive Transformation)",
+    "code": "",
+    "language": "",
+    "options": [
+      "Mum bought a silk blouse for me.",
+      "I bought a silk blouse for mum.",
+      "I was bought a silk blouse.",
+      "a & c"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Both 'Mum bought a silk blouse for me' and 'I was bought a silk blouse' convey the same meaning."
+  },
+  {
+    "id": 71,
+    "question": "\"A dangerous thief was arrested.\" This means .............. . (Grammar: Passive Meaning)",
+    "code": "",
+    "language": "",
+    "options": [
+      "the thief arrested",
+      "the thief got caught",
+      "the thief caught",
+      "the thief was catching"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Was arrested' means that the thief was caught by the police."
+  },
+  {
+    "id": 72,
+    "question": "\"I remember that my father took me to the zoo.\" This means .............. . (Grammar: Gerund after Remember)",
+    "code": "",
+    "language": "",
+    "options": [
+      "I remember to be taken to the zoo.",
+      "I remember taking to the zoo.",
+      "I remember being taken to the zoo.",
+      "I remember to take to the zoo."
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Remember being taken' refers to remembering an experience that happened in the past."
+  },
+  {
+    "id": 73,
+    "question": "\"Nobody helps her.\" This means .............. . (Grammar: Passive Voice)",
+    "code": "",
+    "language": "",
+    "options": [
+      "she is helped by nobody",
+      "she isn't helped by anybody",
+      "she helps nobody",
+      "a & b"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Both passive forms correctly express the meaning of 'Nobody helps her'."
+  },
+  {
+    "id": 74,
+    "question": "Which sentence is the passive form of: \"I think she has won the race\"? (Grammar: Reporting Verb Passive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "The race is thought to be won by her.",
+      "She is thought to win the race.",
+      "It is thought that the race has been won by her.",
+      "a, b & c"
+    ],
+    "correctAnswer": 3,
+    "explanation": "All three sentences are accepted passive reporting structures derived from the original sentence."
+  },
+  {
+    "id": 75,
+    "question": "\"I need to check this patient.\" What does this mean? (Grammar: Passive Meaning)",
+    "code": "",
+    "language": "",
+    "options": [
+      "This patient needs checking.",
+      "This patient needs to check me.",
+      "I need to be checked by this patient.",
+      "a & c"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'This patient needs checking' correctly expresses that the patient needs to be checked."
+  },
+  {
+    "id": 76,
+    "question": "Which sentence can be used in the passive voice? (Grammar: Passive Voice Eligibility)",
+    "code": "",
+    "language": "",
+    "options": [
+      "Your son was always arriving at school late.",
+      "Something happened out of the blue.",
+      "I was dead tired.",
+      "We haven't expected his great success."
+    ],
+    "correctAnswer": 3,
+    "explanation": "Only sentence (D) contains a transitive verb with an object, making it suitable for passive transformation."
+  },
+  {
+    "id": 77,
+    "question": "Which sentence is the active voice form of: \"Billions of dollars are expected to be earned by Egypt through this project\"? (Grammar: Active–Passive Transformation)",
+    "code": "",
+    "language": "",
+    "options": [
+      "We expect Egypt to be earned billions of dollars through this project.",
+      "We expect Egypt to earn billions of dollars through this project.",
+      "Billions of dollars are expected to be earned by Egypt through this project.",
+      "b & c"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'We expect Egypt to earn billions of dollars through this project' is the correct active voice equivalent."
+  }, {
+    "id": 78,
+    "question": "\"The homework checked by the teacher.\" Which of the following corrects the mistake in this sentence? (Grammar: Passive Voice Correction)",
+    "code": "",
+    "language": "",
+    "options": [
+      "checked → checks",
+      "teacher → teachers",
+      "homework → homeworks",
+      "checked → was checked"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The sentence needs a passive verb. The correct form is 'The homework was checked by the teacher.'"
+  },
+  {
+    "id": 79,
+    "question": "Which sentence is the active voice form of: \"We were carefully being watched by her\"? (Grammar: Active–Passive Transformation)",
+    "code": "",
+    "language": "",
+    "options": [
+      "We were watching her carefully.",
+      "She carefully watched us.",
+      "She was carefully watching us.",
+      "She was carefully watching we."
+    ],
+    "correctAnswer": 2,
+    "explanation": "'We were carefully being watched by her' changes to the active voice as 'She was carefully watching us.'"
+  },
+  {
+    "id": 80,
+    "question": "\"Salma has been doing the housework for an hour.\" What does this mean? (Grammar: Present Perfect Continuous)",
+    "code": "",
+    "language": "",
+    "options": [
+      "The housework hasn't been done for an hour.",
+      "The housework has been doing for an hour.",
+      "The housework has been being done for an hour.",
+      "Salma started doing the housework an hour ago and she is still doing it."
+    ],
+    "correctAnswer": 3,
+    "explanation": "The Present Perfect Continuous indicates an action that started in the past and is still continuing."
   }
 ]

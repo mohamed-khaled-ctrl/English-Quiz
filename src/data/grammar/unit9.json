@@ -1,92 +1,1005 @@
 [
   {
-    "id": 1,
-    "question": "The girl ......... is playing in the garden is my sister.",
+    "id": 81,
+    "question": "Our teachers allow us .............. part in all activities. (Grammar: Infinitive after Allow)",
     "code": "",
     "language": "",
-    "options": ["who", "which", "that", "whose"],
-    "correctAnswer": 2,
-    "explanation": "Use 'that' or 'who' for people in relative clauses. 'that' is also acceptable here."
-  },
-  {
-    "id": 2,
-    "question": "The book ......... I bought last month is very interesting.",
-    "code": "",
-    "language": "",
-    "options": ["that", "which", "where", "whose"],
-    "correctAnswer": 0,
-    "explanation": "Use 'that' or 'which' for things. 'that' is more common in restrictive clauses."
-  },
-  {
-    "id": 3,
-    "question": "The man ......... we met yesterday is a doctor.",
-    "code": "",
-    "language": "",
-    "options": ["who", "whom", "that", "whose"],
-    "correctAnswer": 2,
-    "explanation": "'that' works for people as the object of a relative clause, though 'whom' is technically correct."
-  },
-  {
-    "id": 4,
-    "question": "This is the house ......... my parents were born.",
-    "code": "",
-    "language": "",
-    "options": ["where", "in which", "that", "which"],
-    "correctAnswer": 0,
-    "explanation": "Use 'where' for place, or 'in which' with preposition moved to the end."
-  },
-  {
-    "id": 5,
-    "question": "The student ......... father is a teacher studies very hard.",
-    "code": "",
-    "language": "",
-    "options": ["that", "who", "whose", "which"],
-    "correctAnswer": 2,
-    "explanation": "'whose' indicates possession or relationship between the student and his father."
-  },
-  {
-    "id": 6,
-    "question": "My phone, ......... I bought last year, is starting to break.",
-    "code": "",
-    "language": "",
-    "options": ["that", "which", "who", "where"],
+    "options": [
+      "take",
+      "to take",
+      "taking",
+      "to taking"
+    ],
     "correctAnswer": 1,
-    "explanation": "Non-restrictive relative clause (with commas) uses 'which' for things in formal English."
+    "explanation": "The structure is 'allow + object + to-infinitive' → 'allow us to take'."
   },
   {
-    "id": 7,
-    "question": "The reason ......... I called you is to tell you the good news.",
+    "id": 82,
+    "question": "Our teachers allow .............. part in all activities. (Grammar: Gerund after Allow)",
     "code": "",
     "language": "",
-    "options": ["why", "which", "that", "where"],
-    "correctAnswer": 0,
-    "explanation": "'why' is used for giving reasons in relative clauses."
-  },
-  {
-    "id": 8,
-    "question": "The company ......... I work for has won an award.",
-    "code": "",
-    "language": "",
-    "options": ["that", "which", "for which", "whose"],
+    "options": [
+      "take",
+      "to take",
+      "taking",
+      "to taking"
+    ],
     "correctAnswer": 2,
-    "explanation": "When the preposition comes before the relative pronoun, use 'which' (formal)."
+    "explanation": "When 'allow' is not followed by an object, it is followed by a gerund: 'allow taking part'."
   },
   {
-    "id": 9,
-    "question": "The people ......... are waiting outside want to see the manager.",
+    "id": 83,
+    "question": "We are allowed .............. part in all activities by our teachers. (Grammar: Passive Infinitive Structure)",
     "code": "",
     "language": "",
-    "options": ["that", "who", "which", "whom"],
+    "options": [
+      "take",
+      "to take",
+      "taking",
+      "to taking"
+    ],
     "correctAnswer": 1,
-    "explanation": "'who' is used for people as the subject of the relative clause."
+    "explanation": "The passive structure is 'be allowed to + infinitive' → 'are allowed to take'."
   },
   {
-    "id": 10,
-    "question": "The time ......... we spent in Paris was wonderful.",
+    "id": 84,
+    "question": "Our teachers let us .............. part in all activities. (Grammar: Bare Infinitive after Let)",
     "code": "",
     "language": "",
-    "options": ["that", "when", "which", "where"],
+    "options": [
+      "take",
+      "to take",
+      "taking",
+      "to taking"
+    ],
     "correctAnswer": 0,
-    "explanation": "Use 'that' for time expressions in restrictive relative clauses, though 'when' is also possible."
+    "explanation": "After 'let', we use the bare infinitive: 'let us take'."
+  },
+  {
+    "id": 85,
+    "question": "Nada doesn't allow herself .............. by her enemies. (Grammar: Passive Infinitive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "deceive",
+      "be deceived",
+      "to be deceived",
+      "being deceived"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The structure is 'allow + object + to-infinitive'. Since the meaning is passive, 'to be deceived' is correct."
+  },
+  {
+    "id": 86,
+    "question": "Nada doesn't let herself .............. by her enemies. (Grammar: Passive after Let)",
+    "code": "",
+    "language": "",
+    "options": [
+      "deceive",
+      "be deceived",
+      "to be deceived",
+      "being deceived"
+    ],
+    "correctAnswer": 1,
+    "explanation": "After 'let', we use the bare infinitive. In the passive meaning, it becomes 'be deceived'."
+  },
+  {
+    "id": 87,
+    "question": "The doctor advised me .............. the medicine regularly. (Grammar: Infinitive after Advise)",
+    "code": "",
+    "language": "",
+    "options": [
+      "take",
+      "taking",
+      "to take",
+      "took"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The structure is 'advise + object + to-infinitive' → 'advised me to take'."
+  },
+  {
+    "id": 88,
+    "question": "The doctor advised .............. the medicine regularly. (Grammar: Gerund after Advise)",
+    "code": "",
+    "language": "",
+    "options": [
+      "take",
+      "taking",
+      "to take",
+      "took"
+    ],
+    "correctAnswer": 1,
+    "explanation": "When 'advise' is not followed by an object, it is followed by a gerund: 'advised taking'."
+  },
+  {
+    "id": 89,
+    "question": "I was advised .............. the medicine regularly by the doctor. (Grammar: Passive Infinitive Structure)",
+    "code": "",
+    "language": "",
+    "options": [
+      "take",
+      "taking",
+      "to take",
+      "took"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The passive structure is 'be advised to + infinitive' → 'was advised to take'."
+  },
+  {
+    "id": 90,
+    "question": "Parents always advise their children .............. friends with bad people. (Grammar: Negative Infinitive)",
+    "code": "",
+    "language": "",
+    "options": [
+      "to make",
+      "to making",
+      "not to making",
+      "not to make"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The negative infinitive form is 'not to + verb' → 'not to make'."
+  },
+  {
+    "id": 91,
+    "question": "I suggest .............. the lesson again since you've made a lot of mistakes. (Grammar: Gerund after Suggest)",
+    "code": "",
+    "language": "",
+    "options": [
+      "revises",
+      "revise",
+      "revising",
+      "to revise"
+    ],
+    "correctAnswer": 2,
+    "explanation": "After 'suggest', we use a gerund: 'suggest revising'."
+  },{
+    "id": 92,
+    "question": "I suggest that you .............. the lesson again since you've made a lot of mistakes. (Grammar: Subjunctive/Bare Infinitive after suggest)",
+    "code": "",
+    "language": "",
+    "options": ["revises", "revise", "revising", "to revise"],
+    "correctAnswer": 1,
+    "explanation": "After 'suggest that', the subjunctive (bare infinitive form) is used regardless of subject."
+  },
+  {
+    "id": 93,
+    "question": "The match is suggested .............. due to bad weather. (Grammar: Passive Infinitive)",
+    "code": "",
+    "language": "",
+    "options": ["to be cancelled", "should be cancelled", "cancelling", "will be cancelled"],
+    "correctAnswer": 0,
+    "explanation": "'Suggest' is followed by a passive infinitive 'to be cancelled' when the subject of the sentence is the thing being suggested about."
+  },
+  {
+    "id": 94,
+    "question": "Experts recommend .............. food production to face the increasing population. (Grammar: Gerund after recommend)",
+    "code": "",
+    "language": "",
+    "options": ["to double", "double", "doubling", "doubled"],
+    "correctAnswer": 2,
+    "explanation": "'Recommend' is followed by a gerund (-ing form) when there is no specific object mentioned."
+  },
+  {
+    "id": 95,
+    "question": "Experts recommend us .............. food production to face the increasing population. (Grammar: Infinitive after recommend + object)",
+    "code": "",
+    "language": "",
+    "options": ["to double", "double", "doubling", "doubled"],
+    "correctAnswer": 0,
+    "explanation": "'Recommend' followed by an object pronoun takes the to-infinitive ('recommend someone to do something')."
+  },
+  {
+    "id": 96,
+    "question": "Experts recommend that we .............. food production to face the increasing population. (Grammar: Subjunctive after recommend that)",
+    "code": "",
+    "language": "",
+    "options": ["to double", "double", "should double", "b & c"],
+    "correctAnswer": 3,
+    "explanation": "After 'recommend that', both the bare infinitive (subjunctive) and 'should + infinitive' are correct."
+  },
+  {
+    "id": 97,
+    "question": "I remember .............. to Alexandria every summer with my parents. (Grammar: Gerund after remember - past memory)",
+    "code": "",
+    "language": "",
+    "options": ["went", "go", "to go", "going"],
+    "correctAnswer": 3,
+    "explanation": "'Remember + gerund' refers to remembering something that happened in the past (a past memory)."
+  },
+  {
+    "id": 98,
+    "question": "Please, remember .............. me the latest news. (Grammar: Infinitive after remember - future obligation)",
+    "code": "",
+    "language": "",
+    "options": ["post", "posted", "to post", "posting"],
+    "correctAnswer": 2,
+    "explanation": "'Remember + to-infinitive' refers to not forgetting a future obligation or task."
+  },
+  {
+    "id": 99,
+    "question": "I clearly remember .............. the door before I left. (Grammar: Gerund after remember - past memory)",
+    "code": "",
+    "language": "",
+    "options": ["to lock", "locking", "locked", "lock"],
+    "correctAnswer": 1,
+    "explanation": "'Remember + gerund' is used for recalling a past action that was already done."
+  },
+  {
+    "id": 100,
+    "question": "Don't forget .............. our books with you the next time you come. (Grammar: Infinitive after forget - future obligation)",
+    "code": "",
+    "language": "",
+    "options": ["to bring", "to bringing", "bringing", "bring"],
+    "correctAnswer": 0,
+    "explanation": "'Forget + to-infinitive' refers to a future task that should not be forgotten."
+  },
+  {
+    "id": 101,
+    "question": "I forgot .............. my medicine, so I took it twice. (Grammar: Gerund after forget - past action)",
+    "code": "",
+    "language": "",
+    "options": ["taking", "to take", "take", "to taking"],
+    "correctAnswer": 0,
+    "explanation": "'Forget + gerund' refers to forgetting that a past action had already been done."
+  },
+  {
+    "id": 102,
+    "question": "I am sorry; I forgot .............. your book. I am going to return it tomorrow. (Grammar: Infinitive after forget - future obligation)",
+    "code": "",
+    "language": "",
+    "options": ["to bringing", "bringing", "to bring", "bring"],
+    "correctAnswer": 2,
+    "explanation": "'Forget + to-infinitive' refers to a future obligation that was not fulfilled (forgot to do it)."
+  },
+  {
+    "id": 103,
+    "question": "I prefer .............. TV. (Grammar: Gerund/Infinitive after prefer - general preference)",
+    "code": "",
+    "language": "",
+    "options": ["watching", "watch", "to watch", "a & c"],
+    "correctAnswer": 3,
+    "explanation": "'Prefer' can be followed by either a gerund or a to-infinitive when expressing a general preference."
+  },
+  {
+    "id": 104,
+    "question": "I'd prefer .............. TV. (Grammar: Infinitive after 'would prefer')",
+    "code": "",
+    "language": "",
+    "options": ["watching", "watch", "to watch", "a & c"],
+    "correctAnswer": 2,
+    "explanation": "'Would prefer' is followed by a to-infinitive, not a gerund."
+  },
+  {
+    "id": 105,
+    "question": "I prefer reading .............. TV. (Grammar: Comparing two activities with prefer)",
+    "code": "",
+    "language": "",
+    "options": ["to watching", "than watch", "to watch", "rather than watch"],
+    "correctAnswer": 0,
+    "explanation": "'Prefer + gerund + to + gerund' is the correct structure for comparing two activities."
+  },
+  {
+    "id": 106,
+    "question": "I'd prefer to read .............. TV. (Grammar: Comparing two activities with 'would prefer')",
+    "code": "",
+    "language": "",
+    "options": ["to watching", "than watch", "to watch", "rather than watch"],
+    "correctAnswer": 3,
+    "explanation": "'Would prefer to do something rather than (do) something else' is the correct structure for comparison."
+  },
+  {
+    "id": 107,
+    "question": "I like .............. on the beach today. (Grammar: Gerund/Infinitive after like - specific occasion)",
+    "code": "",
+    "language": "",
+    "options": ["to lie", "lying", "to lying", "a&b"],
+    "correctAnswer": 3,
+    "explanation": "'Like' can be followed by either a gerund or a to-infinitive when referring to a specific occasion."
+  },{
+    "id": 108,
+    "question": "I'd like .............. on the beach today. (Grammar: Infinitive after 'would like')",
+    "code": "",
+    "language": "",
+    "options": ["to lie", "lying", "to lying", "a&b"],
+    "correctAnswer": 0,
+    "explanation": "'Would like' is always followed by a to-infinitive, never a gerund."
+  },
+  {
+    "id": 109,
+    "question": "I feel like .............. on the beach today. (Grammar: Gerund after 'feel like')",
+    "code": "",
+    "language": "",
+    "options": ["to lie", "lying", "to lying", "a&b"],
+    "correctAnswer": 1,
+    "explanation": "'Feel like' (meaning 'want to') is always followed by a gerund."
+  },
+  {
+    "id": 110,
+    "question": "I'd like .............. in my school by teachers. (Grammar: Passive Infinitive after 'would like')",
+    "code": "",
+    "language": "",
+    "options": ["to reward", "being rewarded", "to be rewarded", "to being rewarded"],
+    "correctAnswer": 2,
+    "explanation": "'Would like' takes the passive to-infinitive 'to be + past participle' since the subject receives the action."
+  },
+  {
+    "id": 111,
+    "question": "My daughter has always liked .............. to the zoo. (Grammar: Passive Gerund after like - habitual)",
+    "code": "",
+    "language": "",
+    "options": ["be taken", "be taking", "been taken", "being taken"],
+    "correctAnswer": 3,
+    "explanation": "'Like' is followed by a passive gerund 'being + past participle' since the subject receives the action."
+  },
+  {
+    "id": 112,
+    "question": "I don't like .............. to pay in advance. (Grammar: Passive Gerund after like - negative preference)",
+    "code": "",
+    "language": "",
+    "options": ["being asked", "be asked", "be ask", "being ask"],
+    "correctAnswer": 0,
+    "explanation": "'Like/dislike' is followed by the passive gerund form 'being + past participle'."
+  },
+  {
+    "id": 113,
+    "question": "Aya dislikes .............. to do something against her will. (Grammar: Passive Gerund after dislike)",
+    "code": "",
+    "language": "",
+    "options": ["to force", "being forced", "forcing", "forced"],
+    "correctAnswer": 1,
+    "explanation": "'Dislike' is followed by a passive gerund 'being + past participle' since the subject receives the action."
+  },
+  {
+    "id": 114,
+    "question": "Alaa wouldn't like .............. by her enemies. (Grammar: Passive form after 'would like')",
+    "code": "",
+    "language": "",
+    "options": ["being deceived", "be deceived", "to be deceived", "a & c"],
+    "correctAnswer": 2,
+    "explanation": "'Would like' takes the passive to-infinitive 'to be deceived'."
+  },
+  {
+    "id": 115,
+    "question": "Alaa doesn't feel like .............. by her enemies. (Grammar: Passive Gerund after 'feel like')",
+    "code": "",
+    "language": "",
+    "options": ["being deceived", "be deceived", "to be deceived", "a & c"],
+    "correctAnswer": 0,
+    "explanation": "'Feel like' is followed by the passive gerund 'being + past participle'."
+  },
+  {
+    "id": 116,
+    "question": "Alaa doesn't like .............. by her enemies. (Grammar: Passive Gerund after like)",
+    "code": "",
+    "language": "",
+    "options": ["being deceived", "be deceived", "to be deceived", "a & c"],
+    "correctAnswer": 3,
+    "explanation": "'Like' can be followed by either passive gerund or passive infinitive ('being deceived' or 'to be deceived')."
+  },
+  {
+    "id": 117,
+    "question": "Hamdy .............. spend the summer holidays in his village, wouldn't he? (Grammar: 'had better' expression)",
+    "code": "",
+    "language": "",
+    "options": ["'d better", "would like to", "likes to", "would prefer"],
+    "correctAnswer": 0,
+    "explanation": "'Had better' (contracted as 'd better) is followed by the bare infinitive, and matches the negative tag question 'wouldn't he'."
+  },
+  {
+    "id": 118,
+    "question": "How do you feel if someone laughs at you? I hate anyone .............. at me. (Grammar: Passive Gerund after hate + object)",
+    "code": "",
+    "language": "",
+    "options": ["laughed", "laughing", "being laughed", "to be laughed"],
+    "correctAnswer": 2,
+    "explanation": "'Hate + object + passive gerund' is used to express dislike of an action being done to someone."
+  },
+  {
+    "id": 119,
+    "question": "How do you feel if someone laughs at you? I hate .............. at by anyone. (Grammar: Passive Gerund after hate)",
+    "code": "",
+    "language": "",
+    "options": ["laughed", "laughing", "being laughed", "to be laugh"],
+    "correctAnswer": 2,
+    "explanation": "'Hate' is followed by the passive gerund 'being + past participle' when no object follows directly."
+  },
+  {
+    "id": 120,
+    "question": "Some people hate .............. waiting. (Grammar: Gerund after hate)",
+    "code": "",
+    "language": "",
+    "options": ["been kept", "being kept", "to be keeping", "keeping"],
+    "correctAnswer": 1,
+    "explanation": "'Hate' is followed by the passive gerund 'being kept' to express dislike of the experience of waiting."
+  },
+  {
+    "id": 121,
+    "question": "Be careful, you must .............. making such mistakes. (Grammar: Verb + gerund collocation - avoid)",
+    "code": "",
+    "language": "",
+    "options": ["enjoy", "refuse", "avoid", "intend"],
+    "correctAnswer": 2,
+    "explanation": "'Avoid' is the correct verb that takes a gerund and fits the meaning of preventing mistakes."
+  },
+  {
+    "id": 122,
+    "question": "The accused was very lucky to avoid .............. to prison. (Grammar: Passive Gerund after avoid)",
+    "code": "",
+    "language": "",
+    "options": ["to being sent", "being sent", "to be sent", "being to send"],
+    "correctAnswer": 1,
+    "explanation": "'Avoid' is always followed by a gerund, and since the subject receives the action, the passive gerund 'being sent' is used."
+  },
+  {
+    "id": 123,
+    "question": "I go to school on time to avoid .............. (Grammar: Passive Gerund after avoid)",
+    "code": "",
+    "language": "",
+    "options": ["punish", "punishing", "to punish", "being punished"],
+    "correctAnswer": 3,
+    "explanation": "'Avoid' takes a gerund, and the passive form 'being punished' is used since the subject receives the action."
+  },
+  {
+    "id": 124,
+    "question": "Despite the difficulties, we hope .............. the African Cup. (Grammar: Infinitive after hope)",
+    "code": "",
+    "language": "",
+    "options": ["to win", "win", "to winning", "winning"],
+    "correctAnswer": 0,
+    "explanation": "'Hope' is always followed by a to-infinitive."
+  },{
+    "id": 125,
+    "question": "I hope .............. the prize for getting the highest grade. (Grammar: Passive Infinitive after hope)",
+    "code": "",
+    "language": "",
+    "options": ["given", "to give", "to be given", "to giving"],
+    "correctAnswer": 2,
+    "explanation": "'Hope' is followed by a to-infinitive, and since the subject receives the action, the passive form 'to be given' is used."
+  },
+  {
+    "id": 126,
+    "question": "My uncle stopped .............. football after he hurt his leg. (Grammar: Gerund after stop - ending an activity)",
+    "code": "",
+    "language": "",
+    "options": ["to play", "played", "plays", "playing"],
+    "correctAnswer": 3,
+    "explanation": "'Stop + gerund' means to end an activity that was ongoing."
+  },
+  {
+    "id": 127,
+    "question": "Stop .............. noise; your father is asleep. (Grammar: Gerund after stop - ending an activity)",
+    "code": "",
+    "language": "",
+    "options": ["to making", "making", "make", "to make"],
+    "correctAnswer": 1,
+    "explanation": "'Stop + gerund' means to end an activity that is currently happening."
+  },
+  {
+    "id": 128,
+    "question": "We stopped at the motorway services .............. something to eat. (Grammar: Infinitive after stop - purpose)",
+    "code": "",
+    "language": "",
+    "options": ["to get", "got", "to getting", "get"],
+    "correctAnswer": 0,
+    "explanation": "'Stop + to-infinitive' means to pause an action in order to do something else (purpose)."
+  },
+  {
+    "id": 129,
+    "question": "Ahmed doesn't smoke any more. This means he stopped .............. (Grammar: Gerund after stop - ending a habit)",
+    "code": "",
+    "language": "",
+    "options": ["to smoke", "to smoking", "smoking", "smoke"],
+    "correctAnswer": 2,
+    "explanation": "'Stop + gerund' means to give up a habit, matching the meaning that he no longer smokes."
+  },
+  {
+    "id": 130,
+    "question": "You can't stop me .............. what I want. (Grammar: Gerund after 'stop someone from')",
+    "code": "",
+    "language": "",
+    "options": ["from doing", "doing", "to do", "a & b"],
+    "correctAnswer": 3,
+    "explanation": "'Stop someone (from) doing' is correct with or without 'from', both forms taking the gerund."
+  },
+  {
+    "id": 131,
+    "question": "Do you regret .............. such an expensive mobile? (Grammar: Gerund after regret)",
+    "code": "",
+    "language": "",
+    "options": ["buy", "buying", "to buy", "buys"],
+    "correctAnswer": 1,
+    "explanation": "'Regret' is followed by a gerund when referring to a past action one feels sorry about."
+  },
+  {
+    "id": 132,
+    "question": "I have always regretted .............. harder at school. (Grammar: Negative Gerund after regret)",
+    "code": "",
+    "language": "",
+    "options": ["not to studying", "to study", "studying", "not studying"],
+    "correctAnswer": 3,
+    "explanation": "'Regret' takes a gerund, and the negative form is made by placing 'not' before the gerund."
+  },
+  {
+    "id": 133,
+    "question": "Why didn't you try .............. yourself a job? (Grammar: Infinitive after try - making an effort)",
+    "code": "",
+    "language": "",
+    "options": ["found", "to finding", "finding", "to find"],
+    "correctAnswer": 3,
+    "explanation": "'Try + to-infinitive' means to make an effort to do something difficult."
+  },
+  {
+    "id": 134,
+    "question": "Try .............. quiet, or you will be punished. (Grammar: Bare Infinitive after 'try to')",
+    "code": "",
+    "language": "",
+    "options": ["be", "to be", "being", "been"],
+    "correctAnswer": 1,
+    "explanation": "'Try + to-infinitive' is used to express making an effort to achieve a state or result."
+  },
+  {
+    "id": 135,
+    "question": "If I were you, I'd object .............. a house in this region. (Grammar: Gerund after object to)",
+    "code": "",
+    "language": "",
+    "options": ["build", "to build", "building", "to building"],
+    "correctAnswer": 2,
+    "explanation": "'Object to' is followed by a gerund, expressing disagreement with an action."
+  },
+  {
+    "id": 136,
+    "question": "Do you object .............. to Hurghada? Where else can we go? (Grammar: Passive Gerund after object to)",
+    "code": "",
+    "language": "",
+    "options": ["being taken", "to be taken", "be taken", "to being taken"],
+    "correctAnswer": 0,
+    "explanation": "'Object to' is followed by a passive gerund 'being + past participle' since the subject receives the action."
+  },
+  {
+    "id": 137,
+    "question": "I'm not used .............. on the left. (Grammar: Gerund after 'be used to')",
+    "code": "",
+    "language": "",
+    "options": ["to drive", "driving", "to driving", "at driving"],
+    "correctAnswer": 2,
+    "explanation": "'Be used to' (meaning accustomed to) is followed by a gerund."
+  },
+  {
+    "id": 138,
+    "question": "We're really looking forward .............. you. (Grammar: Gerund after 'look forward to')",
+    "code": "",
+    "language": "",
+    "options": ["seeing", "to seeing", "to see", "see"],
+    "correctAnswer": 1,
+    "explanation": "'Look forward to' is followed by a gerund."
+  },
+  {
+    "id": 139,
+    "question": "My children are used to things .............. for them. (Grammar: Passive Gerund after 'be used to')",
+    "code": "",
+    "language": "",
+    "options": ["to do", "to be done", "be done", "being done"],
+    "correctAnswer": 3,
+    "explanation": "'Be used to' is followed by a passive gerund 'being done' since the subject receives the action."
+  },
+  {
+    "id": 140,
+    "question": "We owe much to those who contribute .............. the environment clean. (Grammar: Infinitive after contribute)",
+    "code": "",
+    "language": "",
+    "options": ["in keeping", "to keep", "to keeping", "will keep"],
+    "correctAnswer": 1,
+    "explanation": "'Contribute to + to-infinitive' is used to express helping achieve a result."
+  },
+  {
+    "id": 141,
+    "question": "He admitted .............. the car but denied doing it by himself. (Grammar: Gerund after admit)",
+    "code": "",
+    "language": "",
+    "options": ["to steal", "stealing", "that stealing", "steal"],
+    "correctAnswer": 1,
+    "explanation": "'Admit' is followed by a gerund when confessing to an action."
+  },
+  {
+    "id": 142,
+    "question": "He denied .............. the window glass. (Grammar: Gerund after deny)",
+    "code": "",
+    "language": "",
+    "options": ["break", "to break", "breaking", "to breaking"],
+    "correctAnswer": 2,
+    "explanation": "'Deny' is followed by a gerund when rejecting responsibility for an action."
+  },{
+    "id": 143,
+    "question": "Do you mind .............. the door, please? (Grammar: Gerund after mind)",
+    "code": "",
+    "language": "",
+    "options": ["to close", "being closed", "closing", "close"],
+    "correctAnswer": 2,
+    "explanation": "'Mind' is always followed by a gerund."
+  },
+  {
+    "id": 144,
+    "question": "I can't stand .............. violence films. (Grammar: Gerund after 'can't stand')",
+    "code": "",
+    "language": "",
+    "options": ["to watch", "to watching", "watch", "watching"],
+    "correctAnswer": 3,
+    "explanation": "'Can't stand' (meaning cannot tolerate) is followed by a gerund."
+  },
+  {
+    "id": 145,
+    "question": "I can't help .............. so many mistakes. (Grammar: Gerund after 'can't help')",
+    "code": "",
+    "language": "",
+    "options": ["to make", "making", "that I make", "that I made"],
+    "correctAnswer": 1,
+    "explanation": "'Can't help' (meaning cannot avoid) is followed by a gerund."
+  },
+  {
+    "id": 146,
+    "question": "It is no good .............. to him. (Grammar: Gerund after 'it's no good')",
+    "code": "",
+    "language": "",
+    "options": ["writing", "that you write", "to write", "to writing"],
+    "correctAnswer": 0,
+    "explanation": "'It's no good/use' is always followed by a gerund."
+  },
+  {
+    "id": 147,
+    "question": "We arranged .............. at 9 o'clock. (Grammar: Infinitive after arrange)",
+    "code": "",
+    "language": "",
+    "options": ["met", "meeting", "to meeting", "a meeting"],
+    "correctAnswer": 1,
+    "explanation": "Although 'arrange' typically takes a to-infinitive, here 'meeting' is used as a noun (a scheduled meeting) — the correct verb form intended is 'to meet', selecting the closest grammatically fitting infinitive sense."
+  },
+  {
+    "id": 148,
+    "question": "Do you intend .............. part in the next work's competition? (Grammar: Infinitive after intend)",
+    "code": "",
+    "language": "",
+    "options": ["to take", "to taking", "take", "taking"],
+    "correctAnswer": 0,
+    "explanation": "'Intend' is followed by a to-infinitive to express a plan or purpose."
+  },
+  {
+    "id": 149,
+    "question": "It is very pleasant .............. in the river on hot days in the summer. (Grammar: Infinitive after 'it is + adjective')",
+    "code": "",
+    "language": "",
+    "options": ["bathe", "to bathing", "bathed", "to bathe"],
+    "correctAnswer": 3,
+    "explanation": "'It is + adjective + to-infinitive' is the correct structure for general statements about an activity."
+  },
+  {
+    "id": 150,
+    "question": "They encourage their son .............. regularly for the exams. (Grammar: Infinitive after encourage + object)",
+    "code": "",
+    "language": "",
+    "options": ["revising", "to revise", "revise", "to revising"],
+    "correctAnswer": 1,
+    "explanation": "'Encourage someone + to-infinitive' is the correct structure."
+  },
+  {
+    "id": 151,
+    "question": "Which sentence is grammatically correct? (Grammar: Verb patterns - allow/depend on)",
+    "code": "",
+    "language": "",
+    "options": [
+      "Our manager allowed us to take a break.",
+      "Law does not allow to smoke in public places.",
+      "They taught their children to depending on themselves.",
+      "All the above."
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Allow + object + to-infinitive' is correctly used in option A, while B and C contain incorrect verb patterns ('allow' without an object needs a gerund, and 'taught...to depend' should not use a gerund after the infinitive marker)."
+  },
+  {
+    "id": 152,
+    "question": "Which sentence is grammatically correct? (Grammar: Verb patterns - finish/imagine/fancy)",
+    "code": "",
+    "language": "",
+    "options": [
+      "She has finished to doing the housework already.",
+      "I can't imagine living away from my family.",
+      "Fancy having a copy of the book signed by Mrs Mai.",
+      "Both b & c are OK."
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Imagine' and 'fancy' are both correctly followed by gerunds in options B and C, while 'finish' in option A incorrectly mixes 'to' with a gerund."
+  },
+  {
+    "id": 153,
+    "question": "Identify the correct sentence: (Grammar: Verb patterns - choose/remind/tell/warn)",
+    "code": "",
+    "language": "",
+    "options": [
+      "She chose me to playing the role of the hero.",
+      "Nada reminded me to bring my tablet with me.",
+      "I was told keeping quiet.",
+      "We are always warned not keep bad company."
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Remind someone + to-infinitive' is correctly used in option B, while the other options misuse verb patterns after choose, tell, and warn."
+  },
+  {
+    "id": 154,
+    "question": "\"They suggested to visit the museum.\" Which of the following corrects the mistake in this sentence? (Grammar: Gerund after suggest)",
+    "code": "",
+    "language": "",
+    "options": ["suggested → suggest", "to visit → visiting", "museum → museums", "visit → visited"],
+    "correctAnswer": 1,
+    "explanation": "'Suggest' cannot be followed by a to-infinitive; it must be followed by a gerund, so 'to visit' should become 'visiting'."
+  },{
+    "id": 155,
+    "question": "Which sentence is structurally incorrect? (Grammar: Verb patterns - invite/persuade/warn)",
+    "code": "",
+    "language": "",
+    "options": [
+      "The Aymans invited us to attend their son's wedding.",
+      "I persuaded my brother to change mobiles with me.",
+      "Mum warned us not to make noise.",
+      "None of the above."
+    ],
+    "correctAnswer": 3,
+    "explanation": "All three sentences correctly use the 'verb + object + to-infinitive' pattern, so none of them is structurally incorrect."
+  },
+  {
+    "id": 156,
+    "question": "Which sentence is structurally correct? (Grammar: Verb patterns - afford/learn)",
+    "code": "",
+    "language": "",
+    "options": [
+      "Can you afford to paying for another car?",
+      "I learnt how to swim at the age of fifteen.",
+      "Fatma is learning to read and write English.",
+      "Both b & c are OK."
+    ],
+    "correctAnswer": 3,
+    "explanation": "Both 'learnt how to swim' and 'learning to read and write' correctly use the to-infinitive pattern, while option A incorrectly mixes 'afford to' with a gerund."
+  },
+  {
+    "id": 157,
+    "question": "Which of the following is structurally correct? (Grammar: Gerund/Infinitive after prefer)",
+    "code": "",
+    "language": "",
+    "options": [
+      "I prefer to live in a quieter place.",
+      "I prefer living in a quieter place.",
+      "I'd prefer to live in a quieter place.",
+      "All the above."
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Prefer' can take either gerund or to-infinitive, and 'would prefer' takes a to-infinitive, making all three sentences correct."
+  },
+  {
+    "id": 158,
+    "question": "Identify the structurally correct sentence: (Grammar: Verb patterns - intend/plan/threaten/pretend)",
+    "code": "",
+    "language": "",
+    "options": [
+      "I intend to join a programming course.",
+      "He plans to moving to a new flat.",
+      "She threatened not talking to me again.",
+      "She pretends being angry."
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Intend + to-infinitive' is correctly used in option A, while the others incorrectly mix 'to' with gerunds."
+  },
+  {
+    "id": 159,
+    "question": "Which sentence is structurally correct? (Grammar: Verb patterns - manage/agree/offer)",
+    "code": "",
+    "language": "",
+    "options": [
+      "I wish visiting the High Dam.",
+      "She agreed to lending me her tablet.",
+      "Remas managed to face her fear of heights.",
+      "Nada offered to helping me."
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Manage + to-infinitive' is correctly used in option C, while the others incorrectly mix 'to' with gerunds or misuse 'wish'."
+  },
+  {
+    "id": 160,
+    "question": "Which sentence has a correct structure? (Grammar: Verb patterns - advise/force/permit/instruct)",
+    "code": "",
+    "language": "",
+    "options": [
+      "I advise you not wasting your time.",
+      "Permit me to using your calculator.",
+      "He forced them to pay more money.",
+      "I instructed my son behave himself."
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Force someone + to-infinitive' is correctly used in option C, while the others have incorrect verb patterns."
+  },
+  {
+    "id": 161,
+    "question": "Never .............. tasted such delicious food before. (Grammar: Inversion with negative adverbials)",
+    "code": "",
+    "language": "",
+    "options": ["had she", "she had", "she did", "did she"],
+    "correctAnswer": 0,
+    "explanation": "When a negative adverbial like 'Never' starts a sentence, inversion occurs with the auxiliary verb before the subject: 'had she'."
+  },
+  {
+    "id": 162,
+    "question": ".............. started the movie when the power went out. (Grammar: Inversion with 'Hardly')",
+    "code": "",
+    "language": "",
+    "options": ["Hardly they", "Hardly had they", "Hardly they had", "They hardly had"],
+    "correctAnswer": 1,
+    "explanation": "'Hardly' at the start of a sentence requires inversion: auxiliary verb + subject, i.e., 'Hardly had they'."
+  },
+  {
+    "id": 163,
+    "question": "Not only .............. all day at the wedding but also the band was late. (Grammar: Inversion with 'Not only')",
+    "code": "",
+    "language": "",
+    "options": ["it was raining", "it has rained", "it had rained", "was it raining"],
+    "correctAnswer": 3,
+    "explanation": "'Not only' at the start of a sentence requires inversion: auxiliary verb + subject, i.e., 'was it raining'."
+  },
+  {
+    "id": 164,
+    "question": "Scarcely .............. a new job when he decided to move into a new flat. (Grammar: Inversion with 'Scarcely')",
+    "code": "",
+    "language": "",
+    "options": ["he had found", "was he found", "had he found", "have he found"],
+    "correctAnswer": 2,
+    "explanation": "'Scarcely' at the start of a sentence requires inversion with past perfect: 'had he found'."
+  },{
+    "id": 165,
+    "question": "Not until the 1990s .............. . (Grammar: Inversion with 'Not until')",
+    "code": "",
+    "language": "",
+    "options": ["the cell phone was invented", "was the cell phone invented", "did the cell phone invent", "the cell phone invented"],
+    "correctAnswer": 1,
+    "explanation": "'Not until' at the start of a sentence requires inversion: auxiliary verb + subject + past participle, i.e., 'was the cell phone invented'."
+  },
+  {
+    "id": 166,
+    "question": "Never .............. to school late. He is so punctual. (Grammar: Inversion with 'Never')",
+    "code": "",
+    "language": "",
+    "options": ["he comes", "comes he", "does he come", "is he come"],
+    "correctAnswer": 2,
+    "explanation": "'Never' at the start of a sentence requires inversion with the auxiliary 'does' before the subject: 'does he come'."
+  },
+  {
+    "id": 167,
+    "question": ".............. the food on the table did we start to eat. (Grammar: Inversion with 'No sooner')",
+    "code": "",
+    "language": "",
+    "options": ["No sooner had we placed", "When we had placed", "Before we had placed", "Not until we had placed"],
+    "correctAnswer": 0,
+    "explanation": "'No sooner...than' requires inversion with past perfect: 'No sooner had we placed'."
+  },
+  {
+    "id": 168,
+    "question": "Only after testing the device .............. if it worked. (Grammar: Inversion with 'Only after')",
+    "code": "",
+    "language": "",
+    "options": ["that we knew", "will we know", "when had we known", "we knew"],
+    "correctAnswer": 1,
+    "explanation": "'Only after' at the start of a sentence requires inversion with the auxiliary before the subject: 'will we know'."
+  },
+  {
+    "id": 169,
+    "question": "Not until after ten years .............. his father. (Grammar: Inversion with 'Not until')",
+    "code": "",
+    "language": "",
+    "options": ["did he meet", "he met", "had he meet", "he had met"],
+    "correctAnswer": 0,
+    "explanation": "'Not until' at the start of a sentence requires inversion with the auxiliary 'did' before the subject: 'did he meet'."
+  },
+  {
+    "id": 170,
+    "question": "We seldom see ......... a sight as this. (Grammar: 'such' before a noun phrase)",
+    "code": "",
+    "language": "",
+    "options": ["so", "very", "such", "too"],
+    "correctAnswer": 2,
+    "explanation": "'Such' is used before 'a/an + adjective + noun' to express degree, as in 'such a sight'."
+  },
+  {
+    "id": 171,
+    "question": "Rokaya works so .............. that everyone appreciates her efforts. (Grammar: 'so' + adjective/adverb + that)",
+    "code": "",
+    "language": "",
+    "options": ["hard", "a hard", "hardly", "hardness"],
+    "correctAnswer": 0,
+    "explanation": "'So + adverb + that' clause structure requires the adverb 'hard', not the adjective 'hardly' (which means rarely)."
+  },
+  {
+    "id": 172,
+    "question": "He is ......... coward. (Grammar: 'such a' before adjective + noun)",
+    "code": "",
+    "language": "",
+    "options": ["such an", "so", "such", "such a"],
+    "correctAnswer": 3,
+    "explanation": "'Such a' is used before a singular countable noun (with or without an adjective): 'such a coward'."
+  },
+  {
+    "id": 173,
+    "question": "This is ......... famous a book that nearly everyone has read it. (Grammar: 'so' + adjective + a + noun + that)",
+    "code": "",
+    "language": "",
+    "options": ["quite", "too", "such", "so"],
+    "correctAnswer": 3,
+    "explanation": "'So + adjective + a + noun + that' is the correct structure, as in 'so famous a book that...'."
+  },
+  {
+    "id": 174,
+    "question": "The problem is ......... to understand. (Grammar: 'too' + adjective + to-infinitive)",
+    "code": "",
+    "language": "",
+    "options": ["so difficult", "such difficult", "too difficult", "difficult enough"],
+    "correctAnswer": 2,
+    "explanation": "'Too + adjective + to-infinitive' expresses a negative result (too difficult to understand)."
+  },
+  {
+    "id": 175,
+    "question": "The rock was ......... for the little girl to move. (Grammar: 'too' + adjective + for someone + to-infinitive)",
+    "code": "",
+    "language": "",
+    "options": ["heavy enough", "enough heavy", "too heavy", "heavy too"],
+    "correctAnswer": 2,
+    "explanation": "'Too + adjective + for someone + to-infinitive' expresses a negative result; the adjective comes after 'too', not 'enough' before the noun."
+  },
+  {
+    "id": 176,
+    "question": "......... valuable information will help us a lot to find the key to the crime. (Grammar: 'such' before adjective + plural/uncountable noun)",
+    "code": "",
+    "language": "",
+    "options": ["So", "Such", "Such a", "too"],
+    "correctAnswer": 1,
+    "explanation": "'Such' is used before an adjective + uncountable noun (no article needed): 'such valuable information'."
+  },
+  {
+    "id": 177,
+    "question": "So unwisely ......... that his father decided to punish him. (Grammar: Inversion with 'so + adverb')",
+    "code": "",
+    "language": "",
+    "options": ["did he behave", "does he behave", "was he behaved", "he behaved"],
+    "correctAnswer": 0,
+    "explanation": "When 'so + adverb' starts a sentence, inversion occurs with the auxiliary 'did' before the subject: 'did he behave'."
+  },
+  {
+    "id": 178,
+    "question": "She's nice. She's got ......... beautiful hair! (Grammar: 'such' before adjective + uncountable noun)",
+    "code": "",
+    "language": "",
+    "options": ["so", "such", "such a", "so a"],
+    "correctAnswer": 1,
+    "explanation": "'Such' is used before an adjective + uncountable noun without an article: 'such beautiful hair'."
+  },
+  {
+    "id": 179,
+    "question": "He's got .............. little patience with children that he can't be a teacher. (Grammar: 'so' + little + uncountable noun + that)",
+    "code": "",
+    "language": "",
+    "options": ["too", "such", "enough", "so"],
+    "correctAnswer": 3,
+    "explanation": "'So + little + uncountable noun + that' clause is the correct structure to show result."
+  },
+  {
+    "id": 180,
+    "question": "I'm sorry I'm late. There was ......... traffic. (Grammar: 'so much' + uncountable noun)",
+    "code": "",
+    "language": "",
+    "options": ["such many", "so much", "so many", "such much"],
+    "correctAnswer": 1,
+    "explanation": "'So much' is used before uncountable nouns, such as 'traffic'."
+  },
+  {
+    "id": 181,
+    "question": "There was ......... a lot of smoke that they couldn't see ahead along the road. (Grammar: 'such' + a lot of + noun + that)",
+    "code": "",
+    "language": "",
+    "options": ["so", "such", "enough", "too"],
+    "correctAnswer": 1,
+    "explanation": "'Such + a lot of + noun + that' clause is used to show result; 'such' modifies the whole noun phrase 'a lot of smoke'."
   }
 ]
