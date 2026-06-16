@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "question": "I ......... this movie before. I ......... it last year.",
+    "code": "",
+    "language": "",
+    "options": ["have seen / saw", "saw / have seen", "have seen / have seen", "saw / saw"],
+    "correctAnswer": 0,
+    "explanation": "Present Perfect for an experience up to now, Past Simple for a specific time in the past."
+  },
+  {
+    "id": 2,
+    "question": "She ......... in London for ten years. She ......... there in 2014.",
+    "code": "",
+    "language": "",
+    "options": ["lived / moved", "lives / moved", "has lived / moved", "has been living / has moved"],
+    "correctAnswer": 2,
+    "explanation": "Present Perfect for duration up to now, Past Simple for when the action started."
+  },
+  {
+    "id": 3,
+    "question": "The project ......... completed yesterday. We ......... on it for three months.",
+    "code": "",
+    "language": "",
+    "options": ["was / worked", "was / have worked", "has been / have been working", "was / had worked"],
+    "correctAnswer": 3,
+    "explanation": "Past Simple for the completion and Past Perfect for an action before that past moment."
+  },
+  {
+    "id": 4,
+    "question": "Have you ever ......... to Paris? - Yes, I ......... there in 2019.",
+    "code": "",
+    "language": "",
+    "options": ["been / went", "gone / went", "gone / have gone", "been / have been"],
+    "correctAnswer": 0,
+    "explanation": "Present Perfect for lifetime experience and Past Simple for the specific time it happened."
+  },
+  {
+    "id": 5,
+    "question": "By the time we ......... at the airport, the flight ......... .",
+    "code": "",
+    "language": "",
+    "options": ["arrived / had left", "arrived / left", "have arrived / has left", "were arriving / was leaving"],
+    "correctAnswer": 0,
+    "explanation": "Past Simple for arriving and Past Perfect for what already happened before that point."
+  },
+  {
+    "id": 6,
+    "question": "They ......... married last month. They ......... together for five years before that.",
+    "code": "",
+    "language": "",
+    "options": ["got / were", "got / had been", "have gotten / were", "got / have been"],
+    "correctAnswer": 1,
+    "explanation": "Past Simple for marriage event, Past Perfect for the relationship duration before."
+  },
+  {
+    "id": 7,
+    "question": "I can't find my keys. I ......... them somewhere today.",
+    "code": "",
+    "language": "",
+    "options": ["lost", "have lost", "lose", "am losing"],
+    "correctAnswer": 1,
+    "explanation": "Present Perfect indicates an action in the recent past relevant to the present situation."
+  },
+  {
+    "id": 8,
+    "question": "Oh no! I ......... the milk! It ......... bad yesterday.",
+    "code": "",
+    "language": "",
+    "options": ["have forgotten / was", "forgot / is", "have forgotten / went", "have forgotten / has gone"],
+    "correctAnswer": 0,
+    "explanation": "Present Perfect for the forgotten milk now and Past Simple for when it became bad."
+  },
+  {
+    "id": 9,
+    "question": "Since I ......... to university, I ......... many new friends.",
+    "code": "",
+    "language": "",
+    "options": ["came / made", "have come / made", "came / have made", "have come / have made"],
+    "correctAnswer": 3,
+    "explanation": "Present Perfect for the duration since arriving and for the friends made during that time."
+  },
+  {
+    "id": 10,
+    "question": "After she ......... her degree, she ......... for a job for two months.",
+    "code": "",
+    "language": "",
+    "options": ["finished / looked", "finished / had looked", "had finished / looked", "had finished / had looked"],
+    "correctAnswer": 2,
+    "explanation": "Past Perfect for completing the degree, then Past Simple for looking for a job after."
+  }
+]

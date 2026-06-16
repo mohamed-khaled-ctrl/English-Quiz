@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "question": "You ......... speak English fluently. You've lived here for years.",
+    "code": "",
+    "language": "",
+    "options": ["can", "could", "should", "may"],
+    "correctAnswer": 0,
+    "explanation": "'can' indicates present ability or capability."
+  },
+  {
+    "id": 2,
+    "question": "When I was young, I ......... play tennis well. Now I've forgotten how.",
+    "code": "",
+    "language": "",
+    "options": ["can", "could", "should", "must"],
+    "correctAnswer": 1,
+    "explanation": "'could' indicates past ability that is no longer present."
+  },
+  {
+    "id": 3,
+    "question": "You ......... call your parents. They're worried about you.",
+    "code": "",
+    "language": "",
+    "options": ["can", "could", "should", "may"],
+    "correctAnswer": 2,
+    "explanation": "'should' gives advice or suggests what is the right thing to do."
+  },
+  {
+    "id": 4,
+    "question": "You ......... finish this work today. It can wait until tomorrow.",
+    "code": "",
+    "language": "",
+    "options": ["must", "mustn't", "don't have to", "shouldn't"],
+    "correctAnswer": 2,
+    "explanation": "'don't have to' means there is no obligation or necessity."
+  },
+  {
+    "id": 5,
+    "question": "It's very dark. You ......... forget your flashlight on a night hike.",
+    "code": "",
+    "language": "",
+    "options": ["must", "mustn't", "shouldn't", "don't have to"],
+    "correctAnswer": 1,
+    "explanation": "'mustn't' means something is forbidden or not allowed."
+  },
+  {
+    "id": 6,
+    "question": "I ......... help you with your homework if you ask me.",
+    "code": "",
+    "language": "",
+    "options": ["can", "could", "shall", "would"],
+    "correctAnswer": 0,
+    "explanation": "'can' offers present ability or willingness to help."
+  },
+  {
+    "id": 7,
+    "question": "If you study harder, you ......... pass the exam.",
+    "code": "",
+    "language": "",
+    "options": ["can", "could", "might", "should"],
+    "correctAnswer": 2,
+    "explanation": "'might' expresses possibility, especially with conditional meaning."
+  },
+  {
+    "id": 8,
+    "question": "You ......... wait here while I get the doctor.",
+    "code": "",
+    "language": "",
+    "options": ["must", "should", "may", "can"],
+    "correctAnswer": 2,
+    "explanation": "'may' gives permission or approval for someone to do something."
+  },
+  {
+    "id": 9,
+    "question": "She ......... be at the meeting tomorrow. She hasn't confirmed yet.",
+    "code": "",
+    "language": "",
+    "options": ["might", "could", "may", "all of the above"],
+    "correctAnswer": 3,
+    "explanation": "All three modals express possibility about an uncertain future event."
+  },
+  {
+    "id": 10,
+    "question": "As a child, I ......... swim, but my father taught me when I was seven.",
+    "code": "",
+    "language": "",
+    "options": ["couldn't", "can't", "shouldn't", "mustn't"],
+    "correctAnswer": 0,
+    "explanation": "'couldn't' indicates past inability to do something."
+  }
+]

@@ -1,0 +1,1055 @@
+[
+  {
+    "id": 92,
+    "question": "It is the .......... for the bride to wear a white dress in her marriage.",
+    "code": "",
+    "language": "",
+    "options": [
+      "custom",
+      "conventional",
+      "partner",
+      "traditional"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Custom' refers to a traditional practice or habitual way of behaving in a particular society, which fits wearing a white dress at weddings."
+  },
+  {
+    "id": 93,
+    "question": "Being .... means that when you get a new idea, you go immediately with it and don't stick to the same routine.",
+    "code": "",
+    "language": "",
+    "options": [
+      "conventional",
+      "traditional",
+      "courageous",
+      "spontaneous"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Spontaneous' describes acting on impulse without prior planning, which matches going immediately with a new idea rather than following routine."
+  },
+  {
+    "id": 94,
+    "question": "A good director is the one who .......... his employees' efforts.",
+    "code": "",
+    "language": "",
+    "options": [
+      "neglects",
+      "degrades",
+      "communicates",
+      "appreciates"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Appreciates' means to recognize and value someone's efforts, which is the quality expected of a good director."
+  },
+  {
+    "id": 95,
+    "question": "Dr Aisha Abd El.Rahman wrote many books on matters related to .......... and religion.",
+    "code": "",
+    "language": "",
+    "options": [
+      "cultural",
+      "culture",
+      "cultured",
+      "culturally"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Culture' is the noun form needed here, as it pairs with 'religion' as subjects/topics of the books she wrote."
+  },
+  {
+    "id": 96,
+    "question": "My little sister is always ..........; she can't speak to other people.",
+    "code": "",
+    "language": "",
+    "options": [
+      "shy",
+      "private",
+      "loud",
+      "advanced"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Shy' means nervous or uncomfortable around other people, which directly explains why she can't speak to others."
+  },
+  {
+    "id": 97,
+    "question": "It was .......... of the children to clean the room for their mother.",
+    "code": "",
+    "language": "",
+    "options": [
+      "thoughtless",
+      "thoughtful",
+      "careless",
+      "considerable"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Thoughtful' means showing consideration and care for others, which describes the kind act of children cleaning for their mother."
+  },
+  {
+    "id": 98,
+    "question": "In many cultures, people show their .......... by offering food or drinks to guests.",
+    "code": "",
+    "language": "",
+    "options": [
+      "impoliteness",
+      "misery",
+      "curiosity",
+      "generosity"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Generosity' means being willing to give or share freely, which is demonstrated by offering food and drinks to guests."
+  },
+  {
+    "id": 99,
+    "question": "The waiter was very .........., making sure we had everything we needed.",
+    "code": "",
+    "language": "",
+    "options": [
+      "thoughtless",
+      "hospitable",
+      "impolite",
+      "rude"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Hospitable' means being friendly and generous to guests, which perfectly describes a waiter who ensures customers have everything they need."
+  },
+  {
+    "id": 100,
+    "question": "Their warm .......... made the visitors feel at home immediately.",
+    "code": "",
+    "language": "",
+    "options": [
+      "respect",
+      "indifference",
+      "hospitality",
+      "cruelty"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Hospitality' means the friendly and generous reception of guests, which is what makes visitors feel at home."
+  },
+  {
+    "id": 101,
+    "question": "When someone helps you, it's nice to give them a sincere .......... in return.",
+    "code": "",
+    "language": "",
+    "options": [
+      "apology",
+      "belief",
+      "compliment",
+      "complement"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Compliment' means an expression of praise or admiration, which is the appropriate thing to give someone who has helped you."
+  },
+  {
+    "id": 102,
+    "question": "She answered his question .........., which showed she was very smart.",
+    "code": "",
+    "language": "",
+    "options": [
+      "carelessly",
+      "unhesitatingly",
+      "absolutely",
+      "accidentally"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Unhesitatingly' means without any doubt or delay, which demonstrates confidence and intelligence when answering a question."
+  },{
+    "id": 103,
+    "question": ".......... around Europe gave her the confidence to travel alone later.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Parking",
+      "Accommodating",
+      "Accompanying",
+      "Backpacking"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Backpacking' means travelling with a backpack, usually on a budget across multiple places. It fits perfectly as an experience that builds confidence for solo travel."
+  },
+  {
+    "id": 104,
+    "question": "A small act of .......... can make someone's day much better.",
+    "code": "",
+    "language": "",
+    "options": [
+      "ignorance",
+      "unkindness",
+      "thoughtfulness",
+      "criticism"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Thoughtfulness' means being considerate and caring about others, which is the quality that would make someone's day better."
+  },
+  {
+    "id": 105,
+    "question": "After finishing their hike, they put everything back in the .......... and rested.",
+    "code": "",
+    "language": "",
+    "options": [
+      "backpack",
+      "background",
+      "backtrack",
+      "backbone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Backpack' is the bag carried on the back during hiking, which is the logical item to put things back into after a hike."
+  },
+  {
+    "id": 106,
+    "question": "Giving someone a small gift is a kind .......... that shows you care.",
+    "code": "",
+    "language": "",
+    "options": [
+      "reward",
+      "information",
+      "situation",
+      "gesture"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Gesture' refers to an action done to express a feeling or intention, which is exactly what giving a small gift represents."
+  },
+  {
+    "id": 107,
+    "question": "In .......... cultures, people think and act for themselves rather than follow the group.",
+    "code": "",
+    "language": "",
+    "options": [
+      "collective",
+      "dependent",
+      "isolated",
+      "individualistic"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Individualistic' describes a culture where personal independence and self-reliance are valued over group conformity."
+  },
+  {
+    "id": 108,
+    "question": "The manager spoke in such a .......... tone that the employees felt insulted.",
+    "code": "",
+    "language": "",
+    "options": [
+      "respectful",
+      "supportive",
+      "patronizing",
+      "cautious"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Patronizing' means speaking to someone as if they are inferior or less intelligent, which would make employees feel insulted."
+  },
+  {
+    "id": 109,
+    "question": "In .......... societies, decisions are often made for the good of the group, not the individual.",
+    "code": "",
+    "language": "",
+    "options": [
+      "imaginative",
+      "collectivist",
+      "competitive",
+      "divided"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Collectivist' describes societies where the group's needs and goals take priority over those of the individual."
+  },
+  {
+    "id": 110,
+    "question": "The villagers built a small .......... to protect the animals from the storm.",
+    "code": "",
+    "language": "",
+    "options": [
+      "tower",
+      "fence",
+      "shelter",
+      "platform"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Shelter' is a structure that provides protection from weather or danger, which is what would protect animals from a storm."
+  },
+  {
+    "id": 111,
+    "question": "This clothing maintains your body ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "service",
+      "remark",
+      "warmth",
+      "custom"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Warmth' refers to the quality of being warm, which is a key function of clothing — maintaining body warmth."
+  },
+  {
+    "id": 112,
+    "question": "Shaking hands is a .......... way of greeting in many parts of the world.",
+    "code": "",
+    "language": "",
+    "options": [
+      "natural",
+      "unusual",
+      "disrespectful",
+      "hateful"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Natural' means normal and expected, which describes handshaking as a common and widely accepted greeting across many cultures."
+  },
+  {
+    "id": 113,
+    "question": "We wanted to find a hotel that was both clean and within our ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "behavior",
+      "value",
+      "vacation",
+      "budget"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Budget' refers to the amount of money available to spend, making 'within our budget' the correct fixed expression for affordable options."
+  },
+  {
+    "id": 114,
+    "question": "His friendly .......... made guests feel comfortable.",
+    "code": "",
+    "language": "",
+    "options": [
+      "treatment",
+      "vacation",
+      "cure",
+      "shout"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Treatment' here refers to the way someone behaves toward or deals with others. Friendly treatment naturally makes guests feel comfortable."
+  },
+  {
+    "id": 115,
+    "question": "They spent the weekend .......... at a local children's hospital.",
+    "code": "",
+    "language": "",
+    "options": [
+      "wondering",
+      "treating",
+      "expressing",
+      "volunteering"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Volunteering' means offering your time and services for free, which is a typical activity done at hospitals on weekends."
+  },
+  {
+    "id": 116,
+    "question": "Her speech was so moving that everyone remembered it as an .......... experience.",
+    "code": "",
+    "language": "",
+    "options": [
+      "irritating",
+      "unconvincing",
+      "unforgettable",
+      "unacceptable"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Unforgettable' means impossible to forget, which suits a speech so moving that everyone remembered it."
+  },
+  {
+    "id": 117,
+    "question": "He tried to .......... his feelings through a simple smile.",
+    "code": "",
+    "language": "",
+    "options": [
+      "host",
+      "express",
+      "remark",
+      "treat"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Express' means to convey or show a feeling or idea, which is what a smile does when someone tries to communicate their emotions."
+  },
+  {
+    "id": 118,
+    "question": "In many cultures, offering tea to .......... is a sign of good manners.",
+    "code": "",
+    "language": "",
+    "options": [
+      "guests",
+      "hosts",
+      "volunteers",
+      "charities"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Guests' are the people being welcomed or visited, and offering them tea is a traditional sign of hospitality and good manners."
+  },
+  {
+    "id": 119,
+    "question": "The player was banned for .......... abusing the referee.",
+    "code": "",
+    "language": "",
+    "options": [
+      "shyly",
+      "personally",
+      "verbally",
+      "unusually"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Verbally' means using words, so 'verbally abusing' means insulting or attacking someone with words, which is a common reason for banning players."
+  },
+  {
+    "id": 120,
+    "question": "Helping the poor is seen as an act of true ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "cruelty",
+      "movement",
+      "charity",
+      "politeness"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Charity' means the voluntary giving of help or money to those in need, making it the perfect word to describe helping the poor."
+  }, {
+    "id": 121,
+    "question": "The host greeted the visitors with great warmth and ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "care",
+      "action",
+      "neglect",
+      "abuse"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Care' pairs naturally with 'warmth' to describe a host who greets visitors in a kind and attentive manner."
+  },
+  {
+    "id": 122,
+    "question": "A true friend will always .......... you with kindness and understanding.",
+    "code": "",
+    "language": "",
+    "options": [
+      "express",
+      "value",
+      "treat",
+      "act"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Treat' means to behave toward someone in a particular way. 'Treat you with kindness' is the correct collocation here."
+  },
+  {
+    "id": 123,
+    "question": "The manager decided to .......... the team for their excellent results.",
+    "code": "",
+    "language": "",
+    "options": [
+      "blame",
+      "host",
+      "volunteer",
+      "remark"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Host' doesn't fit — the correct answer is 'host' only if a celebration is implied. However, looking at all options, 'host' fits best in context of rewarding/acknowledging the team in a formal gathering. Re-reading: 'blame' is negative, 'volunteer' and 'remark' don't collocate. 'Host' (a celebration for the team) is the most logical answer."
+  },
+  {
+    "id": 124,
+    "question": "The main square is the .......... place where people gather to celebrate.",
+    "code": "",
+    "language": "",
+    "options": [
+      "central",
+      "daily",
+      "personal",
+      "weekly"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Central' means situated in the centre or most important place, which perfectly describes a main square where people gather."
+  },
+  {
+    "id": 125,
+    "question": "He bowed slightly as a sign of .......... before speaking.",
+    "code": "",
+    "language": "",
+    "options": [
+      "mistreatment",
+      "warmth",
+      "respect",
+      "unfriendliness"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Respect' is shown through gestures like bowing, making it the correct word for a polite bow before speaking."
+  },
+  {
+    "id": 126,
+    "question": "The charity organization gives food to those in need as a / an .......... to society.",
+    "code": "",
+    "language": "",
+    "options": [
+      "service",
+      "remark",
+      "action",
+      "movement"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Service' means help or work done for the benefit of others, which describes what a charity provides to society."
+  },
+  {
+    "id": 127,
+    "question": "He offered to pay for everyone's meal, which was very .......... of him.",
+    "code": "",
+    "language": "",
+    "options": [
+      "unusual",
+      "caring",
+      "respectful",
+      "well-mannered"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Caring' means showing kindness and concern for others, which describes someone who generously offers to pay for everyone's meal."
+  },
+  {
+    "id": 128,
+    "question": "It was very .......... of her to donate so much money to charity.",
+    "code": "",
+    "language": "",
+    "options": [
+      "careful",
+      "generous",
+      "wealthy",
+      "honest"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Generous' means willing to give more than expected, which is exactly what donating a large amount of money to charity demonstrates."
+  },
+  {
+    "id": 129,
+    "question": "The family were extremely .........., offering food and tea to every visitor.",
+    "code": "",
+    "language": "",
+    "options": [
+      "hospitable",
+      "humble",
+      "hopeful",
+      "humorous"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Hospitable' means being friendly and welcoming to guests, which perfectly describes a family that offers food and tea to every visitor."
+  },
+  {
+    "id": 130,
+    "question": "Honesty is a .......... that most people admire in a friend.",
+    "code": "",
+    "language": "",
+    "options": [
+      "skill",
+      "dream",
+      "problem",
+      "value"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Value' refers to a principle or quality considered important, and honesty is widely regarded as a core personal value."
+  },
+  {
+    "id": 131,
+    "question": "Shaking hands is a common .......... in many countries.",
+    "code": "",
+    "language": "",
+    "options": [
+      "physical activity",
+      "healthy habit",
+      "cultural practice",
+      "social plan"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Cultural practice' refers to a tradition or custom shared within a culture. Shaking hands is a widely recognized cultural practice."
+  },
+  {
+    "id": 132,
+    "question": "It's considered .......... to interrupt someone when they're talking.",
+    "code": "",
+    "language": "",
+    "options": [
+      "exciting",
+      "rare",
+      "impolite",
+      "formal"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Impolite' means rude or showing bad manners, which is how interrupting someone while they speak is generally viewed."
+  },
+  {
+    "id": 133,
+    "question": "In Morocco, guests are often offered .......... as a sign of welcome.",
+    "code": "",
+    "language": "",
+    "options": [
+      "expired food",
+      "mint tea",
+      "frozen soup",
+      "cold coffee"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Mint tea is a well-known symbol of Moroccan hospitality and is traditionally offered to guests as a warm welcome."
+  },
+  {
+    "id": 134,
+    "question": "He didn't mean to sound .........., but his words offended her.",
+    "code": "",
+    "language": "",
+    "options": [
+      "rude",
+      "respectful",
+      "quiet",
+      "humorous"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Rude' means offensively impolite, which fits the context — his words offended her even though he didn't intend to be rude."
+  },
+  {
+    "id": 135,
+    "question": "Our chat over lunch was friendly and quite .......... in tone.",
+    "code": "",
+    "language": "",
+    "options": [
+      "complex",
+      "professional",
+      "informal",
+      "silent"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Informal' means relaxed and casual, which matches the description of a friendly chat over lunch."
+  },
+  {
+    "id": 136,
+    "question": "The teacher encouraged students to talk .......... about their experiences.",
+    "code": "",
+    "language": "",
+    "options": [
+      "nervously",
+      "fearfully",
+      "endlessly",
+      "meaningfully"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Meaningfully' means in a way that is significant and purposeful, which is the kind of sharing a teacher would encourage."
+  },
+  {
+    "id": 137,
+    "question": "The guests left the party feeling happy and ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "well-fed",
+      "well-trained",
+      "well-known",
+      "well-behaved"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Well-fed' means having eaten plenty of good food, which naturally pairs with feeling happy after leaving a party."
+  }, {
+    "id": 138,
+    "question": "We should always respect and care for the .......... in our community.",
+    "code": "",
+    "language": "English",
+    "options": ["rich", "clever", "famous", "elderly"],
+    "correctAnswer": 3,
+    "explanation": "'Elderly' refers to older people who deserve respect and care in a community."
+  },
+  {
+    "id": 139,
+    "question": "She felt nervous talking to a complete .......... on the bus.",
+    "code": "",
+    "language": "English",
+    "options": ["friend", "relative", "neighbour", "stranger"],
+    "correctAnswer": 3,
+    "explanation": "Feeling nervous is a common reaction when talking to someone you don't know at all (a stranger)."
+  },
+  {
+    "id": 140,
+    "question": "Learning the local language is a .......... step to adapting abroad.",
+    "code": "",
+    "language": "English",
+    "options": ["slow", "key", "complicated", "difficult"],
+    "correctAnswer": 1,
+    "explanation": "A 'key step' means a crucial or essential step in a process."
+  },
+  {
+    "id": 141,
+    "question": ".......... means respectful and well-mannered behavior.",
+    "code": "",
+    "language": "English",
+    "options": ["Politeness", "Rudeness", "Awareness", "Arrogance"],
+    "correctAnswer": 0,
+    "explanation": "Politeness is the definition of showing good manners and respect."
+  },
+  {
+    "id": 142,
+    "question": ".......... means friendly and welcoming treatment of guests.",
+    "code": "",
+    "language": "English",
+    "options": ["Brutality", "Disability", "Equality", "Hospitality"],
+    "correctAnswer": 3,
+    "explanation": "Hospitality is the act of being friendly and welcoming to guests or strangers."
+  },
+  {
+    "id": 143,
+    "question": "A/An .......... is a movement or action that expresses a feeling.",
+    "code": "",
+    "language": "English",
+    "options": ["feature", "action", "gesture", "reaction"],
+    "correctAnswer": 2,
+    "explanation": "A gesture is a physical movement, especially of the hand or head, to express an idea or meaning."
+  },
+  {
+    "id": 144,
+    "question": ".......... is the quality of giving more than expected.",
+    "code": "",
+    "language": "English",
+    "options": ["Generosity", "Curiosity", "Activity", "Creativity"],
+    "correctAnswer": 0,
+    "explanation": "Generosity is the quality of being kind and generous, often giving more than is required."
+  },
+  {
+    "id": 145,
+    "question": ".......... means thinking and acting independently rather than following the group.",
+    "code": "",
+    "language": "English",
+    "options": ["Individualistic", "Realistic", "Idealistic", "Unrealistic"],
+    "correctAnswer": 0,
+    "explanation": "Being individualistic means prioritizing independent thought and action over group conformity."
+  },
+  {
+    "id": 146,
+    "question": ".......... means speaking or behaving as if you are smarter or more important than others.",
+    "code": "",
+    "language": "English",
+    "options": ["Realizing", "Recognizing", "Criticizing", "Patronizing"],
+    "correctAnswer": 3,
+    "explanation": "Patronizing behavior involves treating others in a way that shows you think you are superior to them."
+  },
+  {
+    "id": 147,
+    "question": "Good hosts always .......... their guests well.",
+    "code": "",
+    "language": "English",
+    "options": ["show", "treat", "look", "make"],
+    "correctAnswer": 1,
+    "explanation": "To 'treat' someone well means to behave towards them in a good way."
+  },
+  {
+    "id": 148,
+    "question": "In many cultures, it's polite to .......... respect to older people.",
+    "code": "",
+    "language": "English",
+    "options": ["show", "offer", "make", "get"],
+    "correctAnswer": 0,
+    "explanation": "'Show respect' is a standard collocation meaning to demonstrate honor or esteem."
+  },
+  {
+    "id": 149,
+    "question": "Her gentle words showed how much she truly .......... about others.",
+    "code": "",
+    "language": "English",
+    "options": ["expresses", "honours", "treats", "cares"],
+    "correctAnswer": 3,
+    "explanation": "To 'care about' someone means to feel concern or interest for them."
+  },
+  {
+    "id": 150,
+    "question": "Nurses .......... great kindness when taking care of their patients.",
+    "code": "",
+    "language": "English",
+    "options": ["make", "take", "give", "show"],
+    "correctAnswer": 3,
+    "explanation": "'Show kindness' is the correct expression for demonstrating a kind attitude."
+  },
+  {
+    "id": 151,
+    "question": "Good communication can break .......... barriers between cultures.",
+    "code": "",
+    "language": "English",
+    "options": ["out", "away", "in", "down"],
+    "correctAnswer": 3,
+    "explanation": "'Break down barriers' is a common idiom meaning to remove obstacles to understanding."
+  },
+  {
+    "id": 152,
+    "question": "These handmade items are sold .......... a high price because they're rare.",
+    "code": "",
+    "language": "English",
+    "options": ["at", "on", "in", "by"],
+    "correctAnswer": 0,
+    "explanation": "We use the preposition 'at' when referring to the price of something."
+  },
+  {
+    "id": 153,
+    "question": "The guide offered to .......... us a tour around the old castle.",
+    "code": "",
+    "language": "English",
+    "options": ["show", "tell", "take", "give"],
+    "correctAnswer": 3,
+    "explanation": "'Give a tour' is the standard phrase for providing a guided visit."
+  },
+  {
+    "id": 154,
+    "question": "His kind words offered .......... to the frightened child.",
+    "code": "",
+    "language": "English",
+    "options": ["help", "energy", "freedom", "comfort"],
+    "correctAnswer": 3,
+    "explanation": "'Offer comfort' means to provide consolation or reassurance to someone in distress."
+  },
+  {
+    "id": 155,
+    "question": "After losing their home, the family had .......... to stay.",
+    "code": "",
+    "language": "English",
+    "options": ["somewhere", "nowhere", "anywhere", "everywhere"],
+    "correctAnswer": 1,
+    "explanation": "'Nowhere to stay' means they had no place to live after losing their home."
+  }, {
+    "id": 156,
+    "question": "Each country has its own customs and .......... that reflect its culture.",
+    "code": "",
+    "language": "English",
+    "options": ["traditions", "decisions", "positions", "conditions"],
+    "correctAnswer": 0,
+    "explanation": "'Customs and traditions' is a common pair referring to the long-established practices and beliefs of a culture."
+  },
+  {
+    "id": 157,
+    "question": "She's a highly .......... doctor who is loved by all her patients.",
+    "code": "",
+    "language": "English",
+    "options": ["respected", "respectful", "respective", "respecting"],
+    "correctAnswer": 0,
+    "explanation": "A 'respected' person is one who is held in high esteem by others."
+  },
+  {
+    "id": 158,
+    "question": "It's important to be .......... when talking to older people.",
+    "code": "",
+    "language": "English",
+    "options": ["respectable", "respected", "respective", "respectful"],
+    "correctAnswer": 3,
+    "explanation": "Being 'respectful' means showing politeness and honor toward someone else."
+  },
+  {
+    "id": 159,
+    "question": "He went to great .......... to organize a perfect surprise party for her.",
+    "code": "",
+    "language": "English",
+    "options": ["ways", "lengths", "sizes", "distances"],
+    "correctAnswer": 1,
+    "explanation": "'Go to great lengths' is an idiom meaning to make a lot of effort to achieve something."
+  },
+  {
+    "id": 160,
+    "question": "The teacher tried to make the new students .......... comfortable in class.",
+    "code": "",
+    "language": "English",
+    "options": ["get", "become", "stay", "feel"],
+    "correctAnswer": 3,
+    "explanation": "To 'feel comfortable' is the standard way to describe experiencing ease or relaxation."
+  },
+  {
+    "id": 161,
+    "question": "He started his own company to .......... money for his family.",
+    "code": "",
+    "language": "English",
+    "options": ["give", "win", "make", "inherit"],
+    "correctAnswer": 2,
+    "explanation": "'Make money' is the standard collocation for earning an income through work or business."
+  },
+  {
+    "id": 162,
+    "question": "You'll have to .......... for your meal before leaving the restaurant.",
+    "code": "",
+    "language": "English",
+    "options": ["pay", "buy", "spend", "cost"],
+    "correctAnswer": 0,
+    "explanation": "To 'pay for' something is the correct verb for giving money in exchange for goods or services."
+  },
+  {
+    "id": 163,
+    "question": "Happiness is often closely .......... to health and relationships.",
+    "code": "",
+    "language": "English",
+    "options": ["disjointed", "separated", "linked", "unrelated"],
+    "correctAnswer": 2,
+    "explanation": "To be 'closely linked' means to be strongly connected or associated."
+  },
+  {
+    "id": 164,
+    "question": "The national celebration was .......... on a specific event in history.",
+    "code": "",
+    "language": "English",
+    "options": ["brought", "planned", "put", "based"],
+    "correctAnswer": 3,
+    "explanation": "'Based on' means that something uses another thing as its foundation or starting point."
+  },
+  {
+    "id": 165,
+    "question": "Helping a neighbour in need is often seen as a one-on-one .......... of kindness.",
+    "code": "",
+    "language": "English",
+    "options": ["act", "action", "mark", "gesture"],
+    "correctAnswer": 3,
+    "explanation": "A 'gesture of kindness' is an action performed to show a kind attitude or feeling."
+  },
+  {
+    "id": 166,
+    "question": ".......... contrast to his brother, he is much more patient and polite.",
+    "code": "",
+    "language": "English",
+    "options": ["At", "By", "In", "On"],
+    "correctAnswer": 2,
+    "explanation": "'In contrast to' is the correct prepositional phrase used for comparison."
+  },
+  {
+    "id": 167,
+    "question": "Her opinion tends to .......... from mine on most political issues.",
+    "code": "",
+    "language": "English",
+    "options": ["divide", "differ", "separate", "split"],
+    "correctAnswer": 1,
+    "explanation": "To 'differ from' means to be unlike or distinct from something else."
+  },
+  {
+    "id": 168,
+    "question": "It's not always easy to connect .......... people from different backgrounds.",
+    "code": "",
+    "language": "English",
+    "options": ["in", "with", "for", "by"],
+    "correctAnswer": 1,
+    "explanation": "To 'connect with' people means to establish a relationship or rapport with them."
+  },
+  {
+    "id": 169,
+    "question": "Their kindness isn't limited to friends. It's often .......... to strangers as well.",
+    "code": "",
+    "language": "English",
+    "options": ["snatched", "opened", "spread", "extended"],
+    "correctAnswer": 3,
+    "explanation": "To 'extend' kindness means to offer or give it to others."
+  },
+  {
+    "id": 170,
+    "question": "Before the exam, it's a good idea to .......... all the lessons you've studied.",
+    "code": "",
+    "language": "English",
+    "options": ["repeat", "remove", "reduce", "review"],
+    "correctAnswer": 3,
+    "explanation": "To 'review' lessons means to look over them again in order to remember or understand them better."
+  },
+  {
+    "id": 171,
+    "question": "We need to .......... the event carefully so that everything runs smoothly.",
+    "code": "",
+    "language": "English",
+    "options": ["describe", "announce", "organize", "cancel"],
+    "correctAnswer": 2,
+    "explanation": "To 'organize' an event means to plan and arrange the details of it."
+  },
+  {
+    "id": 172,
+    "question": "I'm really .......... for all the help you've given me this week.",
+    "code": "",
+    "language": "English",
+    "options": ["hopeful", "grateful", "cheerful", "faithful"],
+    "correctAnswer": 1,
+    "explanation": "To be 'grateful' means to feel or show thanks for something."
+  },
+  {
+    "id": 173,
+    "question": "Tourists love to buy souvenirs from .......... markets instead of big malls.",
+    "code": "",
+    "language": "English",
+    "options": ["local", "strange", "regional", "temporary"],
+    "correctAnswer": 0,
+    "explanation": "'Local markets' are markets in the area where people live or are visiting."
+  },{
+    "id": 174,
+    "question": "She keeps a .......... every night to reflect on her thoughts and feelings.",
+    "code": "",
+    "language": "English",
+    "options": ["newspaper", "notebook", "calendar", "diary"],
+    "correctAnswer": 3,
+    "explanation": "A 'diary' is a book in which one keeps a daily record of events and experiences, often including personal thoughts and feelings."
+  },
+  {
+    "id": 175,
+    "question": "It's considered very rude to interrupt someone while they're speaking. The antonym of rude is ..........",
+    "code": "",
+    "language": "English",
+    "options": ["impolite", "courteous", "careless", "distant"],
+    "correctAnswer": 1,
+    "explanation": "'Courteous' is the opposite of rude, meaning polite and respectful."
+  },
+  {
+    "id": 176,
+    "question": "We should treat elderly people with kindness. The synonym of kindness is ..........",
+    "code": "",
+    "language": "English",
+    "options": ["hatred", "coldness", "thoughtfulness", "hostility"],
+    "correctAnswer": 2,
+    "explanation": "'Thoughtfulness' is a synonym for kindness, as it involves being considerate of others."
+  },
+  {
+    "id": 177,
+    "question": "The view from the top of the mountain was truly unforgettable. The antonym of unforgettable is ...",
+    "code": "",
+    "language": "English",
+    "options": ["amazing", "beautiful", "dull", "rare"],
+    "correctAnswer": 2,
+    "explanation": "'Dull' can be considered an antonym in this context, as it refers to something boring or not memorable, unlike 'unforgettable'."
+  },
+  {
+    "id": 178,
+    "question": "The view from the top of the mountain was truly unforgettable. The synonym of unforgettable is ......",
+    "code": "",
+    "language": "English",
+    "options": ["fading", "memorable", "unnoticed", "vanishing"],
+    "correctAnswer": 1,
+    "explanation": "'Memorable' is a direct synonym for unforgettable."
+  },
+  {
+    "id": 179,
+    "question": "The scientist hesitatingly announced his surprising discovery. The antonym of hesitatingly is ..........",
+    "code": "",
+    "language": "English",
+    "options": ["confidently", "nervously", "slowly", "angrily"],
+    "correctAnswer": 0,
+    "explanation": "'Confidently' is the opposite of hesitatingly, which means with doubt or reluctance."
+  },
+  {
+    "id": 180,
+    "question": "People should value their friends. The synonym of value is ..........",
+    "code": "",
+    "language": "English",
+    "options": ["ignore", "appreciate", "dislike", "question"],
+    "correctAnswer": 1,
+    "explanation": "To 'appreciate' something is a synonym for valuing it."
+  },
+  {
+    "id": 181,
+    "question": "In a collectivist culture, people focus more on personal goals than group goals. The antonym of collectivist is ..........",
+    "code": "",
+    "language": "English",
+    "options": ["cooperative", "individualistic", "dependent", "supportive"],
+    "correctAnswer": 1,
+    "explanation": "'Individualistic' is the antonym of collectivist, focusing on individual rather than group goals."
+  },
+  {
+    "id": 182,
+    "question": "Caring parents always listen to their children. The antonym of caring is ..........",
+    "code": "",
+    "language": "English",
+    "options": ["helpful", "loving", "selfish", "gentle"],
+    "correctAnswer": 2,
+    "explanation": "'Selfish' is an antonym for caring, as it implies a lack of concern for others' needs."
+  },
+  {
+    "id": 183,
+    "question": "He made a spontaneous decision to join us. The antonym of spontaneous is ..........",
+    "code": "",
+    "language": "English",
+    "options": ["active", "planned", "deliberate", "quick"],
+    "correctAnswer": 1,
+    "explanation": "'Planned' is the opposite of spontaneous, which means happening without being planned."
+  }
+]

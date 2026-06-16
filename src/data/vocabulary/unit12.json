@@ -1,0 +1,1258 @@
+[
+  {
+    "id": 97,
+    "question": "My ......... to students' lives was to encourage them to depend on themselves to solve their own problems.",
+    "code": "",
+    "language": "",
+    "options": [
+      "confusion",
+      "contribution",
+      "composition",
+      "constitution"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A 'contribution' is something given or done to help a cause or person."
+  },
+  {
+    "id": 98,
+    "question": "Successful people who achieve their goals always ......... their time.",
+    "code": "",
+    "language": "",
+    "options": [
+      "realize",
+      "waste",
+      "take",
+      "manage"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Successful people 'manage' their time effectively."
+  },
+  {
+    "id": 99,
+    "question": "This website is ......... if it always gives inaccurate information.",
+    "code": "",
+    "language": "",
+    "options": [
+      "regular",
+      "irregular",
+      "reliable",
+      "unreliable"
+    ],
+    "correctAnswer": 3,
+    "explanation": "If a website gives inaccurate information, it is 'unreliable' (not able to be trusted)."
+  },
+  {
+    "id": 100,
+    "question": "The teaching ......... requires good education and training.",
+    "code": "",
+    "language": "",
+    "options": [
+      "proficient",
+      "profile",
+      "procession",
+      "profession"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Teaching is a 'profession' (a paid occupation requiring training)."
+  },
+  {
+    "id": 101,
+    "question": "He is going to apply for a / an .........",
+    "code": "",
+    "language": "",
+    "options": [
+      "internship",
+      "citizenship",
+      "relationship",
+      "friendship"
+    ],
+    "correctAnswer": 0,
+    "explanation": "One applies for an 'internship' (a period of work experience)."
+  },
+  {
+    "id": 102,
+    "question": "Companies ask ......... to enclose their CVs with their forms.",
+    "code": "",
+    "language": "",
+    "options": [
+      "employers",
+      "managers",
+      "applicants",
+      "interviewers"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Applicants' are people who apply for a job and are asked to send CVs."
+  },
+  {
+    "id": 103,
+    "question": "She finds her work with handicapped children very ......... She loves it.",
+    "code": "",
+    "language": "",
+    "options": [
+      "reloading",
+      "rewarding",
+      "tiring",
+      "releasing"
+    ],
+    "correctAnswer": 1,
+    "explanation": "If she loves the work, she finds it 'rewarding' (providing satisfaction)."
+  },{
+  "id": 104,
+  "question": "After finishing her training at the hospital, she began a successful ............... in medicine.",
+  "code": "",
+  "language": "",
+  "options": [
+    "hobby",
+    "journey",
+    "routine",
+    "career"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Career fits best as it refers to a profession or occupation in a specific field like medicine."
+},
+{
+  "id": 105,
+  "question": "He has earned a strong ............... for honesty and hard work among his colleagues.",
+  "code": "",
+  "language": "",
+  "options": [
+    "opinion",
+    "purpose",
+    "reputation",
+    "attitude"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Reputation means the opinion that people have about someone's character or abilities."
+},
+{
+  "id": 106,
+  "question": "Many young people dream of financial ............... so they can make their own choices in life.",
+  "code": "",
+  "language": "",
+  "options": [
+    "power",
+    "independence",
+    "fame",
+    "pressure"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Financial independence means having enough money to support oneself without depending on others."
+},
+{
+  "id": 107,
+  "question": "Studying different customs helps students develop cultural ............... .",
+  "code": "",
+  "language": "",
+  "options": [
+    "awareness",
+    "ability",
+    "comfort",
+    "curiosity"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Cultural awareness is understanding and respecting different cultures."
+},
+{
+  "id": 108,
+  "question": "The school ............... advised me to apply for a scholarship to study abroad.",
+  "code": "",
+  "language": "",
+  "options": [
+    "manager",
+    "volunteer",
+    "patient",
+    "counselor"
+  ],
+  "correctAnswer": 3,
+  "explanation": "A school counselor gives academic and career advice."
+},
+{
+  "id": 109,
+  "question": "During his one-year ............... at the bakery, he learned how to make bread and pastries.",
+  "code": "",
+  "language": "",
+  "options": [
+    "vacation",
+    "interview",
+    "apprenticeship",
+    "presentation"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Apprenticeship is a period of training under an expert in a trade."
+},
+{
+  "id": 110,
+  "question": "The actors had their final ............... before performing the play for the audience.",
+  "code": "",
+  "language": "",
+  "options": [
+    "discussion",
+    "celebration",
+    "rehearsal",
+    "appointment"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Rehearsal is a practice performance before the actual show."
+},
+{
+  "id": 111,
+  "question": "She was ............... when she suddenly saw a snake on the path.",
+  "code": "",
+  "language": "",
+  "options": [
+    "terrified",
+    "amazed",
+    "hopeful",
+    "optimistic"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Terrified means extremely scared or frightened."
+},
+{
+  "id": 112,
+  "question": "The leader's speech was so ............... that everyone felt motivated to take action.",
+  "code": "",
+  "language": "",
+  "options": [
+    "uncertain",
+    "selfish",
+    "ordinary",
+    "inspiring"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Inspiring means encouraging or motivating others."
+},
+{
+  "id": 113,
+  "question": "She spent hours ............... through social media instead of focusing on her homework.",
+  "code": "",
+  "language": "",
+  "options": [
+    "sending",
+    "keeping",
+    "saving",
+    "scrolling"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Scrolling means moving through content on a screen."
+},
+{
+  "id": 114,
+  "question": "His writings are deeply ............... , exploring questions about life and human existence.",
+  "code": "",
+  "language": "",
+  "options": [
+    "sending",
+    "creative",
+    "philosophical",
+    "historical"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Philosophical relates to deep questions about life and existence."
+},
+{
+  "id": 115,
+  "question": "Doctors often face difficult ............... decisions when patients refuse treatment.",
+  "code": "",
+  "language": "",
+  "options": [
+    "cultural",
+    "ethical",
+    "social",
+    "natural"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Ethical decisions involve moral principles and right vs wrong."
+},
+{
+  "id": 116,
+  "question": "The teacher gave students ............... advice about how to manage their study time effectively.",
+  "code": "",
+  "language": "",
+  "options": [
+    "practical",
+    "theoretical",
+    "technical",
+    "cultural"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Practical advice is useful and realistic."
+},
+{
+  "id": 117,
+  "question": "With her strong skills and determination, she managed to ............... at a top advertising firm.",
+  "code": "",
+  "language": "",
+  "options": [
+    "apply",
+    "send a CV",
+    "resign",
+    "land a job"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Land a job means to successfully get employed."
+},
+{
+  "id": 118,
+  "question": "The ancient Egyptians used ............... to record important religious and historical events.",
+  "code": "",
+  "language": "",
+  "options": [
+    "letters",
+    "drawings",
+    "hieroglyphics",
+    "poems"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Hieroglyphics were the ancient Egyptian system of writing using pictures."
+},
+{
+  "id": 119,
+  "question": "............... is the scientific study of how people think, feel, and behave.",
+  "code": "",
+  "language": "",
+  "options": [
+    "Sociology",
+    "Psychology",
+    "Philosophy",
+    "Biology"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Psychology is the study of the human mind and behavior."
+},
+{
+  "id": 120,
+  "question": "He spoke about his lifelong ............... for helping children learn to read.",
+  "code": "",
+  "language": "",
+  "options": [
+    "passion",
+    "obstacle",
+    "nightmare",
+    "memory"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Passion means a strong enthusiasm or dedication."
+},
+{
+  "id": 121,
+  "question": "Several ............... can affect a student's choice of university, such as tuition and location.",
+  "code": "",
+  "language": "",
+  "options": [
+    "evidence",
+    "moments",
+    "factors",
+    "thoughts"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Factors are elements or circumstances that influence a decision."
+},{
+  "id": 122,
+  "question": "The high ............... of living in the city discouraged many students from studying there.",
+  "code": "",
+  "language": "",
+  "options": [
+    "amount",
+    "cost",
+    "prize",
+    "effort"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Cost refers to the expense or price level of living."
+},
+{
+  "id": 123,
+  "question": "He decided to study business because it offers many future job ............... .",
+  "code": "",
+  "language": "",
+  "options": [
+    "companies",
+    "opportunities",
+    "attitudes",
+    "effort"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Opportunities mean chances for employment or advancement."
+},
+{
+  "id": 124,
+  "question": "Parents can have a strong ............... on the subjects their children choose to study.",
+  "code": "",
+  "language": "",
+  "options": [
+    "influence",
+    "opinion",
+    "decision",
+    "situations"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Influence means the power to affect or shape a decision."
+},
+{
+  "id": 125,
+  "question": "She enjoys a simple, healthy ............... that includes sports and balanced meals.",
+  "code": "",
+  "language": "",
+  "options": [
+    "hobby",
+    "benefit",
+    "timetable",
+    "lifestyle"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Lifestyle refers to the way a person lives."
+},
+{
+  "id": 126,
+  "question": "My brother is studying ............... because he loves designing machines.",
+  "code": "",
+  "language": "",
+  "options": [
+    "mathematics",
+    "business",
+    "engineering",
+    "marketing"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Engineering involves designing and building machines and structures."
+},
+{
+  "id": 127,
+  "question": "............... is one of the fastest-growing fields, offering many exciting career options.",
+  "code": "",
+  "language": "",
+  "options": [
+    "Geography",
+    "Computer science",
+    "Literature",
+    "Culture"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Computer science is a rapidly expanding field with many job opportunities."
+},
+{
+  "id": 128,
+  "question": "Knowing your own ............... helps you choose the right career path.",
+  "code": "",
+  "language": "",
+  "options": [
+    "opinions",
+    "feelings",
+    "emotions",
+    "strengths"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Strengths are your personal abilities and advantages."
+},
+{
+  "id": 129,
+  "question": "University ............... can help students to compare programs and make informed choices.",
+  "code": "",
+  "language": "",
+  "options": [
+    "rankings",
+    "rules",
+    "roles",
+    "laws"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Rankings help evaluate and compare universities."
+},
+{
+  "id": 130,
+  "question": "The new gym has excellent sports ............... available for all students.",
+  "code": "",
+  "language": "",
+  "options": [
+    "paths",
+    "tunnels",
+    "basements",
+    "facilities"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Facilities are buildings, equipment, or services provided."
+},
+{
+  "id": 131,
+  "question": "Most careers ............... both teamwork and problem-solving ability.",
+  "code": "",
+  "language": "",
+  "options": [
+    "require",
+    "produce",
+    "except",
+    "exclude"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Require means to need something as a necessity."
+},
+{
+  "id": 132,
+  "question": "It takes great ............... to move to another country and start a new life.",
+  "code": "",
+  "language": "",
+  "options": [
+    "idea",
+    "rule",
+    "comfort",
+    "courage"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Courage means bravery or strength to face difficulty."
+},
+{
+  "id": 133,
+  "question": "Good ............... planning helps people make wise decisions about saving and spending money.",
+  "code": "",
+  "language": "",
+  "options": [
+    "financial",
+    "political",
+    "industrial",
+    "local"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Financial planning involves managing money effectively."
+},
+{
+  "id": 134,
+  "question": "She's a ............... friend who always listens and keeps secrets.",
+  "code": "",
+  "language": "",
+  "options": [
+    "clever",
+    "trusted",
+    "flexible",
+    "patient"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Trusted means reliable and worthy of confidence."
+},
+{
+  "id": 135,
+  "question": "Regular exercise can ............... both your physical and mental health.",
+  "code": "",
+  "language": "",
+  "options": [
+    "reduce",
+    "disturb",
+    "prevent",
+    "benefit"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Benefit means to improve or be advantageous to."
+},
+{
+  "id": 136,
+  "question": "Students often need ............... from teachers when deciding on a future career.",
+  "code": "",
+  "language": "",
+  "options": [
+    "judgment",
+    "discovery",
+    "guidance",
+    "notice"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Guidance means advice or direction."
+},
+{
+  "id": 137,
+  "question": "Choosing a ............... requires knowing what you're passionate about.",
+  "code": "",
+  "language": "",
+  "options": [
+    "habit",
+    "career path",
+    "certificate",
+    "destination"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Career path is the progression in one's professional life."
+},
+{
+  "id": 138,
+  "question": "Some people are ............... of speaking in public, even after much practice.",
+  "code": "",
+  "language": "",
+  "options": [
+    "curious",
+    "surprised",
+    "scared",
+    "worried"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Scared means afraid or frightened."
+},
+{
+  "id": 139,
+  "question": "The teacher's words were so ............... that the students felt ready to face any challenge.",
+  "code": "",
+  "language": "",
+  "options": [
+    "boring",
+    "encouraging",
+    "ordinary",
+    "doubtful"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Encouraging means giving support and confidence."
+},{
+  "id": 140,
+  "question": "The coach's speech before the match was truly ............... and filled everyone with energy.",
+  "code": "",
+  "language": "",
+  "options": [
+    "motivating",
+    "tiring",
+    "confusing",
+    "distracting"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Motivating means encouraging and inspiring people."
+},
+{
+  "id": 141,
+  "question": "The designer created colourful ............... for the school play.",
+  "code": "",
+  "language": "",
+  "options": [
+    "posters",
+    "costumes",
+    "banners",
+    "tickets"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Costumes are clothes worn by actors in a play."
+},
+{
+  "id": 142,
+  "question": "The company promised a ............... interview for all shortlisted candidates.",
+  "code": "",
+  "language": "",
+  "options": [
+    "guaranteed",
+    "confirmed",
+    "delayed",
+    "shared"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Confirmed means officially arranged and certain to happen."
+},
+{
+  "id": 143,
+  "question": "Many people show ............... in sports when they see the positive effect it has on their health.",
+  "code": "",
+  "language": "",
+  "options": [
+    "neglect",
+    "interest",
+    "lack",
+    "indifference"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Interest means curiosity or enthusiasm."
+},
+{
+  "id": 144,
+  "question": "Having some ............... before applying for a full-time job gives graduates a big advantage.",
+  "code": "",
+  "language": "",
+  "options": [
+    "accommodation",
+    "work experience",
+    "time",
+    "money"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Work experience provides practical skills and makes candidates more competitive."
+},
+{
+  "id": 145,
+  "question": "After graduation, she started working at a / an ............... that manages marketing campaigns.",
+  "code": "",
+  "language": "",
+  "options": [
+    "digital agency",
+    "employment office",
+    "hospital",
+    "construction site"
+  ],
+  "correctAnswer": 0,
+  "explanation": "A digital agency specializes in online marketing and advertising."
+},
+{
+  "id": 146,
+  "question": "The ceremony marked the students' official ............... from university.",
+  "code": "",
+  "language": "",
+  "options": [
+    "admission",
+    "competition",
+    "celebration",
+    "graduation"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Graduation is the completion of a degree or course of study."
+},
+{
+  "id": 147,
+  "question": "She felt ............... when her friend received an award she had also hoped to win.",
+  "code": "",
+  "language": "",
+  "options": [
+    "proud",
+    "jealous",
+    "excited",
+    "grateful"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Jealous means feeling resentment toward someone who has something you want."
+},
+{
+  "id": 148,
+  "question": "The company achieved success because of its ............... team that worked well together.",
+  "code": "",
+  "language": "",
+  "options": [
+    "uncooperative",
+    "disconnected",
+    "solid",
+    "isolated"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Solid team means a strong, reliable, and well-united group."
+},
+{
+  "id": 149,
+  "question": "Don't ............... what your teacher says; ask questions if you're not sure.",
+  "code": "",
+  "language": "",
+  "options": [
+    "mistreat",
+    "misunderstand",
+    "misplace",
+    "displace"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Misunderstand means to interpret something incorrectly."
+},
+{
+  "id": 150,
+  "question": "He studied ............... because he loves designing modern buildings.",
+  "code": "",
+  "language": "",
+  "options": [
+    "art",
+    "geography",
+    "physics",
+    "architecture"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Architecture is the art and science of designing buildings."
+},
+{
+  "id": 151,
+  "question": "............... is the treatment of diseases and other conditions that affect the teeth.",
+  "code": "",
+  "language": "",
+  "options": [
+    "Medicine",
+    "Chemistry",
+    "Dentistry",
+    "Biology"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Dentistry is the branch of medicine dealing with teeth and oral health."
+},
+{
+  "id": 152,
+  "question": "Many students find ............... challenging but also meaningful because it helps people heal.",
+  "code": "",
+  "language": "",
+  "options": [
+    "law",
+    "engineering",
+    "business",
+    "nursing"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Nursing involves caring for patients and helping them recover."
+},
+{
+  "id": 153,
+  "question": "Many young people choose to ............... an apprenticeship to gain practical experience.",
+  "code": "",
+  "language": "",
+  "options": [
+    "work",
+    "carry",
+    "make",
+    "do"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Do an apprenticeship is the correct collocation."
+},
+{
+  "id": 154,
+  "question": "She decided to ............... an internship at a marketing company last summer, which was very useful.",
+  "code": "",
+  "language": "",
+  "options": [
+    "cancel",
+    "intend",
+    "do",
+    "delete"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Do an internship is the natural collocation."
+},
+{
+  "id": 155,
+  "question": "After careful consideration, he finally ............... a decision about which university to attend.",
+  "code": "",
+  "language": "",
+  "options": [
+    "brought",
+    "made",
+    "did",
+    "completed"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Made a decision is the standard phrase."
+},
+{
+  "id": 156,
+  "question": "............... this reason, students should focus on both academic and personal growth.",
+  "code": "",
+  "language": "",
+  "options": [
+    "For",
+    "Because",
+    "Due",
+    "As"
+  ],
+  "correctAnswer": 0,
+  "explanation": "For this reason is the correct linking phrase."
+},{
+  "id": 157,
+  "question": "When choosing a career path, it's important to .............. a choice carefully.",
+  "code": "",
+  "language": "",
+  "options": [
+    "take",
+    "give",
+    "make",
+    "do"
+  ],
+  "correctAnswer": 2,
+  "explanation": "'Make a choice' is the correct collocation in English."
+},
+{
+  "id": 158,
+  "question": "The company .............. a strong reputation among employers for professionalism.",
+  "code": "",
+  "language": "",
+  "options": [
+    "has",
+    "means",
+    "catches",
+    "avoids"
+  ],
+  "correctAnswer": 0,
+  "explanation": "'Has a reputation' is the standard collocation — you 'have' a reputation."
+},
+{
+  "id": 159,
+  "question": "When unsure about a decision, it is wise to ask .............. advice from someone experienced.",
+  "code": "",
+  "language": "",
+  "options": [
+    "to",
+    "about",
+    "in",
+    "for"
+  ],
+  "correctAnswer": 3,
+  "explanation": "'Ask for advice' is the correct prepositional phrase in English."
+},
+{
+  "id": 160,
+  "question": "Teachers are expected to .............. advice to students seeking help.",
+  "code": "",
+  "language": "",
+  "options": [
+    "act",
+    "do",
+    "give",
+    "make"
+  ],
+  "correctAnswer": 2,
+  "explanation": "'Give advice' is the correct collocation — you 'give' advice, not make or do it."
+},
+{
+  "id": 161,
+  "question": "Last summer, she .............. a part-time tailoring course to improve her sewing skills.",
+  "code": "",
+  "language": "",
+  "options": [
+    "took",
+    "participated",
+    "applied",
+    "made"
+  ],
+  "correctAnswer": 0,
+  "explanation": "'Took a course' is the correct collocation — you 'take' a course."
+},
+{
+  "id": 162,
+  "question": "Students must prepare .............. exams carefully to succeed.",
+  "code": "",
+  "language": "",
+  "options": [
+    "to",
+    "on",
+    "at",
+    "for"
+  ],
+  "correctAnswer": 3,
+  "explanation": "'Prepare for exams' is the correct prepositional phrase."
+},
+{
+  "id": 163,
+  "question": "At university, it's easy to .............. friends with people who share your interests.",
+  "code": "",
+  "language": "",
+  "options": [
+    "take",
+    "form",
+    "do",
+    "make"
+  ],
+  "correctAnswer": 3,
+  "explanation": "'Make friends' is the correct collocation in English."
+},
+{
+  "id": 164,
+  "question": "Before starting a project, it's helpful to .............. a list of all the materials you need.",
+  "code": "",
+  "language": "",
+  "options": [
+    "take",
+    "invent",
+    "do",
+    "make"
+  ],
+  "correctAnswer": 3,
+  "explanation": "'Make a list' is the correct collocation — you 'make' a list."
+},
+{
+  "id": 165,
+  "question": "After high school, he decided to .............. a degree in engineering.",
+  "code": "",
+  "language": "",
+  "options": [
+    "act",
+    "make",
+    "do",
+    "cancel"
+  ],
+  "correctAnswer": 2,
+  "explanation": "'Do a degree' is the correct British English collocation for studying for a degree."
+},
+{
+  "id": 166,
+  "question": "He was .............. up in a warm blanket as it was too cold.",
+  "code": "",
+  "language": "",
+  "options": [
+    "hidden",
+    "wrapped",
+    "filled",
+    "closed"
+  ],
+  "correctAnswer": 1,
+  "explanation": "'Wrapped up in a blanket' is the correct expression meaning covered/bundled in a blanket."
+},
+{
+  "id": 167,
+  "question": "They .............. along really well with their classmates from the start.",
+  "code": "",
+  "language": "",
+  "options": [
+    "get",
+    "go",
+    "come",
+    "run"
+  ],
+  "correctAnswer": 0,
+  "explanation": "'Get along well' is the correct phrasal verb meaning to have a good relationship with someone."
+},
+{
+  "id": 168,
+  "question": "During the festival, people wear beautiful traditional ..............",
+  "code": "",
+  "language": "",
+  "options": [
+    "customs",
+    "costumes",
+    "suits",
+    "uniforms"
+  ],
+  "correctAnswer": 1,
+  "explanation": "'Traditional costumes' refers to traditional clothing worn at festivals."
+},
+{
+  "id": 169,
+  "question": "In many countries, shaking hands is a common social ..............",
+  "code": "",
+  "language": "",
+  "options": [
+    "custom",
+    "costume",
+    "fashion",
+    "trend"
+  ],
+  "correctAnswer": 0,
+  "explanation": "'Social custom' means an established practice or tradition in a society."
+},
+{
+  "id": 170,
+  "question": "He has built a long and successful .............. as a university professor.",
+  "code": "",
+  "language": "",
+  "options": [
+    "profession",
+    "work",
+    "career",
+    "job"
+  ],
+  "correctAnswer": 2,
+  "explanation": "'Career' refers to a long-term professional journey, which fits 'built a career'."
+},
+{
+  "id": 171,
+  "question": "The police came to .............. the house after the robbery.",
+  "code": "",
+  "language": "",
+  "options": [
+    "investigate for",
+    "look for",
+    "search for",
+    "search"
+  ],
+  "correctAnswer": 3,
+  "explanation": "'Search the house' (without 'for') means to thoroughly examine a place — no preposition needed here."
+},
+{
+  "id": 172,
+  "question": "Before writing your CV, focus on including only the most .............. information.",
+  "code": "",
+  "language": "",
+  "options": [
+    "random",
+    "irrelevant",
+    "relevant",
+    "optional"
+  ],
+  "correctAnswer": 2,
+  "explanation": "'Relevant information' means information that is directly related and useful for the purpose."
+},
+{
+  "id": 173,
+  "question": "The president left behind a great .............. of honesty and hard work.",
+  "code": "",
+  "language": "",
+  "options": [
+    "souvenir",
+    "story",
+    "legend",
+    "legacy"
+  ],
+  "correctAnswer": 3,
+  "explanation": "'Legacy' means what someone leaves behind after their life or career — the most fitting word here."
+},
+{
+  "id": 174,
+  "question": "The writer's work had a strong .............. on later generations of novelists.",
+  "code": "",
+  "language": "",
+  "options": [
+    "reflection",
+    "replacement",
+    "influence",
+    "distance"
+  ],
+  "correctAnswer": 2,
+  "explanation": "'Influence on' is the correct collocation — a work can have a strong influence on others."
+},
+{
+  "id": 175,
+  "question": "He received several .............. for his outstanding performance in theatre.",
+  "code": "",
+  "language": "",
+  "options": [
+    "results",
+    "awards",
+    "attempts",
+    "rules"
+  ],
+  "correctAnswer": 1,
+  "explanation": "'Awards' are given for outstanding performance — the correct word here."
+},
+{
+  "id": 176,
+  "question": "Naguib Mahfouz is famous for writing The .............., one of his greatest works.",
+  "code": "",
+  "language": "",
+  "options": [
+    "Egyptian Stories",
+    "Nile Collection",
+    "Giza Trilogy",
+    "Cairo Trilogy"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Naguib Mahfouz is famously known for writing 'The Cairo Trilogy'."
+},
+{
+  "id": 177,
+  "question": "The teacher gave a very inspiring speech that motivated all the students. The synonym of 'inspiring' is ......",
+  "code": "",
+  "language": "",
+  "options": [
+    "motivating",
+    "dull",
+    "boring",
+    "tedious"
+  ],
+  "correctAnswer": 0,
+  "explanation": "'Motivating' is the closest synonym to 'inspiring' — both mean encouraging and stimulating enthusiasm."
+},
+{
+  "id": 178,
+  "question": "The boy was terrified when he saw the huge spider. The synonym of 'terrified' is ..........",
+  "code": "",
+  "language": "",
+  "options": [
+    "confident",
+    "frantic",
+    "relaxed",
+    "calm"
+  ],
+  "correctAnswer": 1,
+  "explanation": "'Frantic' means wildly frightened or anxious, making it the closest synonym to 'terrified'."
+},
+{
+  "id": 179,
+  "question": "The company has a strong reputation among its customers for reliability. The antonym of 'reputation' is ......",
+  "code": "",
+  "language": "",
+  "options": [
+    "fame",
+    "image",
+    "disgrace",
+    "celebrity"
+  ],
+  "correctAnswer": 2,
+  "explanation": "'Disgrace' is the antonym of 'reputation' — reputation implies a good standing, disgrace implies the opposite."
+},
+{
+  "id": 180,
+  "question": "Teenagers often seek independence from their parents as they grow older. The synonym of 'independence' is ......",
+  "code": "",
+  "language": "",
+  "options": [
+    "slavery",
+    "freedom",
+    "reliance",
+    "dependence"
+  ],
+  "correctAnswer": 1,
+  "explanation": "'Freedom' is the closest synonym to 'independence' — both mean not being controlled by others."
+},
+{
+  "id": 181,
+  "question": "Cultural awareness helps people understand and respect others' traditions. The antonym of 'awareness' is ......",
+  "code": "",
+  "language": "",
+  "options": [
+    "understanding",
+    "ignorance",
+    "consciousness",
+    "knowledge"
+  ],
+  "correctAnswer": 1,
+  "explanation": "'Ignorance' is the antonym of 'awareness' — awareness means knowing, ignorance means not knowing."
+},
+{
+  "id": 182,
+  "question": "The university provides excellent sports facilities for all students. The synonym of 'facilities' is ..........",
+  "code": "",
+  "language": "",
+  "options": [
+    "obstacles",
+    "problems",
+    "hindrances",
+    "resources"
+  ],
+  "correctAnswer": 3,
+  "explanation": "'Resources' is the closest synonym to 'facilities' — both refer to things provided to help achieve something."
+},
+{
+  "id": 183,
+  "question": "The workshop included very practical exercises. The synonym of 'practical' is ..........",
+  "code": "",
+  "language": "",
+  "options": [
+    "abstract",
+    "theoretical",
+    "realistic",
+    "fictional"
+  ],
+  "correctAnswer": 2,
+  "explanation": "'Realistic' is the closest synonym to 'practical' — both refer to real-world, applicable approaches."
+},
+{
+  "id": 184,
+  "question": "Volunteering was a very rewarding experience. The antonym of 'rewarding' is ..........",
+  "code": "",
+  "language": "",
+  "options": [
+    "fulfilling",
+    "helpful",
+    "motivating",
+    "frustrating"
+  ],
+  "correctAnswer": 3,
+  "explanation": "'Frustrating' is the antonym of 'rewarding' — rewarding means satisfying, frustrating means the opposite."
+},
+{
+  "id": 185,
+  "question": "She is a trusted advisor whom everyone trusts. The synonym of 'trusted' is ..........",
+  "code": "",
+  "language": "",
+  "options": [
+    "dishonest",
+    "doubtful",
+    "suspicious",
+    "reliable"
+  ],
+  "correctAnswer": 3,
+  "explanation": "'Reliable' is the closest synonym to 'trusted' — both mean dependable and worthy of confidence."
+},
+{
+  "id": 186,
+  "question": "Honesty is important because people expect leaders to behave in an ethical way. The synonym of 'ethical' is ......",
+  "code": "",
+  "language": "",
+  "options": [
+    "dishonest",
+    "corrupt",
+    "moral",
+    "unfair"
+  ],
+  "correctAnswer": 2,
+  "explanation": "'Moral' is the closest synonym to 'ethical' — both mean conforming to accepted standards of right behavior."
+}
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "question": "The ......... ecosystem includes plants, animals, and microorganisms living together.",
+    "code": "",
+    "language": "",
+    "options": ["urban", "forest", "digital"],
+    "correctAnswer": 1,
+    "explanation": "A forest ecosystem contains diverse plants and animals interdependent on each other."
+  },
+  {
+    "id": 2,
+    "question": "Deforestation has ......... the natural habitats of many endangered species.",
+    "code": "",
+    "language": "",
+    "options": ["improved", "destroyed", "created"],
+    "correctAnswer": 1,
+    "explanation": "Destroyed means to ruin or eliminate, which is what deforestation does to habitats."
+  },
+  {
+    "id": 3,
+    "question": "She is passionate about ......... the environment by reducing plastic waste.",
+    "code": "",
+    "language": "",
+    "options": ["harming", "protecting", "ignoring"],
+    "correctAnswer": 1,
+    "explanation": "Protecting means defending or keeping safe, appropriate for environmental conservation."
+  },
+  {
+    "id": 4,
+    "question": "The river's ......... has improved significantly since the new pollution control measures.",
+    "code": "",
+    "language": "",
+    "options": ["level", "quality", "depth"],
+    "correctAnswer": 1,
+    "explanation": "Water quality refers to the purity and safety of water for various uses."
+  },
+  {
+    "id": 5,
+    "question": "Climate change is a serious ......... that requires immediate global action.",
+    "code": "",
+    "language": "",
+    "options": ["joke", "threat", "benefit"],
+    "correctAnswer": 1,
+    "explanation": "Threat refers to a danger or risk, which climate change certainly poses."
+  },
+  {
+    "id": 6,
+    "question": "The national park serves as a ......... for endangered species and rare plants.",
+    "code": "",
+    "language": "",
+    "options": ["prison", "sanctuary", "marketplace"],
+    "correctAnswer": 1,
+    "explanation": "Sanctuary is a safe place of refuge and protection for wildlife."
+  },
+  {
+    "id": 7,
+    "question": "We must ......... natural resources for future generations to use responsibly.",
+    "code": "",
+    "language": "",
+    "options": ["waste", "conserve", "destroy"],
+    "correctAnswer": 1,
+    "explanation": "Conserve means to protect and use resources carefully and sustainably."
+  },
+  {
+    "id": 8,
+    "question": "Renewable energy sources like solar and wind are ......... alternatives to fossil fuels.",
+    "code": "",
+    "language": "",
+    "options": ["harmful", "expensive", "sustainable"],
+    "correctAnswer": 2,
+    "explanation": "Sustainable means able to be maintained long-term without harming the environment."
+  },
+  {
+    "id": 9,
+    "question": "The ......... of species is accelerating due to habitat loss and pollution.",
+    "code": "",
+    "language": "",
+    "options": ["growth", "extinction", "multiplication"],
+    "correctAnswer": 1,
+    "explanation": "Extinction is the permanent disappearance of a species from Earth."
+  },
+  {
+    "id": 10,
+    "question": "Recycling is one of the most effective ways to reduce our environmental ......... .",
+    "code": "",
+    "language": "",
+    "options": ["benefit", "footprint", "improvement"],
+    "correctAnswer": 1,
+    "explanation": "Footprint refers to the total environmental impact or effect someone has."
+  }
+]

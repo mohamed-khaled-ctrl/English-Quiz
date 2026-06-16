@@ -1,0 +1,1014 @@
+[
+  {
+    "id": 1,
+    "question": "I .............. four letters this evening. (Grammar: Present Perfect — Active)",
+    "code": "",
+    "language": "",
+    "options": ["have been writing", "have written", "have been written", "has been written"],
+    "correctAnswer": 1,
+    "explanation": "'Have written' is the Present Perfect Active — the subject (I) performed the action of writing the letters."
+  },
+  {
+    "id": 2,
+    "question": "Four letters .............. this evening. (Grammar: Present Perfect — Passive)",
+    "code": "",
+    "language": "",
+    "options": ["have been writing", "have written", "have been written", "has been written"],
+    "correctAnswer": 2,
+    "explanation": "'Have been written' is the Present Perfect Passive — the letters (plural) received the action."
+  },
+  {
+    "id": 3,
+    "question": "Eslam has gone to Sharm El-Sheikh. This means that ..............",
+    "code": "",
+    "language": "",
+    "options": ["he is still there", "he is no longer there", "he will be here", "he won't be there"],
+    "correctAnswer": 0,
+    "explanation": "'Has gone to' means the person traveled there and is still there — unlike 'has been to' which means they visited and returned."
+  },
+  {
+    "id": 4,
+    "question": "Eslam has been to Sharm El-Sheikh. This means that ..............",
+    "code": "",
+    "language": "",
+    "options": ["he is still there", "he is no longer there", "he will be there", "he won't be there"],
+    "correctAnswer": 1,
+    "explanation": "'Has been to' means he visited and came back — so he is no longer there. Unlike 'has gone to' which means he is still there."
+  },
+  {
+    "id": 5,
+    "question": "I .............. my pencil; I am unable to do exercises.",
+    "code": "",
+    "language": "",
+    "options": ["lost", "had lost", "have lost", "have been losing"],
+    "correctAnswer": 2,
+    "explanation": "'Have lost' (Present Perfect) is used because the effect is still felt now — he still doesn't have the pencil."
+  },
+  {
+    "id": 6,
+    "question": "I .............. you seven times this morning. Where have you been?",
+    "code": "",
+    "language": "",
+    "options": ["have called", "have been calling", "had called", "was calling"],
+    "correctAnswer": 1,
+    "explanation": "'Have been calling' (Present Perfect Continuous) emphasizes the repeated action over a period of time this morning."
+  },
+  {
+    "id": 7,
+    "question": "He .............. feeling well recently. I'm afraid.",
+    "code": "",
+    "language": "",
+    "options": ["has been", "was", "hasn't been", "didn't"],
+    "correctAnswer": 2,
+    "explanation": "'Hasn't been' is correct — 'recently' with a negative context uses Present Perfect to describe a state up to now."
+  },
+  {
+    "id": 8,
+    "question": "How terrible! My friend Ali .............. an awful accident.",
+    "code": "",
+    "language": "",
+    "options": ["was having", "has been", "had", "has had"],
+    "correctAnswer": 3,
+    "explanation": "'Has had' (Present Perfect) is used to describe a recent event with a present relevance — the accident just happened."
+  },
+  {
+    "id": 9,
+    "question": "The phone hasn't rung .............. the last three hours.",
+    "code": "",
+    "language": "",
+    "options": ["for", "since", "already", "during"],
+    "correctAnswer": 0,
+    "explanation": "'For' is used with a period of time (three hours), while 'since' is used with a point in time."
+  },
+  {
+    "id": 10,
+    "question": "I haven't seen Alaa .............. the last time we met in the village.",
+    "code": "",
+    "language": "",
+    "options": ["while", "when", "since", "for"],
+    "correctAnswer": 2,
+    "explanation": "'Since' is used with a specific point in time — 'the last time we met' is a point, not a duration."
+  },
+  {
+    "id": 11,
+    "question": "My father has lived in New York .............. 2023 but my mother travelled to London .............. 2024.",
+    "code": "",
+    "language": "",
+    "options": ["in / since", "since / in", "by / since", "since / by"],
+    "correctAnswer": 1,
+    "explanation": "'Since 2023' marks a point in time with Present Perfect; 'in 2024' is used with Simple Past for a completed action."
+  },
+  {
+    "id": 12,
+    "question": "The shop has been open .............. o'clock. We have sold forty cupcakes ..............",
+    "code": "",
+    "language": "",
+    "options": ["since / so far", "already / yet", "for / just", "always / lately"],
+    "correctAnswer": 0,
+    "explanation": "'Since' + point in time (o'clock), and 'so far' means up to this moment — both fit Present Perfect context."
+  },
+  {
+    "id": 13,
+    "question": "A: .............. have you played basketball? B: I have played basketball .............. eight years.",
+    "code": "",
+    "language": "",
+    "options": ["When / since", "What time / yet", "How long / for", "How much / so far"],
+    "correctAnswer": 2,
+    "explanation": "'How long' asks about duration, and 'for' is used with a period of time (eight years)."
+  },
+  {
+    "id": 14,
+    "question": "Asmaa and Omar .............. married .............. last March.",
+    "code": "",
+    "language": "",
+    "options": ["have been / since", "have been / for", "have had / since", "were / since"],
+    "correctAnswer": 0,
+    "explanation": "'Have been married since' — 'since' is used with a specific point in time (last March)."
+  },
+  {
+    "id": 15,
+    "question": "I want to know .............. you have studied English.",
+    "code": "",
+    "language": "",
+    "options": ["how long ago", "since how long", "for when", "for how long"],
+    "correctAnswer": 3,
+    "explanation": "'For how long' is the correct phrase to ask about the duration of an action in indirect questions."
+  },
+  {
+    "id": 16,
+    "question": "Have you finished your homework ..............? You are too slow.",
+    "code": "",
+    "language": "",
+    "options": ["ever", "already", "yet", "just"],
+    "correctAnswer": 2,
+    "explanation": "'Yet' is used in questions and negatives to ask if something expected has happened by now."
+  },
+  {
+    "id": 17,
+    "question": "Amazing! Have you finished your exam ..............? Excellent.",
+    "code": "",
+    "language": "",
+    "options": ["just", "already", "yet", "almost"],
+    "correctAnswer": 1,
+    "explanation": "'Already' in questions expresses surprise that something happened sooner than expected."
+  },
+  {
+    "id": 18,
+    "question": "That's the first time he .............. a comedy play.",
+    "code": "",
+    "language": "",
+    "options": ["has never watched", "has ever watched", "to watch", "watching"],
+    "correctAnswer": 1,
+    "explanation": "'Has ever watched' — after 'the first time', we use Present Perfect with 'ever' to indicate this is a new experience."
+  },
+  {
+    "id": 19,
+    "question": "That's the first time for him .............. a comedy play.",
+    "code": "",
+    "language": "",
+    "options": ["has never watched", "has ever watched", "to watch", "watching"],
+    "correctAnswer": 2,
+    "explanation": "'To watch' — after 'the first time for him', an infinitive is used because 'for him' shifts the structure."
+  },
+  {
+    "id": 20,
+    "question": "That's the best presentation ..............",
+    "code": "",
+    "language": "",
+    "options": ["I never heard", "I didn't hear", "I used to hear", "I've ever heard"],
+    "correctAnswer": 3,
+    "explanation": "'I've ever heard' — superlatives with 'the best/worst' are followed by Present Perfect with 'ever'."
+  },
+  {
+    "id": 21,
+    "question": "I .............. a cigarette for eight years.",
+    "code": "",
+    "language": "",
+    "options": ["have smoked", "haven't smoked", "didn't smoke", "smoked"],
+    "correctAnswer": 1,
+    "explanation": "'Haven't smoked' — the context implies stopping smoking, so Present Perfect negative with 'for' expresses this ongoing state."
+  }, {
+    "id": 22,
+    "question": "What .......... is still a secret; you needn't worry.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "has been sold",
+      "has said",
+      "have you said",
+      "had been said"
+    ],
+    "correctAnswer": 2,
+    "explanation": "In this context, 'What have you said' functions as a noun clause acting as the subject of the sentence. While 'What you have said' is more standard, 'have you said' is the provided option that fits the structure of a noun clause subject here."
+  },
+  {
+    "id": 23,
+    "question": "No one .......... spoken to me like that before.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "have never",
+      "has never",
+      "has ever",
+      "have ever"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'No one' is a singular subject that already implies a negative, so 'has ever' is used to complete the present perfect tense without creating a double negative."
+  },
+  {
+    "id": 24,
+    "question": "A number of evergreen trees .......... in the new farm, over the last few decades.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "were planted",
+      "has been planted",
+      "have been planted",
+      "was planted"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The phrase 'A number of' is followed by a plural noun and requires a plural verb ('have'). 'Over the last few decades' indicates the present perfect tense in the passive voice."
+  },
+  {
+    "id": 25,
+    "question": "A: Your brother looks very tired. B: This is because he .......... for two nights.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "hasn't slept",
+      "wasn't sleeping",
+      "hadn't slept",
+      "doesn't sleep"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The present perfect tense is used to connect a past action (not sleeping) with a present result (looking tired)."
+  },
+  {
+    "id": 26,
+    "question": "Sorry for being late, Sir. Please, let me in; I .......... in very bad traffic.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "have been",
+      "have gone",
+      "was",
+      "had"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Have been' is used here to describe a state that has just finished and has a direct impact on the present situation (being late)."
+  },
+  {
+    "id": 27,
+    "question": "It's only the second time I .......... a football match in a stadium.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "saw",
+      "see",
+      "have seen",
+      "had seen"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Phrases like 'It is the first/second time...' are typically followed by the present perfect tense."
+  },
+  {
+    "id": 28,
+    "question": "Scientists .......... ways to isolate genes in the last few years.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "were developing",
+      "have developed",
+      "have been developed",
+      "develops"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'In the last few years' is a time marker for the present perfect tense, indicating actions that occurred at an unspecified time in the recent past."
+  },
+  {
+    "id": 29,
+    "question": "We .......... in Tanta for five years only. Now, we are living in Alexandria.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "lived",
+      "have lived",
+      "live",
+      "had lived"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The past simple ('lived') is used because the action of living in Tanta is completed and no longer true, as they now live in Alexandria."
+  },
+  {
+    "id": 30,
+    "question": "Wonderful! A new school .......... in our village recently.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "has been built",
+      "has built",
+      "had been built",
+      "had been building"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Recently' suggests the present perfect tense, and since a school cannot build itself, the passive voice ('has been built') is required."
+  },
+  {
+    "id": 31,
+    "question": ".......... my graduation party, I have worked in this factory.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "For",
+      "Since",
+      "While",
+      "During"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Since' is used to mark the specific point in time when an action started that continues into the present."
+  },
+  {
+    "id": 32,
+    "question": "Since this morning, I .......... five cups of coffee.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "have drunk",
+      "drank",
+      "have been drinking",
+      "drink"
+    ],
+    "correctAnswer": 0,
+    "explanation": "When stating the number of times or the quantity completed (five cups), the present perfect simple is used instead of the continuous form."
+  },
+  {
+    "id": 33,
+    "question": "No information .......... to the new staff yet.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "has given",
+      "have been given",
+      "has been given",
+      "hasn't been given"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Information' is an uncountable noun requiring a singular verb. The sentence is in the passive voice, and 'yet' indicates the present perfect tense."
+  },
+  {
+    "id": 34,
+    "question": "It .......... for a long time, so the weather .......... very hot and dry up to now.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "hasn't rained / has been",
+      "hasn't rained / has had",
+      "didn't rain / will be",
+      "hasn't been rained / was"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Both 'for a long time' and 'up to now' are markers for the present perfect tense, linking the lack of rain and the resulting hot weather to the present."
+  },
+  {
+    "id": 35,
+    "question": "I .......... many relatives recently.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "have met",
+      "have been met",
+      "had been meeting",
+      "has met"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The subject 'I' takes 'have', and 'recently' indicates the present perfect tense for a recently completed action."
+  },
+  {
+    "id": 36,
+    "question": "The village streets are muddy because it .......... all night.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "had rained",
+      "has been raining",
+      "had been raining",
+      "will be raining"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The present perfect continuous ('has been raining') is used to describe an action that lasted for a duration and has a visible result in the present (muddy streets)."
+  }, {
+    "id": 37,
+    "question": "She .......... three cups of tea this evening.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "drink",
+      "has drunk",
+      "has been drunk",
+      "has been drinking"
+    ],
+    "correctAnswer": 1,
+    "explanation": "When specifying the number of items completed (three cups), the present perfect simple ('has drunk') is used rather than the continuous form."
+  },
+  {
+    "id": 38,
+    "question": "A lot of roads in Port Said .......... recently.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "have paved",
+      "have been paved",
+      "is being paved",
+      "had been paved"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The subject 'A lot of roads' is plural and the action is passive (roads don't pave themselves). 'Recently' indicates the present perfect tense, so 'have been paved' is correct."
+  },
+  {
+    "id": 39,
+    "question": "Fatma .......... her assignment, so she can sleep now.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "has done",
+      "has been done",
+      "has been doing",
+      "has made"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The present perfect simple ('has done') is used to indicate a completed action with a result in the present (she can sleep now)."
+  },
+  {
+    "id": 40,
+    "question": "Sama .......... English for seven years now.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "studied",
+      "has studied",
+      "has been studied",
+      "has been studying"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The present perfect continuous ('has been studying') is used for an action that started in the past and is still continuing ('now')."
+  },
+  {
+    "id": 41,
+    "question": "My children .......... their dinner, so they are full.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "have been",
+      "have had",
+      "have been having",
+      "have been had"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The present perfect simple ('have had') indicates a completed action with a present result (they are full)."
+  },
+  {
+    "id": 42,
+    "question": "Everybody .......... a chance to talk in the conference.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "have been given",
+      "have been giving",
+      "has given",
+      "has been given"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Everybody' is a singular subject. The passive voice ('has been given') is needed because they are the recipients of the chance."
+  },
+  {
+    "id": 43,
+    "question": "Amin .......... all his exams and is going to start university next month.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "has passed",
+      "has been passing",
+      "passes",
+      "will be passing"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The present perfect simple ('has passed') is used for a completed action that allows for a future plan (starting university)."
+  },
+  {
+    "id": 44,
+    "question": "He .......... his homework for 3 hours and he hasn't finished yet.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "had done",
+      "had been doing",
+      "has been done",
+      "has been doing"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The present perfect continuous ('has been doing') is used for an action that started in the past, continued for a duration, and is still in progress."
+  },
+  {
+    "id": 45,
+    "question": "They .......... their villa for 30 years.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "have owned",
+      "have been owned",
+      "have been owning",
+      "had been owning"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Own' is a stative verb and is not typically used in the continuous form. Therefore, the present perfect simple ('have owned') is used."
+  },
+  {
+    "id": 46,
+    "question": "Oh! My phone .......... What should I do?",
+    "code": "",
+    "language": "English",
+    "options": [
+      "had lost",
+      "has been losing",
+      "has been lost",
+      "has lost"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The passive voice in the present perfect ('has been lost') is used here to describe the state of the phone having been lost recently."
+  },
+  {
+    "id": 47,
+    "question": "A truck .......... into a van by the road recently.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "crashed",
+      "has been crashing",
+      "has been crashed",
+      "has crashed"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Recently' indicates the present perfect tense. 'Crash' is an active verb here, so 'has crashed' is correct."
+  },
+  {
+    "id": 48,
+    "question": "He .......... of solving this problem all day.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "has been thinking",
+      "had thought",
+      "has thought",
+      "has been thought"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The present perfect continuous ('has been thinking') emphasizes the duration of the mental activity ('all day')."
+  },
+  {
+    "id": 49,
+    "question": "Omar .......... these friends for ten years.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "had been knowing",
+      "has been knowing",
+      "has known",
+      "has been known"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Know' is a stative verb and is not used in the continuous form. The present perfect simple ('has known') is correct."
+  },
+  {
+    "id": 50,
+    "question": "She .......... her leg, so she can't walk to work.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "has hurt",
+      "had been hurt",
+      "has been hurt",
+      "has been hurting"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The present perfect simple ('has hurt') is used for a past action with a current result (she can't walk)."
+  },
+  {
+    "id": 51,
+    "question": "How terrible! My friend Adel .......... an awful accident.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "having",
+      "had had",
+      "had",
+      "has had"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The present perfect ('has had') is used to report recent news or events."
+  }, {
+    "id": 52,
+    "question": "Her eyes are red because she ..........",
+    "code": "",
+    "language": "English",
+    "options": [
+      "cried",
+      "has been cried",
+      "has been crying",
+      "had been crying"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The present perfect continuous ('has been crying') is used to describe a recent activity that has a visible result in the present (red eyes)."
+  },
+  {
+    "id": 53,
+    "question": "My uncle .......... a serious lung disease since he got infected with coronavirus.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "has been",
+      "had had",
+      "has been having",
+      "has had"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The present perfect simple ('has had') is used with 'since' to describe a state that began in the past and continues to the present."
+  },
+  {
+    "id": 54,
+    "question": "Ahmed broke his leg and has to stay in bed, so he .......... a lot of films recently!",
+    "code": "",
+    "language": "English",
+    "options": [
+      "is watching",
+      "has been watching",
+      "was watching",
+      "will be watching"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Recently' and the current situation (staying in bed) suggest the present perfect continuous ('has been watching') to emphasize the ongoing activity."
+  },
+  {
+    "id": 55,
+    "question": "How long .......... English? . For 10 years.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "you have been learning",
+      "did you learn",
+      "have you been learning",
+      "have you been learnt"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'How long' is typically used with the present perfect continuous ('have you been learning') to ask about the duration of an action that is still ongoing."
+  },
+  {
+    "id": 56,
+    "question": "My uncle .......... as a medical representative for 10 years. He really enjoys his job.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "worked",
+      "has been working",
+      "has worked",
+      "had worked"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The present perfect ('has worked' or 'has been working') is used for an action that started in the past and continues. 'Has worked' is a standard choice here, often interchangeable with 'has been working' for long-term jobs."
+  },
+  {
+    "id": 57,
+    "question": "My uncle .......... as a medical representative for 10 years. He is retired now.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "worked",
+      "has been working",
+      "has worked",
+      "had worked"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Since he is retired now, the action of working is completed and belongs to the past. Therefore, the past simple ('worked') is used."
+  },
+  {
+    "id": 58,
+    "question": "I have never met my close friend .......... the last time we quarreled.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "for",
+      "since",
+      "already",
+      "yet"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Since' is used to indicate the starting point of a period of time (the last time they quarreled)."
+  },
+  {
+    "id": 59,
+    "question": "He .......... eaten Italian food before; it's his first time to try it.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "has ever",
+      "has never",
+      "has already",
+      "has"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Has never' is used to indicate that an action has not occurred at any time before the present."
+  },
+  {
+    "id": 60,
+    "question": "Unfortunately, I haven't visited my village since I .......... abroad 5 years ago.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "travel",
+      "travelling",
+      "have travelled",
+      "travelled"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The clause after 'since' when referring to a specific point in the past takes the past simple ('travelled')."
+  },
+  {
+    "id": 61,
+    "question": ".......... did you start to live here?",
+    "code": "",
+    "language": "English",
+    "options": [
+      "How long",
+      "For how long",
+      "How long ago",
+      "How long since"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'How long ago' is used with the past simple ('did you start') to ask about a specific point in time in the past."
+  },
+  {
+    "id": 62,
+    "question": ".......... have you lived here?",
+    "code": "",
+    "language": "English",
+    "options": [
+      "How long",
+      "Since how long",
+      "How long ago",
+      "How long since"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'How long' is used with the present perfect ('have you lived') to ask about the duration of an action up to the present."
+  },
+  {
+    "id": 63,
+    "question": "I miss you so much. I haven't seen you ..........",
+    "code": "",
+    "language": "English",
+    "options": [
+      "since ages",
+      "for ages",
+      "ages ago",
+      "last ages"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The phrase 'for ages' is a common idiom used with the present perfect to mean 'for a very long time'."
+  },
+  {
+    "id": 64,
+    "question": "“He works here since 2011” Which of the following corrects the mistake in this sentence?",
+    "code": "",
+    "language": "English",
+    "options": [
+      "works -> has worked",
+      "since -> for",
+      "works -> worked",
+      "here -> there"
+    ],
+    "correctAnswer": 0,
+    "explanation": "With 'since 2011', the present perfect ('has worked') must be used instead of the present simple ('works')."
+  },
+  {
+    "id": 65,
+    "question": "What is the best way to complete this sentence? . “Amr is the smartest student ..........”.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "I have never seen",
+      "I have ever seen",
+      "I haven't ever seen",
+      "we haven't ever seen"
+    ],
+    "correctAnswer": 1,
+    "explanation": "After a superlative ('the smartest'), the present perfect with 'ever' ('I have ever seen') is used for emphasis."
+  },
+  {
+    "id": 66,
+    "question": "Which of the following is structurally correct?",
+    "code": "",
+    "language": "English",
+    "options": [
+      "It is a week since I last saw him.",
+      "It had been a week since I last saw him.",
+      "It is a week since I just saw him.",
+      "It is yesterday since I last saw him."
+    ],
+    "correctAnswer": 0,
+    "explanation": "The structure 'It is + [period of time] + since + [past simple]' is the correct way to express the time elapsed since an event."
+  },
+  {
+    "id": 67,
+    "question": "Which sentence means Aya is no longer in Alex?",
+    "code": "",
+    "language": "English",
+    "options": [
+      "Aya has gone to Alex.",
+      "Aya has been to Alex.",
+      "Aya has been in Alex for nearly a month.",
+      "Aya has just arrived in Alex."
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Has been to' means someone went to a place and has already returned, whereas 'has gone to' means they are still there."
+  },
+  {
+    "id": 68,
+    "question": "Complete the sentence: '............... such a brilliant artist.'",
+    "code": "",
+    "language": "English",
+    "options": [
+      "I had ever seen",
+      "We haven't never known",
+      "Mariam has never seen",
+      "Yousef has ever seen"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Never' is used correctly with Present Perfect. The other options are grammatically incorrect."
+  },
+  {
+    "id": 69,
+    "question": "Identify the correct sentence(s):",
+    "code": "",
+    "language": "English",
+    "options": [
+      "Hamdy has just left the office.",
+      "Nada has recently seen her doctor.",
+      "Rawan hasn't visited any relatives lately.",
+      "All the above"
+    ],
+    "correctAnswer": 3,
+    "explanation": "All three sentences correctly use Present Perfect with time expressions."
+  },
+  {
+    "id": 70,
+    "question": "Which of the following gives a similar meaning to 'He arrived a moment ago'?",
+    "code": "",
+    "language": "English",
+    "options": [
+      "He has just arrived.",
+      "He just has arrived.",
+      "He has arrived already.",
+      "He has already arrived."
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Just' indicates a very recent action."
+  },
+  {
+    "id": 71,
+    "question": "Which sentence is grammatically correct?",
+    "code": "",
+    "language": "English",
+    "options": [
+      "Mr Khaled has already been got better.",
+      "Mr Khaled has worked here for 2004.",
+      "Mr Khaled has retired in 2012.",
+      "I have known Mr Khaled for as long as I can remember."
+    ],
+    "correctAnswer": 3,
+    "explanation": "The fourth sentence correctly uses Present Perfect with 'for'."
+  },
+  {
+    "id": 72,
+    "question": "Which sentence is grammatically correct?",
+    "code": "",
+    "language": "English",
+    "options": [
+      "My daughter has been shopping the other day.",
+      "I have travelled to Alex three days ago.",
+      "Remas has joined secondary school in 2025.",
+      "I have lived here in Cairo since 2018."
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Since 2018' correctly matches Present Perfect."
+  },
+  {
+    "id": 73,
+    "question": "Complete the sentence: '............... I'm going to shower and go to bed'.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "As soon as I have been arriving home",
+      "Once I have arrived home",
+      "After I will be arriving home",
+      "When I will arrive home"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Once I have arrived home' is the correct future time clause."
+  },
+  {
+    "id": 74,
+    "question": "Identify the correct sentence:",
+    "code": "",
+    "language": "English",
+    "options": [
+      "The room is looking clean; Basma has been cleaning it.",
+      "The room looks clean; Basma has cleaned it.",
+      "The room looked clean; Basma has been cleaning it.",
+      "The room looks clean; Basma had been cleaning it."
+    ],
+    "correctAnswer": 1,
+    "explanation": "The sentence is grammatically correct and logically consistent."
+  },
+  {
+    "id": 75,
+    "question": "Which of the following sentences uses the Present Perfect Continuous correctly?",
+    "code": "",
+    "language": "English",
+    "options": [
+      "Hamdy has finished his homework.",
+      "Yousef has been studying for three hours.",
+      "Amr has finished doing his homework.",
+      "Kerolos studies since morning."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Present Perfect Continuous = has/have been + verb-ing."
+  },
+  {
+    "id": 76,
+    "question": "Which of the following is the most appropriate passive voice form of: 'I have been planting a tree'?",
+    "code": "",
+    "language": "English",
+    "options": [
+      "A tree has been planted by me.",
+      "A tree has been being planted by me.",
+      "A tree was planted by me.",
+      "A tree has planted by me."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Passive form of Present Perfect Continuous is 'has been being + past participle'."
+  },
+  {
+    "id": 77,
+    "question": "Complete the sentence: 'Since 2019, ...............'.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "I have worked with this team.",
+      "I have been working with this team.",
+      "I had worked with this team.",
+      "a & b"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Both Present Perfect and Present Perfect Continuous can be used with 'since 2019'."
+  },
+  {
+    "id": 78,
+    "question": "What is the best way to complete this sentence? 'Rancy is over the moon as ...............'.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "she has been passing her exams",
+      "she has passed her exams",
+      "she hasn't been passing her exams",
+      "she hasn't passed her exams"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Over the moon' means extremely happy."
+  },
+  {
+    "id": 79,
+    "question": "Which sentence is grammatically correct?",
+    "code": "",
+    "language": "English",
+    "options": [
+      "The tank has been containing 50 litres of petrol.",
+      "My mum's food has been tasting delicious.",
+      "When I was a child, I have been weak and skinny.",
+      "Mum has been doing the housework since we left for school."
+    ],
+    "correctAnswer": 3,
+    "explanation": "The last sentence correctly uses Present Perfect Continuous."
+  },
+  {
+    "id": 80,
+    "question": "Which of the following sentences is structurally correct?",
+    "code": "",
+    "language": "English",
+    "options": [
+      "Alaa has been eating three apples.",
+      "Aya has been drinking two glasses of lemonade.",
+      "Nada has received three CVs up till now.",
+      "Basmala has been breaking two glasses today."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Receiving a counted result fits Present Perfect better than Continuous."
+  }
+]

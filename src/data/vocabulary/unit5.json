@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "question": "The ......... provided clear explanations and helpful feedback on my assignments.",
+    "code": "",
+    "language": "",
+    "options": ["instructor", "student", "janitor"],
+    "correctAnswer": 0,
+    "explanation": "An instructor is a teacher who explains lessons and provides feedback to students."
+  },
+  {
+    "id": 2,
+    "question": "She has a strong ......... for mathematics and consistently scores well on exams.",
+    "code": "",
+    "language": "",
+    "options": ["weakness", "aptitude", "difficulty"],
+    "correctAnswer": 1,
+    "explanation": "Aptitude means natural ability or talent in a particular field, like mathematics."
+  },
+  {
+    "id": 3,
+    "question": "The ......... required hours of research and careful analysis before submission.",
+    "code": "",
+    "language": "",
+    "options": ["exam", "thesis", "quiz"],
+    "correctAnswer": 1,
+    "explanation": "A thesis is a major academic research project that requires extensive work."
+  },
+  {
+    "id": 4,
+    "question": "He decided to ......... his knowledge by taking advanced courses in his field.",
+    "code": "",
+    "language": "",
+    "options": ["forget", "expand", "limit"],
+    "correctAnswer": 1,
+    "explanation": "Expand means to make larger or increase, which is appropriate for growing knowledge."
+  },
+  {
+    "id": 5,
+    "question": "The school provides a comprehensive ......... that covers science, arts, and languages.",
+    "code": "",
+    "language": "",
+    "options": ["building", "curriculum", "staff"],
+    "correctAnswer": 1,
+    "explanation": "A curriculum is the set of courses and subjects offered by an educational institution."
+  },
+  {
+    "id": 6,
+    "question": "She worked hard to ......... her goals of becoming a doctor by studying medicine.",
+    "code": "",
+    "language": "",
+    "options": ["abandon", "achieve", "avoid"],
+    "correctAnswer": 1,
+    "explanation": "Achieve means to accomplish or reach a goal through effort."
+  },
+  {
+    "id": 7,
+    "question": "The ......... between the lecture notes and the textbook helped clarify difficult concepts.",
+    "code": "",
+    "language": "",
+    "options": ["difference", "connection", "disconnect"],
+    "correctAnswer": 1,
+    "explanation": "A connection between different learning materials helps students understand better."
+  },
+  {
+    "id": 8,
+    "question": "His ......... in the essay competition earned him recognition and a scholarship.",
+    "code": "",
+    "language": "",
+    "options": ["failure", "success", "attempt"],
+    "correctAnswer": 1,
+    "explanation": "Success in competition resulted in recognition and a scholarship."
+  },
+  {
+    "id": 9,
+    "question": "The ......... encouraged critical thinking and asked students to analyze information deeply.",
+    "code": "",
+    "language": "",
+    "options": ["examination", "lecture", "break"],
+    "correctAnswer": 1,
+    "explanation": "A lecture is a teaching session where instructors present and discuss material."
+  },
+  {
+    "id": 10,
+    "question": "She received a ......... for her outstanding academic performance throughout the year.",
+    "code": "",
+    "language": "",
+    "options": ["punishment", "scholarship", "warning"],
+    "correctAnswer": 1,
+    "explanation": "A scholarship is an award given to students for excellent academic achievement."
+  }
+]

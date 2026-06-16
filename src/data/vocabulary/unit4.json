@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "question": "The ......... temperature dropped below freezing, and ice formed on the roads.",
+    "code": "",
+    "language": "",
+    "options": ["mild", "moderate", "frigid"],
+    "correctAnswer": 2,
+    "explanation": "Frigid means extremely cold, which matches the context of freezing temperatures and ice formation."
+  },
+  {
+    "id": 2,
+    "question": "During the summer ......... , the plants need more water to survive the heat.",
+    "code": "",
+    "language": "",
+    "options": ["season", "drought", "monsoon"],
+    "correctAnswer": 1,
+    "explanation": "A drought is an extended period of abnormally low rainfall causing water shortage, common in summer."
+  },
+  {
+    "id": 3,
+    "question": "The ......... sky indicated that a severe storm was approaching the coast.",
+    "code": "",
+    "language": "",
+    "options": ["clear", "bright", "ominous"],
+    "correctAnswer": 2,
+    "explanation": "Ominous means giving the impression that something bad or harmful is going to happen."
+  },
+  {
+    "id": 4,
+    "question": "The autumn leaves turned brilliant shades of red and gold before ......... to the ground.",
+    "code": "",
+    "language": "",
+    "options": ["flying", "falling", "floating"],
+    "correctAnswer": 1,
+    "explanation": "Falling describes leaves dropping from trees, which is a characteristic of autumn."
+  },
+  {
+    "id": 5,
+    "question": "The heavy ......... made it dangerous to drive on the highways yesterday.",
+    "code": "",
+    "language": "",
+    "options": ["wind", "snow", "rain"],
+    "correctAnswer": 2,
+    "explanation": "Heavy rain creates slippery road conditions and reduces visibility, making driving dangerous."
+  },
+  {
+    "id": 6,
+    "question": "The ......... weather was perfect for an outdoor picnic at the park.",
+    "code": "",
+    "language": "",
+    "options": ["rainy", "humid", "pleasant"],
+    "correctAnswer": 2,
+    "explanation": "Pleasant weather means comfortable and agreeable conditions, ideal for outdoor activities."
+  },
+  {
+    "id": 7,
+    "question": "A thick ......... rolled in from the ocean, reducing visibility to just a few meters.",
+    "code": "",
+    "language": "",
+    "options": ["cloud", "fog", "dust"],
+    "correctAnswer": 1,
+    "explanation": "Fog is a dense layer of suspended water vapor that reduces visibility significantly."
+  },
+  {
+    "id": 8,
+    "question": "The spring ......... brought new life to the dormant flowers and trees.",
+    "code": "",
+    "language": "",
+    "options": ["frost", "thaw", "freeze"],
+    "correctAnswer": 1,
+    "explanation": "A thaw is the warming period in spring when ice and snow melt, allowing new growth."
+  },
+  {
+    "id": 9,
+    "question": "The winter ......... lasted for three days without stopping.",
+    "code": "",
+    "language": "",
+    "options": ["hail", "blizzard", "breeze"],
+    "correctAnswer": 1,
+    "explanation": "A blizzard is a severe winter storm with heavy snow and strong wind."
+  },
+  {
+    "id": 10,
+    "question": "The ......... rays of the summer sun felt warm on my skin.",
+    "code": "",
+    "language": "",
+    "options": ["cold", "bright", "dim"],
+    "correctAnswer": 1,
+    "explanation": "Bright rays describe the intense light from the summer sun."
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "question": "The museum's ......... collection includes masterpieces from renowned artists worldwide.",
+    "code": "",
+    "language": "",
+    "options": ["sports", "art", "scientific"],
+    "correctAnswer": 1,
+    "explanation": "An art collection consists of valuable paintings, sculptures, and other artistic works."
+  },
+  {
+    "id": 2,
+    "question": "She has great ......... for classical music and attends concerts regularly.",
+    "code": "",
+    "language": "",
+    "options": ["dislike", "appreciation", "fear"],
+    "correctAnswer": 1,
+    "explanation": "Appreciation refers to recognition and enjoyment of something's value and beauty."
+  },
+  {
+    "id": 3,
+    "question": "The theater ......... was packed with enthusiastic audiences eager to see the new play.",
+    "code": "",
+    "language": "",
+    "options": ["kitchen", "performance", "parking"],
+    "correctAnswer": 1,
+    "explanation": "A performance is a presentation of acting, music, or dance for an audience."
+  },
+  {
+    "id": 4,
+    "question": "The painter used vibrant colors to ......... the emotional intensity of the scene.",
+    "code": "",
+    "language": "",
+    "options": ["hide", "portray", "ignore"],
+    "correctAnswer": 1,
+    "explanation": "Portray means to represent or depict something in a particular way."
+  },
+  {
+    "id": 5,
+    "question": "She studied ......... in college and now works as a professional dancer.",
+    "code": "",
+    "language": "",
+    "options": ["mathematics", "dance", "engineering"],
+    "correctAnswer": 1,
+    "explanation": "Dance is an art form expressing ideas and emotions through movement."
+  },
+  {
+    "id": 6,
+    "question": "The ......... exhibition showcased contemporary works from emerging artists.",
+    "code": "",
+    "language": "",
+    "options": ["food", "art", "sports"],
+    "correctAnswer": 1,
+    "explanation": "An art exhibition is a public display of artistic works for viewing and appreciation."
+  },
+  {
+    "id": 7,
+    "question": "The symphony orchestra's ......... was magnificent and moved the entire audience.",
+    "code": "",
+    "language": "",
+    "options": ["silence", "performance", "announcement"],
+    "correctAnswer": 1,
+    "explanation": "A performance refers to the execution and presentation of music by musicians."
+  },
+  {
+    "id": 8,
+    "question": "He is a talented ......... who has written several bestselling novels.",
+    "code": "",
+    "language": "",
+    "options": ["athlete", "author", "chef"],
+    "correctAnswer": 1,
+    "explanation": "An author is a person who writes books, stories, or literary works."
+  },
+  {
+    "id": 9,
+    "question": "The ......... of the ancient sculpture was remarkable considering its age.",
+    "code": "",
+    "language": "",
+    "options": ["weight", "craftsmanship", "color"],
+    "correctAnswer": 1,
+    "explanation": "Craftsmanship refers to skill and quality in making or creating something."
+  },
+  {
+    "id": 10,
+    "question": "The movie's ......... was so powerful that many viewers were deeply moved.",
+    "code": "",
+    "language": "",
+    "options": ["length", "narrative", "budget"],
+    "correctAnswer": 1,
+    "explanation": "A narrative is the story or plot that forms the basis of a creative work."
+  }
+]

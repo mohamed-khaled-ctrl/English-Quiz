@@ -1,0 +1,1922 @@
+[
+  {
+    "id": 81,
+    "question": "Fish lives in oceans, ............... it?",
+    "code": "",
+    "language": "",
+    "options": [
+      "do",
+      "does",
+      "don't",
+      "doesn't"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Positive statement → negative tag. 'Fish' is treated as singular here."
+  },
+  {
+    "id": 82,
+    "question": "Fish doesn't live in deserts, ............... it?",
+    "code": "",
+    "language": "",
+    "options": [
+      "do",
+      "does",
+      "don't",
+      "doesn't"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Negative statement → positive tag."
+  },
+  {
+    "id": 83,
+    "question": "Khaled ............... in Giza, doesn't he?",
+    "code": "",
+    "language": "",
+    "options": [
+      "live",
+      "lives",
+      "lived",
+      "doesn't live"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The tag 'doesn't he?' requires a positive present simple statement."
+  },
+  {
+    "id": 84,
+    "question": "Nada is a hard-working student, ............... ?",
+    "code": "",
+    "language": "",
+    "options": [
+      "is Nada",
+      "isn't Nada",
+      "is she",
+      "isn't she"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Positive statement → negative tag."
+  },
+  {
+    "id": 85,
+    "question": "Amin ............... in Assiut, does he?",
+    "code": "",
+    "language": "",
+    "options": [
+      "live",
+      "lives",
+      "lived",
+      "doesn't live"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Positive tag 'does he?' requires a negative statement."
+  },
+  {
+    "id": 86,
+    "question": "My little brother read a short story, ............... ?",
+    "code": "",
+    "language": "",
+    "options": [
+      "does he",
+      "doesn't he",
+      "didn't he",
+      "isn't he"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Read' here is past simple, so the tag is 'didn't he?'."
+  },
+  {
+    "id": 87,
+    "question": "Amr has won the gold medal, ............... he?",
+    "code": "",
+    "language": "",
+    "options": [
+      "has",
+      "has not",
+      "hasn't",
+      "b & c"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Positive Present Perfect statement → negative tag 'hasn't he?'."
+  },
+  {
+    "id": 88,
+    "question": "Alaa is intelligent, isn't ............... ?",
+    "code": "",
+    "language": "",
+    "options": [
+      "she",
+      "Alaa",
+      "her",
+      "hers"
+    ],
+    "correctAnswer": 0,
+    "explanation": "After 'isn't' we use the subject pronoun."
+  },
+  {
+    "id": 89,
+    "question": "We shall be waiting for a bus from 2 till 3, ............... ?",
+    "code": "",
+    "language": "",
+    "options": [
+      "shan't we",
+      "shall not we",
+      "will not we",
+      "wouldn't we"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The correct tag for 'shall' is 'shan't we?'."
+  },
+  {
+    "id": 90,
+    "question": "Jana has had lunch, ............... she?",
+    "code": "",
+    "language": "",
+    "options": [
+      "has",
+      "hasn't",
+      "does",
+      "doesn't"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Positive Present Perfect statement → negative tag."
+  },
+  {
+    "id": 91,
+    "question": "Mrs. Mai ............... late, is she?",
+    "code": "",
+    "language": "",
+    "options": [
+      "is never",
+      "doesn't come",
+      "comes",
+      "never comes"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Never' makes the statement negative, so the tag is positive 'is she?'."
+  },
+  {
+    "id": 92,
+    "question": "Mrs. Mai ............... late, does she?",
+    "code": "",
+    "language": "",
+    "options": [
+      "is never",
+      "doesn't come",
+      "comes",
+      "never comes"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Positive tag requires a negative statement."
+  },
+  {
+    "id": 93,
+    "question": "Hamdy has got to apply on time, ............... he?",
+    "code": "",
+    "language": "",
+    "options": [
+      "has",
+      "does",
+      "hasn't",
+      "doesn't"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Has got to' takes the auxiliary 'has' in question tags."
+  },
+  {
+    "id": 94,
+    "question": "Hamdy has to apply on time, ............... he?",
+    "code": "",
+    "language": "",
+    "options": [
+      "has",
+      "does",
+      "hasn't",
+      "doesn't"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Has to' behaves like a normal verb and takes 'doesn't'."
+  },
+  {
+    "id": 95,
+    "question": "I have got to accept the offer, ............... I?",
+    "code": "",
+    "language": "",
+    "options": [
+      "don't",
+      "haven't",
+      "do",
+      "have"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Have got to' takes the auxiliary 'haven't'."
+  },
+  {
+    "id": 96,
+    "question": "Amr ............... a better learning environment, doesn't he?",
+    "code": "",
+    "language": "",
+    "options": [
+      "needs",
+      "doesn't need",
+      "needed",
+      "needn't"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Positive statement matches the negative tag."
+  },
+  {
+    "id": 97,
+    "question": "Amr ............... a better learning environment, does he?",
+    "code": "",
+    "language": "",
+    "options": [
+      "needs",
+      "doesn't need",
+      "needed",
+      "needn't"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Negative statement matches the positive tag."
+  },
+  {
+    "id": 98,
+    "question": "Amr ............... a better learning environment, didn't he?",
+    "code": "",
+    "language": "",
+    "options": [
+      "needs",
+      "doesn't need",
+      "needed",
+      "needn't"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Past simple statement requires past simple tag."
+  },
+  {
+    "id": 99,
+    "question": "Amr ............... a better learning environment, needs he?",
+    "code": "",
+    "language": "",
+    "options": [
+      "needs",
+      "doesn't need",
+      "needed",
+      "needn't"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Needn't' is the negative modal form that matches 'needs he?'."
+  },
+  {
+    "id": 100,
+    "question": "Nada no longer lives in London, ............... ?",
+    "code": "",
+    "language": "",
+    "options": [
+      "will she",
+      "isn't she",
+      "does she",
+      "doesn't she"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'No longer' makes the statement negative, so the tag is positive."
+  },
+  {
+    "id": 101,
+    "question": "She's never ready to offer support, ............... she?",
+    "code": "",
+    "language": "",
+    "options": [
+      "is",
+      "isn't",
+      "doesn't",
+      "hasn't"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Never' makes the statement negative, so the tag is positive."
+  },
+  {
+    "id": 102,
+    "question": "We've neither been to the theatre, nor to the cinema for a long time, ............... ?",
+    "code": "",
+    "language": "",
+    "options": [
+      "have we",
+      "haven't we",
+      "were we",
+      "weren't we"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Neither...nor' gives a negative meaning, so the tag is positive."
+  },
+  {
+    "id": 103,
+    "question": "Everyone who applies for a job with the company is given an intelligence test, ............... ?",
+    "code": "",
+    "language": "",
+    "options": [
+      "isn't he",
+      "is he",
+      "don't they",
+      "aren't they"
+    ],
+    "correctAnswer": 3,
+    "explanation": "For 'everyone', modern English commonly uses the tag 'aren't they?'."
+  },
+  {
+    "id": 104,
+    "question": "Something strange happened, ............... ?",
+    "code": "",
+    "language": "",
+    "options": [
+      "did it",
+      "didn't it",
+      "did they",
+      "didn't they"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Positive past statement → negative tag with 'it'."
+  },
+  {
+    "id": 105,
+    "question": "Nobody heard her speak English, ............... ?",
+    "code": "",
+    "language": "",
+    "options": [
+      "didn't they",
+      "did he",
+      "did they",
+      "didn't she"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Nobody' is negative, so the tag is positive: 'did they?'."
+  },
+  {
+    "id": 106,
+    "question": "Somebody has taken my tablet, ............... ?",
+    "code": "",
+    "language": "",
+    "options": [
+      "hasn't he",
+      "hasn't she",
+      "have they",
+      "haven't they"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Indefinite pronouns commonly take 'they' in tags."
+  },
+  {
+    "id": 107,
+    "question": "I supported her, ............... I?",
+    "code": "",
+    "language": "",
+    "options": [
+      "did",
+      "didn't",
+      "was",
+      "wasn't"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Positive past simple statement → negative tag 'didn't I?'."
+  },
+  {
+    "id": 108,
+    "question": "I am not your lawyer, ............... ?",
+    "code": "",
+    "language": "",
+    "options": [
+      "am I",
+      "am not I",
+      "aren't you",
+      "aren't I"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The standard tag is 'am I?' after 'I'm not'."
+  },
+  {
+    "id": 109,
+    "question": "I am your doctor, ............... ?",
+    "code": "",
+    "language": "",
+    "options": [
+      "am I",
+      "am not I",
+      "are you",
+      "aren't I"
+    ],
+    "correctAnswer": 3,
+    "explanation": "For positive 'I am', the accepted tag is 'aren't I?'."
+  }, {
+    "id": 110,
+    "question": "I am late, ...?",
+    "code": "",
+    "language": "",
+    "options": [
+      "am I not",
+      "am not I",
+      "aren't I",
+      "didn't"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The tag question for 'I am' is 'aren't I'."
+  },
+  {
+    "id": 111,
+    "question": "Rana didn't have a snack at the break, ... she?",
+    "code": "",
+    "language": "",
+    "options": [
+      "had",
+      "hadn't",
+      "did",
+      "didn't"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The sentence uses the auxiliary 'didn't' (negative), so the tag must be positive 'did'."
+  },
+  {
+    "id": 112,
+    "question": "Rana had a snack at the break, ... she?",
+    "code": "",
+    "language": "",
+    "options": [
+      "had",
+      "hadn't",
+      "did",
+      "didn't"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Here 'had' is the main verb in the past simple tense. The auxiliary for past simple is 'did', so the negative tag is 'didn't'."
+  },
+  {
+    "id": 113,
+    "question": "Rana hadn't had a snack at the break before returning to class, ... she?",
+    "code": "",
+    "language": "",
+    "options": [
+      "had",
+      "hadn't",
+      "did",
+      "didn't"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The sentence is in the past perfect negative ('hadn't had'), so the tag is positive 'had'."
+  },
+  {
+    "id": 114,
+    "question": "Rana had had a snack at the break before returning to class, ... she?",
+    "code": "",
+    "language": "",
+    "options": [
+      "had",
+      "hadn't",
+      "did",
+      "didn't"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The sentence is in the past perfect positive ('had had'), so the tag is negative 'hadn't'."
+  },
+  {
+    "id": 115,
+    "question": "She'd rather walk than drive in such heavy traffic, ...?",
+    "code": "",
+    "language": "",
+    "options": [
+      "hadn't she",
+      "wouldn't she",
+      "didn't she",
+      "had she"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'She'd rather' stands for 'She would rather'. The tag for 'would' is 'wouldn't'."
+  },
+  {
+    "id": 116,
+    "question": "She'd rather not drive in such heavy traffic, (would...)? she",
+    "code": "",
+    "language": "",
+    "options": [
+      "hadn't she",
+      "wouldn't she",
+      "didn't she",
+      "had she"
+    ],
+    "correctAnswer": 3,
+    "explanation": "This is a tricky question. 'She'd rather not' is negative. The standard tag would be 'would she'. However, looking at the options and the handwritten correction suggesting 'had she', it implies treating 'She'd' as 'She had' (archaic 'had rather') or simply a test of the auxiliary 'had'. Given the options, 'had she' is the only positive tag available that fits an auxiliary interpretation, though 'would she' is the modern standard."
+  },
+  {
+    "id": 117,
+    "question": "He'd rather wait here, ... he?",
+    "code": "",
+    "language": "",
+    "options": [
+      "had",
+      "hadn't",
+      "would",
+      "wouldn't"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'He'd rather' means 'He would rather'. The tag is 'wouldn't'."
+  },
+  {
+    "id": 118,
+    "question": "She'd better start looking for a new job opportunity, ...?",
+    "code": "",
+    "language": "",
+    "options": [
+      "hadn't she",
+      "wouldn't she",
+      "didn't she",
+      "had she"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'She'd better' stands for 'She had better'. The tag for 'had better' is 'hadn't'."
+  },
+  {
+    "id": 119,
+    "question": "She'd better not forget her passport, ...?",
+    "code": "",
+    "language": "",
+    "options": [
+      "hadn't she",
+      "wouldn't she",
+      "didn't she",
+      "had she"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'She'd better not' is negative. The tag must be positive: 'had she'."
+  },
+  {
+    "id": 120,
+    "question": "We'd lunch outdoors, ... we?",
+    "code": "",
+    "language": "",
+    "options": [
+      "had",
+      "hadn't",
+      "didn't",
+      "wouldn't"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Here 'We'd lunch' is interpreted as 'We had lunch' (past simple). The tag is 'didn't'."
+  },
+  {
+    "id": 121,
+    "question": "We'd had lunch outdoors before going to the club, ... we?",
+    "code": "",
+    "language": "",
+    "options": [
+      "had",
+      "hadn't",
+      "didn't",
+      "wouldn't"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'We'd had' is past perfect. The tag is 'hadn't'."
+  },
+  {
+    "id": 122,
+    "question": "A guest in a white dress is talking to Amir, ...?",
+    "code": "",
+    "language": "",
+    "options": [
+      "isn't she",
+      "isn't he",
+      "aren't they",
+      "are they"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'A guest' is singular. The phrase 'in a white dress' implies a female, so 'isn't she' is appropriate."
+  },
+  {
+    "id": 123,
+    "question": "The goat has eaten the leaves of the little tree, has, isn't...?",
+    "code": "",
+    "language": "",
+    "options": [
+      "hasn't it",
+      "hasn't he",
+      "hasn't she",
+      "haven't they"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'The goat' is a singular animal, referred to as 'it'. The auxiliary is 'has', so the tag is 'hasn't it'."
+  },
+  {
+    "id": 124,
+    "question": "That is my old ID, ...?",
+    "code": "",
+    "language": "",
+    "options": [
+      "isn't this",
+      "isn't she",
+      "isn't it",
+      "is she"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The subject is 'That' (referring to an object 'ID'). The tag uses 'it'. 'That is' -> 'isn't it'."
+  },
+  {
+    "id": 125,
+    "question": "This is your cousin Mariam, ...?",
+    "code": "",
+    "language": "",
+    "options": [
+      "isn't this",
+      "isn't she",
+      "isn't it",
+      "is she"
+    ],
+    "correctAnswer": 1,
+    "explanation": "When introducing a person with 'This is...', the tag refers to the person's gender. Mariam is female, so 'isn't she'."
+  },
+  {
+    "id": 126,
+    "question": "This factory can produce fifty cars a day, ...?",
+    "code": "",
+    "language": "",
+    "options": [
+      "can't it",
+      "can it",
+      "doesn't it",
+      "does it"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The modal verb is 'can'. The subject is 'This factory' (it). Tag: 'can't it'."
+  },
+  {
+    "id": 127,
+    "question": "This factory cans fruits, ...?",
+    "code": "",
+    "language": "",
+    "options": [
+      "can't it",
+      "can it",
+      "doesn't it",
+      "does it"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Here 'cans' is a main verb in the present simple tense. The auxiliary is 'does'. Tag: 'doesn't it'."
+  },
+  {
+    "id": 128,
+    "question": "There is a rat in the kitchen, ...?",
+    "code": "",
+    "language": "",
+    "options": [
+      "isn't he",
+      "isn't there",
+      "is he",
+      "is there"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Sentences starting with 'There is' take the tag 'isn't there'."
+  },
+  {
+    "id": 129,
+    "question": "I say she won't be OK, ...?",
+    "code": "",
+    "language": "",
+    "options": [
+      "do I",
+      "don't I",
+      "will she",
+      "won't she"
+    ],
+    "correctAnswer": 2,
+    "explanation": "With verbs of opinion like 'say', 'think', 'believe' in the first person, the tag usually refers to the subordinate clause. 'She won't be' -> 'will she'."
+  },
+  {
+    "id": 130,
+    "question": "I say she will be OK, ...?",
+    "code": "",
+    "language": "",
+    "options": [
+      "do I",
+      "don't I",
+      "will she",
+      "won't she"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Similar to Q129. 'She will be' -> 'won't she'."
+  },
+  {
+    "id": 131,
+    "question": "I don't say she will be OK, ...?",
+    "code": "",
+    "language": "",
+    "options": [
+      "do I",
+      "don't I",
+      "will she",
+      "won't she"
+    ],
+    "correctAnswer": 0,
+    "explanation": "When the main clause is negative ('I don't say'), the tag usually refers to the main clause itself. 'I don't' -> 'do I'."
+  },
+  {
+    "id": 132,
+    "question": "I don't believe she is telling the truth, ...?",
+    "code": "",
+    "language": "",
+    "options": [
+      "do I",
+      "don't I",
+      "isn't she",
+      "is she"
+    ],
+    "correctAnswer": 3,
+    "explanation": "This is a transferred negation. 'I don't believe she is' implies 'I believe she is not'. The tag agrees with the negative idea in the subordinate clause: 'is she'."
+  },
+  {
+    "id": 133,
+    "question": "Asmaa ... a break to relax, hasn't she?",
+    "code": "",
+    "language": "",
+    "options": [
+      "has",
+      "doesn't have",
+      "has had",
+      "hasn't had"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The tag 'hasn't she' is negative present perfect. The sentence must be positive present perfect: 'Asmaa has had'."
+  },
+  {
+    "id": 134,
+    "question": "Alaa ... a break to relax, doesn't she?",
+    "code": "",
+    "language": "",
+    "options": [
+      "has",
+      "doesn't have",
+      "has had",
+      "hasn't had"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The tag 'doesn't she' implies present simple. The sentence must be positive present simple: 'Alaa has'."
+  },
+  {
+    "id": 135,
+    "question": "Aya ... a break to relax, does she?",
+    "code": "",
+    "language": "",
+    "options": [
+      "has",
+      "doesn't have",
+      "has had",
+      "hasn't had"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The tag 'does she' is positive. The sentence must be negative present simple: 'Aya doesn't have'."
+  },
+  {
+    "id": 136,
+    "question": "Nada ... a break to relax, has she?",
+    "code": "",
+    "language": "",
+    "options": [
+      "has",
+      "doesn't have",
+      "has had",
+      "hasn't had"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The tag 'has she' is positive present perfect. The sentence must be negative present perfect: 'Nada hasn't had'."
+  },
+  {
+    "id": 137,
+    "question": "If you are rude to customers, you will be fired, ...?",
+    "code": "",
+    "language": "",
+    "options": [
+      "will you",
+      "don't you",
+      "won't you",
+      "do you"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The tag question attaches to the main clause 'you will be fired'. Tag: 'won't you'."
+  },
+  {
+    "id": 138,
+    "question": "If he had enough money, he would join the trip, ... he?",
+    "code": "",
+    "language": "",
+    "options": [
+      "did",
+      "didn't",
+      "would",
+      "wouldn't"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The tag attaches to the main clause 'he would join'. Tag: 'wouldn't'."
+  },
+  {
+    "id": 139,
+    "question": "As far as I can remember, he mad [made] no close friends, ...?",
+    "code": "",
+    "language": "",
+    "options": [
+      "can I",
+      "can't I",
+      "did he",
+      "didn't he"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'No close friends' makes the sentence negative. The verb is past tense ('made'). The tag must be positive past: 'did he'."
+  },
+  {
+    "id": 140,
+    "question": "After Mary had tidied the room, she washed the floor, ...?",
+    "code": "",
+    "language": "",
+    "options": [
+      "hadn't she",
+      "didn't she",
+      "had she",
+      "did she"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The tag attaches to the main clause 'she washed the floor' (past simple). Tag: 'didn't she'."
+  },
+  {
+    "id": 141,
+    "question": "Always keep your goals in mind, ...?",
+    "code": "",
+    "language": "",
+    "options": [
+      "do you",
+      "shall I",
+      "will you",
+      "do I"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Imperative sentences usually take 'will you' as a tag."
+  },
+  {
+    "id": 142,
+    "question": "Please help me, ... you?",
+    "code": "",
+    "language": "",
+    "options": [
+      "will",
+      "would",
+      "can",
+      "do"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Requests with 'Please' typically use 'will' for the tag."
+  },
+  {
+    "id": 143,
+    "question": "Never give up, ... you?",
+    "code": "",
+    "language": "",
+    "options": [
+      "will",
+      "would",
+      "can",
+      "a, b & c"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Negative imperatives can take 'will', 'would', or 'can' as tags."
+  },
+  {
+    "id": 144,
+    "question": "They ... enough training before matches, don't they?",
+    "code": "",
+    "language": "",
+    "options": [
+      "have",
+      "don't have",
+      "have had",
+      "haven't had"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The tag 'don't they' implies present simple. The sentence must be positive present simple: 'They have'."
+  },
+  {
+    "id": 145,
+    "question": "They ... enough training before the match, haven't they?",
+    "code": "",
+    "language": "",
+    "options": [
+      "have",
+      "don't have",
+      "have had",
+      "haven't had"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The tag 'haven't they' implies present perfect. The sentence must be positive present perfect: 'They have had'."
+  },
+  {
+    "id": 146,
+    "question": "They ... enough training before the match, have they?",
+    "code": "",
+    "language": "",
+    "options": [
+      "have",
+      "don't have",
+      "have had",
+      "haven't had"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The tag 'have they' is positive present perfect. The sentence must be negative present perfect: 'They haven't had'."
+  },
+  {
+    "id": 147,
+    "question": "They ... enough training before matches, do they?",
+    "code": "",
+    "language": "",
+    "options": [
+      "have",
+      "don't have",
+      "have had",
+      "haven't had"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The tag 'do they' implies present simple. The sentence must be negative present simple: 'They don't have'."
+  },
+  {
+    "id": 148,
+    "question": "She's inspiring talents, ... she?",
+    "code": "",
+    "language": "",
+    "options": [
+      "is",
+      "isn't",
+      "doesn't",
+      "hasn't"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'She's' here is 'She is'. Tag: 'isn't'."
+  },
+  {
+    "id": 149,
+    "question": "The document's written in old English, ...?",
+    "code": "",
+    "language": "",
+    "options": [
+      "isn't it",
+      "hasn't it",
+      "is it",
+      "has it"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'The document's written' is passive voice ('is written'). Tag: 'isn't it'."
+  },
+  {
+    "id": 150,
+    "question": "Rodayna had her lunch once it had been served, ...?",
+    "code": "",
+    "language": "",
+    "options": [
+      "did she",
+      "didn't she",
+      "had it",
+      "hadn't it"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Rodayna had her lunch' is past simple. Tag: 'didn't she'."
+  },
+  {
+    "id": 151,
+    "question": "Let's take a snack, ...?",
+    "code": "",
+    "language": "",
+    "options": [
+      "can we",
+      "can you",
+      "shall we",
+      "shall you"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Suggestions starting with 'Let's' take the tag 'shall we'."
+  },
+  {
+    "id": 152,
+    "question": "Awesome, ... it?",
+    "code": "",
+    "language": "",
+    "options": [
+      "doesn't",
+      "hasn't",
+      "is",
+      "isn't"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The full sentence is 'It is awesome'. Tag: 'isn't it'."
+  },
+  {
+    "id": 153,
+    "question": "You ought to behave wisely, ... you?",
+    "code": "",
+    "language": "",
+    "options": [
+      "ought to",
+      "oughtn't to",
+      "oughtn't",
+      "ought"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The tag for 'ought to' is 'oughtn't' (or 'shouldn't')."
+  },
+  {
+    "id": 154,
+    "question": "He must have been ill, ... he?",
+    "code": "",
+    "language": "",
+    "options": [
+      "must",
+      "mustn't",
+      "didn't",
+      "don't"
+    ],
+    "correctAnswer": 1,
+    "explanation": "When 'must' expresses logical deduction, the tag is often 'mustn't' (though 'wasn't' is also common for past deduction, it's not an option here)."
+  },
+  {
+    "id": 155,
+    "question": "He little behaves selfishly, ... he?",
+    "code": "",
+    "language": "",
+    "options": [
+      "does",
+      "doesn't",
+      "does not",
+      "b & c"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Little' has a negative meaning. The sentence is effectively negative, so the tag is positive: 'does he'."
+  },
+  {
+    "id": 156,
+    "question": "There's a little milk in the fridge, ...?",
+    "code": "",
+    "language": "",
+    "options": [
+      "is there",
+      "isn't there",
+      "is it",
+      "isn't it"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'A little' is positive. 'There is' -> 'isn't there'."
+  },
+  {
+    "id": 157,
+    "question": "There's little milk in the fridge, ...?",
+    "code": "",
+    "language": "",
+    "options": [
+      "is there",
+      "isn't there",
+      "is it",
+      "isn't it"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Little' (without 'a') is negative. The tag must be positive: 'is there'."
+  },
+  {
+    "id": 158,
+    "question": "She's too young to get a driving licence, ...?",
+    "code": "",
+    "language": "",
+    "options": [
+      "has she",
+      "hasn't she",
+      "is she",
+      "isn't she"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'She's' is 'She is'. Tag: 'isn't she'."
+  },
+  {
+    "id": 159,
+    "question": "'Someone has called you, isn't it?' Which of the following corrects the mistake in this sentence?",
+    "code": "",
+    "language": "",
+    "options": [
+      "isn't it -> didn't it",
+      "isn't it -> hasn't she",
+      "isn't it -> hasn't it",
+      "isn't it -> haven't they"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Someone' is singular but takes 'they' in tag questions to avoid specifying gender. 'Has called' -> 'haven't they'."
+  },
+  {
+    "id": 160,
+    "question": "Which sentence contains a correct tag question?",
+    "code": "",
+    "language": "",
+    "options": [
+      "You'd a test yesterday, hadn't you?",
+      "You'd a test yesterday, didn't you?",
+      "You'd a test yesterday, wouldn't you?",
+      "You'd a test yesterday, did you?"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'You'd a test' means 'You had a test' (past simple). The correct tag is 'didn't you'."
+  }, {
+    "id": 161,
+    "question": "Now I ......... why you don't like her.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "am seeing",
+      "see",
+      "was seeing",
+      "saw"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Stative verb 'see' (meaning understand) is used in simple present."
+  },
+  {
+    "id": 162,
+    "question": "Amr has an appointment with a dentist. He .......... a doctor next Monday.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "see",
+      "is seeing",
+      "saw",
+      "will see"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Future arrangement → Present Continuous."
+  },
+  {
+    "id": 163,
+    "question": "Most scientists .......... that the world is getting hotter.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "belief",
+      "are believing",
+      "believes",
+      "believe"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Simple present for general truths/opinions."
+  },
+  {
+    "id": 164,
+    "question": "Calm down, the baby .......... to be asleep.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "seemed",
+      "is",
+      "seems",
+      "is seemed"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Stative verb 'seem' in simple present."
+  },
+  {
+    "id": 165,
+    "question": "Right now they .......... about buying a new car.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "think",
+      "are thinking",
+      "is thinking",
+      "is thought"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Present continuous for current action/thought process."
+  },
+  {
+    "id": 166,
+    "question": "It is time they .......... home from school.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "go",
+      "have gone",
+      "went",
+      "are going"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'It is time' + past simple for subjunctive meaning."
+  },
+  {
+    "id": 167,
+    "question": "I'd rather .......... Mai at the club.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "meet",
+      "to meet",
+      "met",
+      "had met"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'I'd rather' + base verb."
+  },
+  {
+    "id": 168,
+    "question": "While I was studying English and .......... to music, my mother was cooking.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "listened",
+      "was listening",
+      "were listening",
+      "listening"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Past continuous for parallel actions."
+  },
+  {
+    "id": 169,
+    "question": "........ done, our homework was handed out to our teacher.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "On being",
+      "On",
+      "Have been",
+      "Having"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Having + past participle (perfect participle)."
+  },
+  {
+    "id": 170,
+    "question": "I used to play football, but now I ..........",
+    "code": "",
+    "language": "English",
+    "options": [
+      "isn't",
+      "don't",
+      "doesn't",
+      "didn't"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Present simple negative after 'used to' contrast."
+  },
+  {
+    "id": 171,
+    "question": "Plastic is used to .......... safe toys for children.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "make",
+      "makes",
+      "making",
+      "be made"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Passive infinitive structure: 'used to make'."
+  },
+  {
+    "id": 172,
+    "question": "While .......... to music, dinner was being made.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "I was listening",
+      "was listening",
+      "listening",
+      "a&b"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Past continuous for background action."
+  },
+  {
+    "id": 173,
+    "question": "........ making dinner, I was listening to music.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "While",
+      "When",
+      "During",
+      "a&b"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'While' for simultaneous actions."
+  },
+  {
+    "id": 174,
+    "question": "While ........ at the party, I met my friends.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "was",
+      "was being",
+      "being",
+      "was having"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Past continuous."
+  },
+  {
+    "id": 175,
+    "question": "There's a train .......... at six o'clock tomorrow. I hope I will catch it.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "will leave",
+      "leaves",
+      "is going to leave",
+      "leaving"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Timetabled future events use present simple."
+  },
+  {
+    "id": 176,
+    "question": "A: I am going out. Do you want to come with me? B: Why not? I .......... my jacket.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "take",
+      "am taking",
+      "am going to take",
+      "will take"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Spontaneous decision → 'will'."
+  },
+  {
+    "id": 177,
+    "question": "The sky is clear. I think it ..........",
+    "code": "",
+    "language": "English",
+    "options": [
+      "is going to rain",
+      "will rain",
+      "isn't going to rain",
+      "won't rain"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Prediction based on present evidence (clear sky)."
+  },
+  {
+    "id": 178,
+    "question": "I am determined I .......... and succeed. You will see.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "am trying",
+      "shall try",
+      "do try",
+      "try"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Shall' with first person for determination."
+  },
+  {
+    "id": 179,
+    "question": "I have made up my mind to spend the weekend in my village; I .......... spend the weekend there.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "am going to",
+      "will",
+      "was going to",
+      "may"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Intention/plan → 'be going to'."
+  },
+  {
+    "id": 180,
+    "question": "My friend .......... married next Sunday.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "will get",
+      "will have got",
+      "is getting",
+      "is going to get"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Fixed future arrangement → Present Continuous."
+  },
+  {
+    "id": 181,
+    "question": "The moment you .......... at the airport, I will be waiting for you.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "ve arrived",
+      "are arriving",
+      "are arriving",
+      "will arrive"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Future time clause uses present continuous."
+  },
+  {
+    "id": 182,
+    "question": "By 2030, English language will .......... by millions of people.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "have been speaking",
+      "have spoken",
+      "speak",
+      "be spoken"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Future perfect passive."
+  },
+  {
+    "id": 183,
+    "question": "By 2030, they expect .......... three more lines of the Cairo Metro.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "to build",
+      "to have built",
+      "will have built",
+      "will have been built"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Future perfect infinitive."
+  },
+  {
+    "id": 184,
+    "question": "When Jana arrives home, her mother .......... the food. So, she won't have to help her.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "would prepare",
+      "will be prepared",
+      "will be preparing",
+      "will have prepared"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Future perfect for completion before another future action."
+  },
+  {
+    "id": 185,
+    "question": "When Jana arrives home, her mother .......... the food. So, she will have to help her.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "would prepare",
+      "will be prepared",
+      "will be preparing",
+      "will have prepared"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Future continuous for action in progress."
+  },
+  {
+    "id": 186,
+    "question": "I hope .......... an army officer when I grow up.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "to be",
+      "I will be",
+      "I am going to be",
+      "a&b"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Both 'to be' and 'will be' are acceptable."
+  },
+  {
+    "id": 187,
+    "question": "Each of the students .......... a quiz at 9 o'clock tomorrow as arranged.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "will do",
+      "is going to do",
+      "are doing",
+      "is doing"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Future plan/arrangement."
+  },
+  {
+    "id": 188,
+    "question": "Watch out! You .......... the flower vase.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "would drop",
+      "will drop",
+      "are going to drop",
+      "are dropping"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Prediction based on present evidence."
+  },
+  {
+    "id": 189,
+    "question": "I'm saving up. I .......... a car.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "will have bought",
+      "am going to buy",
+      "am buying",
+      "will be buying"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Intention/plan."
+  },
+  {
+    "id": 190,
+    "question": "At 8 o'clock tomorrow I .......... the match with my friends.",
+    "code": "",
+    "language": "English",
+    "options": [
+      "will be watching",
+      "is going to watch",
+      "am buying",
+      "will be buying"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Future continuous for action at a specific future time."
+  }, {
+    "id": 191,
+    "question": "A blog post is usually written in .........",
+    "code": "",
+    "language": "English",
+    "options": [
+      "formal, academic style",
+      "casual, personal style",
+      "legal style",
+      "poetic style"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Blog posts are typically informal and personal."
+  },
+  {
+    "id": 192,
+    "question": "Blog posts often include .........",
+    "code": "",
+    "language": "English",
+    "options": [
+      "charts and data tables only",
+      "only references and citations",
+      "personal opinions and experiences",
+      "none of the above"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Personal opinions and experiences are common in blogs."
+  },
+  {
+    "id": 193,
+    "question": "Blog posts may include hyperlinks to .........",
+    "code": "",
+    "language": "English",
+    "options": [
+      "sources and related content",
+      "poems",
+      "advertisements only",
+      "random websites"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Hyperlinks usually point to sources or related content."
+  },
+  {
+    "id": 194,
+    "question": "Which part of a blog post usually contains 2-4 paragraphs?",
+    "code": "",
+    "language": "English",
+    "options": [
+      "Introduction",
+      "Title",
+      "Conclusion",
+      "Main Body"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The main body develops the content in multiple paragraphs."
+  },
+  {
+    "id": 195,
+    "question": "When you conclude writing your blog post, you should .........",
+    "code": "",
+    "language": "English",
+    "options": [
+      "summarize its content",
+      "develop the main idea",
+      "make the end open",
+      "put a hook"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The conclusion should summarize the content."
+  },
+  {
+    "id": 196,
+    "question": "What is the main purpose of a catchy title in a blog post?",
+    "code": "",
+    "language": "English",
+    "options": [
+      "To summarize the entire article",
+      "To attract readers to click and read the post",
+      "To add an extra paragraph",
+      "To provide long examples"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A catchy title hooks the reader's attention."
+  },
+  {
+    "id": 197,
+    "question": "The introduction usually contains .........",
+    "code": "",
+    "language": "English",
+    "options": [
+      "1-2 paragraphs to introduce the topic and hook the reader",
+      "5-6 long paragraphs",
+      "To summarize the article in one paragraph",
+      "detailed examples"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Introductions are short and engaging."
+  },
+  {
+    "id": 198,
+    "question": "What is the main purpose of the main body?",
+    "code": "",
+    "language": "English",
+    "options": [
+      "To give general advice",
+      "To write the title",
+      "To develop ideas, provide details, and explain points",
+      "To summarize the article in one paragraph"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The main body develops and explains the content."
+  },
+  {
+    "id": 199,
+    "question": "Which of the following describes a good blog post?",
+    "code": "",
+    "language": "English",
+    "options": [
+      "Very long and hard to read",
+      "Without a specific topic",
+      "Informal or semi-formal",
+      "Boring and unattractive"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Good blog posts are usually informal or semi-formal."
+  },
+  {
+    "id": 200,
+    "question": "The main body of a blog post should be .........",
+    "code": "",
+    "language": "English",
+    "options": [
+      "Very short and without details",
+      "Only questions",
+      "Just an introduction to the title",
+      "Full of ideas and details to explain points"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The body should be rich with ideas and explanations."
+  },
+  {
+    "id": 202,
+    "question": "In an argumentative essay, evidence can include .........",
+    "code": "",
+    "language": "English",
+    "options": [
+      "facts, statistics, and expert opinions",
+      "only personal opinions",
+      "random examples",
+      "unrelated stories"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Strong evidence includes facts, stats, and expert views."
+  },
+  {
+    "id": 203,
+    "question": "An argumentative essay should .........",
+    "code": "",
+    "language": "English",
+    "options": [
+      "present both sides of an issue and support one",
+      "tell a personal story",
+      "be completely one-sided without evidence",
+      "list daily activities"
+    ],
+    "correctAnswer": 0,
+    "explanation": "It presents balanced views but supports one side with evidence."
+  }, {
+    "id": 204,
+    "question": "The introduction of an essay should …",
+    "code": "",
+    "language": "",
+    "options": [
+      "Immediately give all details",
+      "Present the topic and thesis statement",
+      "Start with unrelated jokes",
+      "List references"
+    ],
+    "correctAnswer": 1,
+    "explanation": "An essay introduction should present the topic and thesis statement to orient the reader."
+  },
+  {
+    "id": 205,
+    "question": "Which type of essay presents both sides of an issue before taking a stand?",
+    "code": "",
+    "language": "",
+    "options": [
+      "Descriptive",
+      "Argumentative",
+      "Persuasive",
+      "Narrative"
+    ],
+    "correctAnswer": 1,
+    "explanation": "An argumentative essay examines both sides of an issue before establishing a clear position."
+  },
+  {
+    "id": 206,
+
+    "question": "Which phrase is used to state a claim in an argumentative essay?",
+    "code": "",
+    "language": "",
+    "options": [
+      "Firstly, …",
+      "I believe that …",
+      "On the other hand, …",
+      "In conclusion, …"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'I believe that …' is used to state a personal claim or opinion in an argumentative essay."
+  },
+  {
+    "id": 207,
+    "question": "A/An ……… essay is a genre of writing that requires the student to investigate a topic; collect, generate, and evaluate evidence; and establish a position on the topic in a concise manner.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Argumentative",
+      "Descriptive",
+      "Reflexive",
+      "Narrative"
+    ],
+    "correctAnswer": 0,
+    "explanation": "This definition precisely describes an argumentative (research) essay."
+  },
+  {
+    "id": 208,
+
+    "question": "We write an argumentative essay when we ………",
+    "code": "",
+    "language": "",
+    "options": [
+      "Narrate a story or a personal event or experience.",
+      "Ask someone to tell us about what happened in detail.",
+      "Focus on the details or description of something, like a place or a monument.",
+      "Try to make someone accept our opinion, which is mainly based on logic."
+    ],
+    "correctAnswer": 3,
+    "explanation": "An argumentative essay aims to persuade the reader to accept a logically supported opinion."
+  },
+  {
+    "id": 209,
+    "question": "Which phrase is used to refuse the opposing view?",
+    "code": "",
+    "language": "",
+    "options": [
+      "Some people say that …",
+      "However, I disagree because …",
+      "To sum up, …",
+      "Firstly, …"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'However, I disagree because …' is a counter-argument phrase used to refute the opposing view."
+  },
+  {
+    "id": 210,
+    "question": "Complete the sentence: 'In conclusion, …' is used to …",
+    "code": "",
+    "language": "",
+    "options": [
+      "Mention the opposing view",
+      "Give a new example",
+      "State the first reason",
+      "Summarize the opinion and main points"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'In conclusion' signals a summary of the essay's opinion and key supporting points."
+  },
+  {
+    "id": 211,
+    "question": "Which phrase is used to introduce the first reason?",
+    "code": "",
+    "language": "",
+    "options": [
+      "For example, …",
+      "Another reason is …",
+      "Firstly, …",
+      "On the other hand, …"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Firstly, …' is the standard discourse marker used to introduce the first reason in an essay."
+  },
+
+  
+  {
+    "id": 212,
+    "question": "Which sentence is punctuated correctly?",
+    "code": "",
+    "language": "",
+    "options": [
+      "Be quiet please.",
+      "Be quiet please",
+      "Be quiet, please.",
+      "Be quiet, please"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A comma before 'please' (as a direct address / polite aside) and a full stop at the end make option C correct."
+  },
+  {
+    "id": 213,
+    "question": "Which one of the following sentences must end with an exclamation mark (!)?",
+    "code": "",
+    "language": "",
+    "options": [
+      "What is your favorite view here?",
+      "What a lovely view you have here!",
+      "How can you find this view?",
+      "How about finding a lovely view here?"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Exclamatory sentences beginning with 'What a …' express strong emotion and require an exclamation mark."
+  },
+  {
+    "id": 214,
+    "question": "Which sentence must be ended with a full stop (.)?",
+    "code": "",
+    "language": "",
+    "options": [
+      "Why did you come late yesterday",
+      "She wondered why I had hidden the documents",
+      "What a fashionable dress",
+      "How great"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'She wondered why I had hidden the documents' is an indirect/reported question — a statement — so it ends with a full stop."
+  },
+
+  {
+    "id": 215,
+    "question": "We use the question mark (?) …",
+    "code": "",
+    "language": "",
+    "options": [
+      "At the end of a question",
+      "At the end of a statement",
+      "To show certainty",
+      "To express opinion"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A question mark is placed at the end of a direct question."
+  },
+  {
+    "id": 216,
+
+    "question": "Which of the following is punctuated correctly?",
+    "code": "",
+    "language": "",
+    "options": [
+      "What a nice day!",
+      "What a nice day.",
+      "What a nice day,",
+      "What a nice day?"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Exclamatory sentences ('What a nice day') end with an exclamation mark."
+  },
+  {
+    "id": 217,
+    "question": "Which of the following is punctuated correctly?",
+    "code": "",
+    "language": "",
+    "options": [
+      "Ayman said, Where did you spend your holiday, Ali?",
+      "Ayman said, \"Where did you spend your holiday Ali?\"",
+      "Ayman said, Where did you spend your holiday, Ali.",
+      "Ayman said, \"Where did you spend your holiday, Ali?\""
+    ],
+    "correctAnswer": 3,
+    "explanation": "Direct speech must be enclosed in quotation marks, the comma follows the reporting verb, and the question mark goes inside the closing quote."
+  },
+  {
+    "id": 218,
+    "question": "Which of the following is punctuated correctly?",
+    "code": "",
+    "language": "",
+    "options": [
+      "The teacher said, You must follow school rules, Hatem\"",
+      "The teacher said, \"You must follow school rules, Hatem\"",
+      "The teacher said \"You must follow school rules, Hatem.\"",
+      "The teacher said, \"You must follow school rules, Hatem.\""
+    ],
+    "correctAnswer": 3,
+    "explanation": "A comma after the reporting verb, opening and closing quotation marks around the speech, and a full stop inside the closing quote — all required for correct punctuation."
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "question": "We decided to take a ......... through Europe instead of a typical beach vacation.",
+    "code": "",
+    "language": "",
+    "options": ["cruise", "tour", "flight"],
+    "correctAnswer": 1,
+    "explanation": "A tour is a journey to visit multiple places, which fits traveling through Europe."
+  },
+  {
+    "id": 2,
+    "question": "The ......... was delayed by two hours due to bad weather conditions.",
+    "code": "",
+    "language": "",
+    "options": ["luggage", "departure", "destination"],
+    "correctAnswer": 1,
+    "explanation": "Departure refers to the act of leaving or the scheduled time a flight leaves, which can be delayed."
+  },
+  {
+    "id": 3,
+    "question": "She packed her ......... with clothes and toiletries for the week-long trip.",
+    "code": "",
+    "language": "",
+    "options": ["vehicle", "suitcase", "ticket"],
+    "correctAnswer": 1,
+    "explanation": "A suitcase is a piece of luggage used for carrying belongings while traveling."
+  },
+  {
+    "id": 4,
+    "question": "The ......... provided comfortable seating and meals during the long flight.",
+    "code": "",
+    "language": "",
+    "options": ["cabin", "platform", "station"],
+    "correctAnswer": 0,
+    "explanation": "Cabin refers to the passenger compartment inside an aircraft."
+  },
+  {
+    "id": 5,
+    "question": "We took a ......... ride through the city to see all the major attractions.",
+    "code": "",
+    "language": "",
+    "options": ["shuttle", "tour", "taxi"],
+    "correctAnswer": 1,
+    "explanation": "A tour ride is a journey designed to see attractions and tourist sites."
+  },
+  {
+    "id": 6,
+    "question": "The ......... was breathtaking as we reached the top of the mountain pass.",
+    "code": "",
+    "language": "",
+    "options": ["landscape", "view", "scenery"],
+    "correctAnswer": 2,
+    "explanation": "Scenery refers to the natural or landscape features visible in a location."
+  },
+  {
+    "id": 7,
+    "question": "I need to check in at the ......... before boarding the airplane.",
+    "code": "",
+    "language": "",
+    "options": ["desk", "gate", "counter"],
+    "correctAnswer": 2,
+    "explanation": "A counter is where passengers check in their luggage and get boarding passes at airports."
+  },
+  {
+    "id": 8,
+    "question": "We booked a hotel near the ......... so we could easily access the beach.",
+    "code": "",
+    "language": "",
+    "options": ["harbor", "resort", "shore"],
+    "correctAnswer": 2,
+    "explanation": "Shore refers to the edge of the sea or ocean where the beach is located."
+  },
+  {
+    "id": 9,
+    "question": "The ......... included daily breakfast and access to the resort's activities.",
+    "code": "",
+    "language": "",
+    "options": ["schedule", "package", "itinerary"],
+    "correctAnswer": 1,
+    "explanation": "A travel package is a bundled offer that includes multiple services like meals and activities."
+  },
+  {
+    "id": 10,
+    "question": "We had to go through ......... at the airport to check for security reasons.",
+    "code": "",
+    "language": "",
+    "options": ["inspection", "screening", "examination"],
+    "correctAnswer": 1,
+    "explanation": "Security screening is the mandatory process passengers go through at airports for safety."
+  }
+]

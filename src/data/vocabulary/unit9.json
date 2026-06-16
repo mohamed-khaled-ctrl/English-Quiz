@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "question": "The new ......... made it easier to process large amounts of data quickly.",
+    "code": "",
+    "language": "",
+    "options": ["furniture", "software", "stationery"],
+    "correctAnswer": 1,
+    "explanation": "Software is a computer program designed to perform specific tasks."
+  },
+  {
+    "id": 2,
+    "question": "She decided to ......... her old computer to upgrade to the latest model.",
+    "code": "",
+    "language": "",
+    "options": ["repair", "replace", "paint"],
+    "correctAnswer": 1,
+    "explanation": "Replace means to put a new item in place of an old one."
+  },
+  {
+    "id": 3,
+    "question": "The website's ......... is user-friendly and easy to navigate.",
+    "code": "",
+    "language": "",
+    "options": ["location", "interface", "password"],
+    "correctAnswer": 1,
+    "explanation": "Interface refers to the design and layout of how users interact with a system."
+  },
+  {
+    "id": 4,
+    "question": "We need to ......... our antivirus software regularly to protect against threats.",
+    "code": "",
+    "language": "",
+    "options": ["delete", "update", "ignore"],
+    "correctAnswer": 1,
+    "explanation": "Update means to upgrade or improve software with the latest version."
+  },
+  {
+    "id": 5,
+    "question": "The ......... system crashed yesterday, causing disruptions to our business operations.",
+    "code": "",
+    "language": "",
+    "options": ["transportation", "computer", "filing"],
+    "correctAnswer": 1,
+    "explanation": "A computer system is the collective hardware and software working together."
+  },
+  {
+    "id": 6,
+    "question": "She is skilled in programming multiple ......... including Python and JavaScript.",
+    "code": "",
+    "language": "",
+    "options": ["languages", "dialects", "accents"],
+    "correctAnswer": 0,
+    "explanation": "Programming languages are formal systems used to write computer instructions."
+  },
+  {
+    "id": 7,
+    "question": "The ......... of the online platform allows users to store files safely in the cloud.",
+    "code": "",
+    "language": "",
+    "options": ["beauty", "feature", "cost"],
+    "correctAnswer": 1,
+    "explanation": "A feature is a special characteristic or function of a product or system."
+  },
+  {
+    "id": 8,
+    "question": "We must ......... our data regularly to prevent loss due to system failures.",
+    "code": "",
+    "language": "",
+    "options": ["delete", "backup", "ignore"],
+    "correctAnswer": 1,
+    "explanation": "Backup means to make a copy of data for protection and recovery purposes."
+  },
+  {
+    "id": 9,
+    "question": "The ......... of sending emails has made business communication faster and more efficient.",
+    "code": "",
+    "language": "",
+    "options": ["difficulty", "advantage", "problem"],
+    "correctAnswer": 1,
+    "explanation": "Advantage refers to a favorable circumstance or benefit."
+  },
+  {
+    "id": 10,
+    "question": "Cybersecurity is crucial to ......... sensitive information from unauthorized access.",
+    "code": "",
+    "language": "",
+    "options": ["expose", "protect", "reveal"],
+    "correctAnswer": 1,
+    "explanation": "Protect means to keep safe and secure from harm or unauthorized access."
+  }
+]
