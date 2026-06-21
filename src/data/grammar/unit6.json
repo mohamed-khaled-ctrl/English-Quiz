@@ -1,92 +1,1469 @@
 [
   {
-    "id": 1,
-    "question": "If you mix red and blue, you ......... purple.",
+    "id": 81,
+    "question": "I .......... my friend why I didn't go out yesterday.",
     "code": "",
     "language": "",
-    "options": ["get", "will get", "would get", "have gotten"],
+    "options": [
+      "asked",
+      "told",
+      "said",
+      "wondered"
+    ],
     "correctAnswer": 0,
-    "explanation": "Zero Conditional uses Present Simple in both clauses for facts and universal truths."
+    "explanation": "'Asked + object + indirect question' is used for reported questions. 'Asked my friend why...' is correct."
   },
   {
-    "id": 2,
-    "question": "If I win the lottery, I ......... a new house.",
+    "id": 82,
+    "question": "He .......... me where he had spent his weekend.",
     "code": "",
     "language": "",
-    "options": ["will buy", "would buy", "buy", "have bought"],
+    "options": [
+      "told",
+      "wondered",
+      "ordered",
+      "said"
+    ],
     "correctAnswer": 0,
-    "explanation": "First Conditional uses 'if + Present Simple' and 'will + infinitive' for possible future events."
+    "explanation": "'Told + object + indirect question' is correct. 'He told me where...' reports a wh-question."
   },
   {
-    "id": 3,
-    "question": "If I were you, I ......... that job. It's a great opportunity.",
+    "id": 83,
+    "question": "The tourist .......... me if I could speak English.",
     "code": "",
     "language": "",
-    "options": ["take", "will take", "would take", "took"],
+    "options": [
+      "wanted to know",
+      "inquired",
+      "wondered",
+      "asked"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Asked + object + if/whether' is the standard structure for reported yes/no questions."
+  },
+  {
+    "id": 84,
+    "question": "He .......... whether the mobile phone was cheap or not, he'd buy it.",
+    "code": "",
+    "language": "",
+    "options": [
+      "advised",
+      "asked",
+      "said",
+      "inquired"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Inquired whether' is used for indirect yes/no questions, especially in a more formal register."
+  },
+  {
+    "id": 85,
+    "question": "Alaa .......... Aya if she had joined the Open University the previous year.",
+    "code": "",
+    "language": "",
+    "options": [
+      "said",
+      "told",
+      "asked",
+      "informed"
+    ],
     "correctAnswer": 2,
-    "explanation": "Second Conditional uses 'if + Past Simple' and 'would + infinitive' for unlikely or imaginary situations."
+    "explanation": "'Asked + object + if' is the correct structure for reported yes/no questions."
   },
   {
-    "id": 4,
-    "question": "If water reaches 100 degrees Celsius, it ......... .",
+    "id": 86,
+    "question": "Abd Elghany .......... why I had chosen that T-shirt.",
     "code": "",
     "language": "",
-    "options": ["boils", "will boil", "would boil", "boiled"],
-    "correctAnswer": 0,
-    "explanation": "Zero Conditional for scientific facts uses Present Simple throughout."
-  },
-  {
-    "id": 5,
-    "question": "If she studies hard, she ......... the exam next month.",
-    "code": "",
-    "language": "",
-    "options": ["would pass", "passes", "will pass", "passed"],
+    "options": [
+      "said",
+      "inquires",
+      "wanted to know",
+      "asks"
+    ],
     "correctAnswer": 2,
-    "explanation": "First Conditional with future probability - Present Simple + will."
+    "explanation": "'Wanted to know + wh-clause' is correct for reported questions. Past tense fits the context."
   },
   {
-    "id": 6,
-    "question": "If I had known the truth, I ......... believed him.",
+    "id": 87,
+    "question": "I have .......... you why I was late for school.",
     "code": "",
     "language": "",
-    "options": ["would have", "would", "will have", "had"],
+    "options": [
+      "asked",
+      "wondered",
+      "told",
+      "wanted to know"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Told + object + indirect statement/question' is correct. 'I have told you why...' is the right structure."
+  },
+  {
+    "id": 88,
+    "question": "My friend asked me if .......... ready for the school trip.",
+    "code": "",
+    "language": "",
+    "options": [
+      "we are",
+      "we were",
+      "are we",
+      "we are being"
+    ],
+    "correctAnswer": 1,
+    "explanation": "In reported questions, 'are' backshifts to 'were' and the word order becomes statement order (subject + verb), not question order."
+  },
+  {
+    "id": 89,
+    "question": "They wanted to know which school .......... to.",
+    "code": "",
+    "language": "",
+    "options": [
+      "had I been",
+      "did I go",
+      "I had been",
+      "I have been"
+    ],
+    "correctAnswer": 2,
+    "explanation": "In reported questions, word order is statement order (subject + verb). 'I had been' is the correct backshifted form."
+  },
+  {
+    "id": 90,
+    "question": "Adel wonders when I .......... back home as he needs my help urgently.",
+    "code": "",
+    "language": "",
+    "options": [
+      "had been",
+      "am being",
+      "would be",
+      "will be"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Wonders' is present tense, so no backshift is needed. 'Will be' stays as 'will be' since it's still a future event."
+  }, {
+    "id": 91,
+    "question": "Could you tell me why .......... late for work?",
+    "code": "",
+    "language": "",
+    "options": [
+      "had you come",
+      "did you come",
+      "you had come",
+      "you came"
+    ],
+    "correctAnswer": 2,
+    "explanation": "In reported questions, statement word order is used (subject + verb). 'You had come' is correct with backshift."
+  },
+  {
+    "id": 92,
+    "question": "Could you tell me how old .............. ?",
+    "code": "",
+    "language": "",
+    "options": [
+      "are you",
+      "you are",
+      "you have",
+      "how was I?"
+    ],
+    "correctAnswer": 1,
+    "explanation": "In embedded/reported questions, statement word order is used: 'you are', not 'are you'."
+  },
+  {
+    "id": 93,
+    "question": "The teacher asked me ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "how I was.",
+      "how was I.",
+      "how are you.",
+      "a&b"
+    ],
     "correctAnswer": 0,
-    "explanation": "Third Conditional uses 'if + Past Perfect' and 'would have + past participle' for impossible past situations."
+    "explanation": "In reported questions, statement word order is used: 'how I was' (subject before verb, backshifted)."
   },
   {
-    "id": 7,
-    "question": "If I was fluent in Mandarin, I ......... for that job in Beijing.",
+    "id": 94,
+    "question": "Mrs. Mai inquired .......... I'd accept that offer or not.",
     "code": "",
     "language": "",
-    "options": ["apply", "would apply", "will apply", "have applied"],
-    "correctAnswer": 1,
-    "explanation": "Second Conditional for present unreal situations - were/was + would."
+    "options": [
+      "if",
+      "whether",
+      "that",
+      "a&b"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Both 'if' and 'whether' can introduce reported yes/no questions. 'A&b' is correct since both are acceptable."
   },
   {
-    "id": 8,
-    "question": "If you don't water the plants, they ......... .",
+    "id": 95,
+    "question": "Mrs. Mai inquired .......... or not I'd accept that offer.",
     "code": "",
     "language": "",
-    "options": ["die", "will die", "would die", "dying"],
+    "options": [
+      "if",
+      "whether",
+      "that",
+      "a&b"
+    ],
     "correctAnswer": 1,
-    "explanation": "First Conditional with negative condition - Present Simple + will."
+    "explanation": "When 'or not' immediately follows, only 'whether' is correct: 'whether or not'. 'If or not' is ungrammatical."
   },
   {
-    "id": 9,
-    "question": "If the weather is nice tomorrow, we ......... a picnic.",
+    "id": 96,
+    "question": "Aya must decide .......... to stay or leave.",
     "code": "",
     "language": "",
-    "options": ["have", "will have", "would have", "had"],
+    "options": [
+      "if",
+      "whether",
+      "that",
+      "a&b"
+    ],
     "correctAnswer": 1,
-    "explanation": "First Conditional for likely future event - Present Simple + will."
+    "explanation": "Before a to-infinitive, only 'whether' is used: 'whether to stay or leave'. 'If to stay' is incorrect."
   },
   {
-    "id": 10,
-    "question": "Unless you concentrate, you ......... that mistake.",
+    "id": 97,
+    "question": "I asked .......... their opinion of my new car was.",
     "code": "",
     "language": "",
-    "options": ["make", "will make", "would make", "making"],
+    "options": [
+      "if",
+      "whether",
+      "what",
+      "a&b"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'What' introduces an indirect wh-question about their opinion. 'I asked what their opinion was.'"
+  },
+  {
+    "id": 98,
+    "question": "Could you just tell me what ............. by that.",
+    "code": "",
+    "language": "",
+    "options": [
+      "do you mean",
+      "you meant",
+      "did you mean",
+      "you meaning"
+    ],
     "correctAnswer": 1,
-    "explanation": "Negative condition (unless = if not) - First Conditional structure with will."
+    "explanation": "In embedded questions, statement word order and backshift are required: 'you meant' (not 'did you mean')."
+  },
+  {
+    "id": 99,
+    "question": "He inquired what .......... been doing since he last met me.",
+    "code": "",
+    "language": "",
+    "options": [
+      "was I",
+      "I was",
+      "I had",
+      "had I"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Statement word order in reported questions: 'I had' (subject before auxiliary). 'I had been doing' is correct."
+  },
+  {
+    "id": 100,
+    "question": "He wanted to know where .............. his laptop.",
+    "code": "",
+    "language": "",
+    "options": [
+      "did he put",
+      "he had put",
+      "he puts",
+      "had he put"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Statement word order in reported questions with backshift: 'he had put' (not 'did he put')."
+  },
+  {
+    "id": 101,
+    "question": "The investigator asked the witness what ............. at the scene of the accident the day before.",
+    "code": "",
+    "language": "",
+    "options": [
+      "did he see",
+      "he had been seen",
+      "had he seen",
+      "he had seen"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Statement word order: 'he had seen'. Past perfect backshift of 'he saw'. Active voice is correct here."
+  },
+  {
+    "id": 102,
+    "question": "Amin wanted to know if I .......... in the new course.",
+    "code": "",
+    "language": "",
+    "options": [
+      "has enrolled",
+      "would enroll",
+      "enrol",
+      "will enrol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Will enrol' backshifts to 'would enrol' in reported speech when the reporting verb is past tense."
+  },
+  {
+    "id": 103,
+    "question": "She asked me whether I ............. go to the party the following week.",
+    "code": "",
+    "language": "",
+    "options": [
+      "may",
+      "will",
+      "would",
+      "can"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Will' backshifts to 'would' in reported questions. 'The following week' confirms future reference from past reporting point."
+  },
+  {
+    "id": 104,
+    "question": "I asked Mr Khalid how many pounds .............",
+    "code": "",
+    "language": "",
+    "options": [
+      "he had earned",
+      "had he earned",
+      "has he earned",
+      "he has earned"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Statement word order in reported questions: 'he had earned' (subject before verb, with backshift)."
+  },
+  {
+    "id": 105,
+    "question": "Omar wondered where the charger ............. the day before.",
+    "code": "",
+    "language": "",
+    "options": [
+      "puts",
+      "is putting",
+      "was put",
+      "is put"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Was put' is the passive past simple, backshifted from 'is put'. 'The day before' confirms past time."
+  },
+  {
+    "id": 106,
+    "question": "The police wanted to know .......... had murdered the businessman and .......... .",
+    "code": "",
+    "language": "",
+    "options": [
+      "where / when",
+      "who / why",
+      "whom / who",
+      "what / who"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Who had murdered' (subject question) and 'why' (reason question) both fit the context of a murder investigation."
+  },
+  {
+    "id": 107,
+    "question": "The teacher asked me .......... to Luxor before.",
+    "code": "",
+    "language": "",
+    "options": [
+      "if I has been",
+      "if had I been",
+      "weather I had been",
+      "whether I had been"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Whether I had been' is correct: 'whether' for yes/no reported question + statement word order + past perfect backshift."
+  },
+  {
+    "id": 108,
+    "question": "He asked why ............. late for the meeting.",
+    "code": "",
+    "language": "",
+    "options": [
+      "I had been",
+      "I have been",
+      "have I been",
+      "had I been"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Statement word order in reported questions: 'I had been' (subject before verb, past perfect backshift)."
+  },
+  {
+    "id": 109,
+    "question": "I don't understand why my computer ............. last night.",
+    "code": "",
+    "language": "",
+    "options": [
+      "was crashed",
+      "crashed",
+      "is crashed",
+      "has crashed"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Crashed' is the simple past active form. 'My computer crashed' is grammatically correct (intransitive use)."
+  },
+  {
+    "id": 110,
+    "question": "Dad asked me where .......... all night.",
+    "code": "",
+    "language": "",
+    "options": [
+      "I will be",
+      "I would been",
+      "I've been",
+      "I'd been"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'I'd been' (I had been) is the past perfect backshift, correct for reported questions about the past."
+  },
+  {
+    "id": 111,
+    "question": "She asked him what .......... since he left school.",
+    "code": "",
+    "language": "",
+    "options": [
+      "had he been doing",
+      "he was doing",
+      "he had been doing",
+      "he is doing"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Statement word order: 'he had been doing'. Past perfect continuous backshift of 'he has been doing'."
+  },
+  {
+    "id": 112,
+    "question": "Could you kindly tell me where .......... ?",
+    "code": "",
+    "language": "",
+    "options": [
+      "is the manager",
+      "was the manager",
+      "the manager is",
+      "the manager was"
+    ],
+    "correctAnswer": 2,
+    "explanation": "In embedded questions, statement word order is used: 'the manager is' (subject before verb). Present tense is fine in an embedded question with present reporting verb."
+  },
+  {
+    "id": 113,
+    "question": "Please, let me know where .............",
+    "code": "",
+    "language": "",
+    "options": [
+      "can we meet",
+      "we're going to meet",
+      "we would meet",
+      "will we meet"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Statement word order in embedded questions: 'we're going to meet' keeps subject before verb. Present tense is retained since it's still relevant."
+  },
+  {
+    "id": 114,
+    "question": "Could you tell me why ............. to the hospital yesterday?",
+    "code": "",
+    "language": "",
+    "options": [
+      "did you go",
+      "had you gone",
+      "you went",
+      "you had gone"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Statement word order in embedded questions: 'you went' (subject before verb). Simple past is used for a specific past event."
+  },
+  {
+    "id": 115,
+    "question": "Mother asked me .......... all the money.",
+    "code": "",
+    "language": "",
+    "options": [
+      "why had I spent",
+      "that I had spent",
+      "if I had spent",
+      "when I spend"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Mother asked me that I had spent' — here 'asked' is used with a that-clause reporting what was said, not a question. 'That I had spent' fits the reported statement structure."
+  },
+  {
+    "id": 116,
+    "question": "My brother asked me ............. I'd gone to the hospital, and I answered, 'to visit my friend'.",
+    "code": "",
+    "language": "",
+    "options": [
+      "if",
+      "that",
+      "when",
+      "why"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The answer 'to visit my friend' responds to a reason question. 'Why' is the correct question word."
+  },
+  {
+    "id": 117,
+    "question": "My brother asked me ............. I'd gone to the hospital, and I answered, 'yes, to visit my friend'.",
+    "code": "",
+    "language": "",
+    "options": [
+      "if",
+      "that",
+      "when",
+      "why"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The answer 'yes' shows it was a yes/no question. 'If' introduces reported yes/no questions."
+  },
+  {
+    "id": 118,
+    "question": "The teacher asked Mariam why ............. her homework the day before.",
+    "code": "",
+    "language": "",
+    "options": [
+      "hadn't she done",
+      "she hadn't done",
+      "hasn't she done",
+      "hadn't she do"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Statement word order in reported questions: 'she hadn't done' (subject before verb). Past perfect negative with backshift."
+  },
+  {
+    "id": 119,
+    "question": "She asked, \"When .......... back to London?\"",
+    "code": "",
+    "language": "",
+    "options": [
+      "you go",
+      "I would go",
+      "will you go",
+      "you would go"
+    ],
+    "correctAnswer": 2,
+    "explanation": "This is direct speech (inside quotation marks), so question word order and no backshift apply. 'Will you go' is the natural direct question form."
+  },
+  {
+    "id": 120,
+    "question": "Ramy said to me, \"Where ............. the weekend?\"",
+    "code": "",
+    "language": "",
+    "options": [
+      "you have spent",
+      "have you spent",
+      "are you spent",
+      "did you spent"
+    ],
+    "correctAnswer": 1,
+    "explanation": "This is direct speech (inside quotation marks), so question word order applies. 'Have you spent' is the correct present perfect question form."
+  },
+  {
+    "id": 121,
+    "question": "I asked the little girl what .......... .",
+    "code": "",
+    "language": "",
+    "options": [
+      "the matter was",
+      "was the matter",
+      "is the matter",
+      "the matter is"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Statement word order in reported questions with backshift: 'the matter was' (subject before verb, 'is' → 'was')."
+  },
+  {
+    "id": 122,
+    "question": "Reem wondered when the general manager ............. to attend the next conference.",
+    "code": "",
+    "language": "",
+    "options": [
+      "will travel",
+      "would travel",
+      "has travelled",
+      "is travelling"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Will travel' backshifts to 'would travel' in reported speech when the reporting verb is past tense ('wondered')."
+  },
+  {
+    "id": 123,
+    "question": "Mum asked ............. looked unhappy.",
+    "code": "",
+    "language": "",
+    "options": [
+      "why",
+      "why I",
+      "me why I",
+      "b&c"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Both 'why I' and 'me why I' can be correct depending on context. 'B&c' is the answer as both structures are acceptable."
+  },
+  {
+    "id": 124,
+    "question": "Hamdy asked his brother why ..................",
+    "code": "",
+    "language": "",
+    "options": [
+      "was he late?",
+      "he was late?",
+      "\"he was late?\"",
+      "he was late."
+    ],
+    "correctAnswer": 3,
+    "explanation": "In reported questions, statement word order is used and no question mark is needed at the end. 'He was late.' (with a full stop) is correct."
+  },{
+    "id": 125,
+    "question": "Mum asked, \"Why ............. more money now?\"",
+    "code": "",
+    "language": "",
+    "options": [
+      "you needn't",
+      "you needed",
+      "you need",
+      "do you need"
+    ],
+    "correctAnswer": 3,
+    "explanation": "This is direct speech (inside quotation marks), so question word order applies. 'Do you need' is the correct direct question form."
+  },
+  {
+    "id": 126,
+    "question": "Father said, \"............. your homework, Rodayna?\"",
+    "code": "",
+    "language": "",
+    "options": [
+      "What are doing",
+      "You are doing",
+      "Are you doing",
+      "You doing"
+    ],
+    "correctAnswer": 2,
+    "explanation": "This is direct speech (inside quotation marks), so question word order applies. 'Are you doing' is the correct direct question form."
+  },
+  {
+    "id": 127,
+    "question": "My father asked me what I ............. the moment he arrived.",
+    "code": "",
+    "language": "",
+    "options": [
+      "do",
+      "will do",
+      "was doing",
+      "am doing"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Statement word order in reported questions with backshift: 'was doing' is the past continuous backshift of 'am doing'."
+  },
+  {
+    "id": 128,
+    "question": "The policeman asked the reporter ............. when he was jogging.",
+    "code": "",
+    "language": "",
+    "options": [
+      "what did he lose",
+      "what had he lost",
+      "what he was losing",
+      "what he lost"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Statement word order in reported questions: 'what he lost'. Simple past is used as both actions were simultaneous in the past."
+  },
+  {
+    "id": 129,
+    "question": "Yousef wonders when I ............. back home as he needs my help urgently.",
+    "code": "",
+    "language": "",
+    "options": [
+      "had been",
+      "am being",
+      "would be",
+      "will be"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Wonders' is present tense, so no backshift is needed. 'Will be' stays as the future form for a still-relevant future event."
+  },
+  {
+    "id": 130,
+    "question": "My father asked why ............. that loud noise.",
+    "code": "",
+    "language": "",
+    "options": [
+      "we were making",
+      "were we making",
+      "had we made",
+      "we will make"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Statement word order in reported questions: 'we were making' (subject before verb). Past continuous backshift of 'are making'."
+  },
+  {
+    "id": 131,
+    "question": "The police asked the accused where he ............. at the time of the robbery.",
+    "code": "",
+    "language": "",
+    "options": [
+      "was staying",
+      "did stay",
+      "stay",
+      "am staying"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Statement word order: 'he was staying'. Past continuous backshift of 'is staying', appropriate for an ongoing past action."
+  },
+  {
+    "id": 132,
+    "question": "She wondered .................",
+    "code": "",
+    "language": "",
+    "options": [
+      "how did they leave",
+      "how they did leave",
+      "how they left",
+      "how they will leave"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Statement word order in reported questions with backshift: 'how they left' (subject before verb, 'leave' → 'left')."
+  },
+  {
+    "id": 133,
+    "question": "He wanted me to explain ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "what is the problem",
+      "where did the problem start",
+      "who takes care of the baby",
+      "what the main problem was"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Statement word order in embedded questions: 'what the main problem was' (subject before verb, backshifted)."
+  },
+  {
+    "id": 134,
+    "question": "The shoekeeper asked me ............. to the flea market in Athens before.",
+    "code": "",
+    "language": "",
+    "options": [
+      "did I ever go",
+      "had I ever been",
+      "whether I had ever been",
+      "have I ever been"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Whether I had ever been' uses the correct reported yes/no question structure: 'whether' + statement word order + past perfect backshift."
+  },
+  {
+    "id": 135,
+    "question": "He didn't understand what ............. explained.",
+    "code": "",
+    "language": "",
+    "options": [
+      "his teacher had",
+      "his teacher has",
+      "had his teacher",
+      "was his teacher"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Statement word order: 'his teacher had' (subject before auxiliary). Past perfect backshift of 'his teacher has'."
+  },
+  {
+    "id": 136,
+    "question": "A passer-by asked me if I ............. where the train station was.",
+    "code": "",
+    "language": "",
+    "options": [
+      "was knowing",
+      "knew",
+      "had known",
+      "know"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Know' is a stative verb and doesn't use continuous form. 'Knew' is the simple past backshift of 'know'."
+  },
+  {
+    "id": 137,
+    "question": "My friend asked me which faculty ............. to join the following year.",
+    "code": "",
+    "language": "",
+    "options": [
+      "I hoped",
+      "I would hope",
+      "did I hope",
+      "I will hope"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Statement word order: 'I would hope' (subject before verb). 'Will hope' backshifts to 'would hope' in reported speech."
+  },
+  {
+    "id": 138,
+    "question": "Mariam asks her father ............. he has money because she wants to buy a mobile.",
+    "code": "",
+    "language": "",
+    "options": [
+      "how much",
+      "whether",
+      "how many",
+      "why"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The question is about whether he has money (yes/no), so 'whether' is the correct connector."
+  },
+  {
+    "id": 139,
+    "question": "Mariam asks her father ............. money he has because she wants to buy a mobile.",
+    "code": "",
+    "language": "",
+    "options": [
+      "how much",
+      "whether",
+      "how many",
+      "why"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Money' is uncountable, so 'how much' is the correct quantifier. 'How much money he has' is the correct embedded question."
+  },
+  {
+    "id": 140,
+    "question": "I don't know with whom ............. about the loan.",
+    "code": "",
+    "language": "",
+    "options": [
+      "speak I should",
+      "I should speak",
+      "should I speak",
+      "should speak I"
+    ],
+    "correctAnswer": 1,
+    "explanation": "After a preposition + whom, statement word order is used: 'I should speak' (subject before verb)."
+  },
+  {
+    "id": 141,
+    "question": "The teacher asked Ahmed ............. all the way on foot.",
+    "code": "",
+    "language": "",
+    "options": [
+      "if he come",
+      "if did he come",
+      "if does he come",
+      "if he had come"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'If he had come' uses the correct reported yes/no question structure: 'if' + statement word order + past perfect backshift."
+  },
+  {
+    "id": 142,
+    "question": "Amgad asked if he ............. shopping with us the following day.",
+    "code": "",
+    "language": "",
+    "options": [
+      "could come",
+      "can come",
+      "come",
+      "had come"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Can' backshifts to 'could' in reported speech. 'Could come' is the correct backshifted form."
+  },
+  {
+    "id": 143,
+    "question": "My brother couldn't find the instructions and he asked me where .............",
+    "code": "",
+    "language": "",
+    "options": [
+      "were they",
+      "they were",
+      "they are",
+      "is it"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Statement word order in reported questions: 'they were' (subject before verb, backshifted from 'they are')."
+  },
+  {
+    "id": 144,
+    "question": "Magda asked ............. Mum's birthday party there.",
+    "code": "",
+    "language": "",
+    "options": [
+      "if they can have",
+      "were they able to have",
+      "whether they could have",
+      "could they have"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Whether they could have' uses the correct reported yes/no question structure: 'whether' + statement word order + backshift ('can' → 'could')."
+  },
+  {
+    "id": 145,
+    "question": "Magda asks ............. Mum's birthday party here.",
+    "code": "",
+    "language": "",
+    "options": [
+      "if they can have",
+      "were they able to have",
+      "whether they could have",
+      "could they have"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Present tense reporting verb ('asks') means no backshift. 'If they can have' keeps 'can' unchanged."
+  },
+  {
+    "id": 146,
+    "question": "That man had a very serious expression on his face when I asked him .............",
+    "code": "",
+    "language": "",
+    "options": [
+      "why was the game canceled",
+      "why the game was canceled",
+      "why was canceled the game",
+      "why was the cancellation of the game"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Statement word order in reported questions: 'why the game was canceled' (subject before verb)."
+  },
+  {
+    "id": 147,
+    "question": "\"Can I take your telephone number?\" asked Kerolos.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Kerolos wanted to take my telephone number.",
+      "Kerolos asked if he could take my telephone number.",
+      "Kerolos asked to take my telephone number.",
+      "a, b & c"
+    ],
+    "correctAnswer": 3,
+    "explanation": "All three options correctly report the question in different ways: A reports the intent, B uses 'asked if + could' (standard reported yes/no question), C uses 'asked + to infinitive'. All are acceptable."
+  },
+  {
+    "id": 148,
+    "question": "Which of the following sentences is structurally correct?",
+    "code": "",
+    "language": "",
+    "options": [
+      "She wanted to know whether they would be having breakfast or not.",
+      "She wanted to know how they would be having breakfast or not.",
+      "She wanted to know when they would be having breakfast or not.",
+      "She wanted to know that they would be having breakfast or not."
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Whether...or not' is the correct structure for reported yes/no questions. 'How', 'when', and 'that' don't fit the 'or not' pattern."
+  },
+  {
+    "id": 149,
+    "question": "\"Why didn't you follow my advice?\" ..............................",
+    "code": "",
+    "language": "",
+    "options": [
+      "He asked me to follow his advice.",
+      "He asked me not to follow his advice.",
+      "He asked me why I did follow his advice.",
+      "He asked me why I hadn't followed his advice."
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Why didn't you follow' backshifts to 'why I hadn't followed' in reported speech. 'You' → 'I' and 'didn't follow' → 'hadn't followed'."
+  },
+  {
+    "id": 150,
+    "question": "\"Do you play the guitar?\" Hagar asked .............",
+    "code": "",
+    "language": "",
+    "options": [
+      "if had I played the guitar.",
+      "if I had played the guitar.",
+      "if did I play the guitar.",
+      "if I played the guitar."
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Do you play' backshifts to 'I played' (simple past). Statement word order: 'if I played the guitar.'"
+  },
+  {
+    "id": 151,
+    "question": "He said to me, \"Would you like to have a drink with me?\"",
+    "code": "",
+    "language": "",
+    "options": [
+      "He asked me if I liked to have a drink with him.",
+      "He invited to have a drink with him.",
+      "He invited me to have a drink with him.",
+      "He invited me having a drink with him."
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Would you like to' is an invitation. 'Invited + object + to infinitive' is the correct reported form. 'He invited me to have a drink with him.'"
+  },{
+    "id": 152,
+    "question": "Which of the following sentences is structurally correct?",
+    "code": "",
+    "language": "",
+    "options": [
+      "Aya asked Nada if she does anything tomorrow.",
+      "Aya asked Nada if she is doing anything the previous day.",
+      "Aya asked Nada if she has done anything the day before.",
+      "Aya asked Nada if she was doing anything the next day."
+    ],
+    "correctAnswer": 3,
+    "explanation": "Past tense reporting verb ('asked') requires backshift: 'is doing' → 'was doing'. 'Tomorrow' → 'the next day'. Option D has correct backshift and correct time expression."
+  },
+  {
+    "id": 153,
+    "question": "Which sentence correctly reports the question: \"What does she study?\"",
+    "code": "",
+    "language": "",
+    "options": [
+      "He asked me what she studied.",
+      "He asked me what she studies.",
+      "He asked me what did she study.",
+      "He asked what does she study."
+    ],
+    "correctAnswer": 0,
+    "explanation": "Statement word order + backshift: 'what she studied' (subject before verb, 'does study' → 'studied')."
+  },
+  {
+    "id": 154,
+    "question": "Which of the following sentences is structurally correct?",
+    "code": "",
+    "language": "",
+    "options": [
+      "She asked me to tell her how much money did I pay for my new suit.",
+      "She asked me to tell her how much money had I paid for my new suit.",
+      "She asked me to tell her how much money I pay for my new suit.",
+      "She asked me to tell her how much money I had paid for my new suit."
+    ],
+    "correctAnswer": 3,
+    "explanation": "Statement word order + backshift: 'how much money I had paid' (subject before verb, past perfect backshift). Option D is the only one with correct word order and backshift."
+  },
+  {
+    "id": 155,
+    "question": "\"He asked me where did I live.\" Which of the following corrects the mistake in this sentence?",
+    "code": "",
+    "language": "",
+    "options": [
+      "asked → told",
+      "did I live → I lived",
+      "where → when",
+      "live → living"
+    ],
+    "correctAnswer": 1,
+    "explanation": "In reported questions, statement word order is required: 'did I live' must change to 'I lived' (subject before verb, no auxiliary 'did')."
+  },
+  {
+    "id": 156,
+    "question": "\"Where do you live? Can I take your telephone number?\" asked Hossam. Hossam inquired where I lived and ............. he could take my telephone number.",
+    "code": "",
+    "language": "",
+    "options": [
+      "if",
+      "where",
+      "that",
+      "which"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'If' introduces a reported yes/no question. 'Can I take your number?' → 'if he could take my telephone number'."
+  },
+  {
+    "id": 157,
+    "question": "Nada asked, \"When are you repairing my tablet for me, Mohamed?\" Nada asked Mohamed when ............. was repairing her tablet for her.",
+    "code": "",
+    "language": "",
+    "options": [
+      "she",
+      "he",
+      "him",
+      "her"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'You' in the direct question refers to Mohamed (male), so it changes to 'he' in reported speech."
+  },
+  {
+    "id": 158,
+    "question": "Which of the following sentences is structurally correct?",
+    "code": "",
+    "language": "",
+    "options": [
+      "They asked us if we are going anywhere at the weekend.",
+      "They asked us if we were going anywhere at the weekend.",
+      "They asked us if we will go anywhere at the weekend.",
+      "They asked us if we have been going anywhere at the weekend."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Past tense reporting verb ('asked') requires backshift: 'are going' → 'were going'. Option B is the only one with correct backshift."
+  },
+  {
+    "id": 159,
+    "question": "\" ............. this place last year?\", asked Zeyad. Taha asked me if I had visited that place the previous year.",
+    "code": "",
+    "language": "",
+    "options": [
+      "have you visited",
+      "Had you visited",
+      "Did you visit",
+      "You visited"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The reported form uses past perfect 'had visited', which is the backshift of simple past 'Did you visit'. So the direct question was 'Did you visit'."
+  },
+  {
+    "id": 160,
+    "question": "\"Can you tell me what time was it now?\" Which of the following corrects the mistake in this sentence?",
+    "code": "",
+    "language": "",
+    "options": [
+      "was it → is it",
+      "what → when",
+      "now → then",
+      "was it → it is"
+    ],
+    "correctAnswer": 3,
+    "explanation": "In embedded questions, statement word order is required: 'was it' must change to 'it is' (subject before verb). Also 'now' should stay as context is present, but the main error is word order."
+  },
+  {
+    "id": 161,
+    "question": "Don't go far with your imagination. \"A bird in hand is better than ......... dozen on a tree\".",
+    "code": "",
+    "language": "",
+    "options": [
+      "the",
+      "a",
+      "few",
+      "no article"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'A dozen' uses the indefinite article 'a' as it refers to an unspecified number in a general proverb."
+  },
+  {
+    "id": 162,
+    "question": "She is ......... Egyptian woman.",
+    "code": "",
+    "language": "",
+    "options": [
+      "a",
+      "the",
+      "an",
+      "no article"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Egyptian' starts with a vowel letter but has the consonant sound /ɪ/, so 'a' (not 'an') is used."
+  },
+  {
+    "id": 163,
+    "question": "I think John is ......... European man.",
+    "code": "",
+    "language": "",
+    "options": [
+      "an",
+      "a",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'European' starts with the consonant sound /j/ (like 'you'), so 'a' is used, not 'an'."
+  },
+  {
+    "id": 164,
+    "question": "I read ......... useful book yesterday.",
+    "code": "",
+    "language": "",
+    "options": [
+      "no article",
+      "the",
+      "an",
+      "a"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Useful' starts with the consonant sound /j/, so 'a' is used, not 'an'. 'A useful book' is correct."
+  },
+  {
+    "id": 165,
+    "question": "My parents wanted me to have ......... good education.",
+    "code": "",
+    "language": "",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'A good education' uses the indefinite article 'a' as it refers to education in general (first mention, non-specific)."
+  },
+  {
+    "id": 166,
+    "question": "My God! ......... mess! It's awful!",
+    "code": "",
+    "language": "",
+    "options": [
+      "What a",
+      "What",
+      "How",
+      "How a"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'What a + singular countable noun' is used in exclamations. 'What a mess!' is the correct exclamation structure."
+  },
+  {
+    "id": 167,
+    "question": "Ali is ......... 15-year-old boy and other teenagers are bullying him.",
+    "code": "",
+    "language": "",
+    "options": [
+      "the",
+      "a",
+      "an",
+      "no article"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'15-year-old' starts with the consonant sound /f/ (fifteen), so 'a' is used. Also it's a first mention, non-specific reference."
+  },
+  {
+    "id": 168,
+    "question": "He is ......... one-eyed man. He can't see well.",
+    "code": "",
+    "language": "",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'One-eyed' starts with the consonant sound /w/ (like 'won'), so 'a' is used, not 'an'."
+  },
+  {
+    "id": 169,
+    "question": "Thank you for ......... advice you gave me.",
+    "code": "",
+    "language": "",
+    "options": [
+      "no article",
+      "a",
+      "an",
+      "the"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'The' is used because the advice is specific — the advice already given (second mention, identified by the relative clause 'you gave me')."
+  },
+  {
+    "id": 170,
+    "question": "Have you finished ......... book I lent you?",
+    "code": "",
+    "language": "",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'The' is used for a specific book — the one already identified ('I lent you'). Specific/known reference requires 'the'."
+  },
+  {
+    "id": 171,
+    "question": "I read a book. ......... book is really useful.",
+    "code": "",
+    "language": "",
+    "options": [
+      "A",
+      "An",
+      "The",
+      "No article"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'The' is used for second mention. The book was introduced with 'a' in the first sentence, so it becomes 'the' when referred to again."
+  },
+  {
+    "id": 172,
+    "question": "......... Pacific Ocean is the largest and deepest of the world ocean basins.",
+    "code": "",
+    "language": "",
+    "options": [
+      "A",
+      "The",
+      "An",
+      "No article"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'The' is used with names of oceans, seas, rivers, and mountain ranges. 'The Pacific Ocean' is the correct form."
+  },
+  {
+    "id": 173,
+    "question": "He went to ......... hospital because he was ill.",
+    "code": "",
+    "language": "",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": 3,
+    "explanation": "No article is used with 'hospital' when referring to the purpose/function (being a patient), not a specific building. 'Go to hospital' = be admitted as a patient."
+  },
+  {
+    "id": 174,
+    "question": "He went to ......... hospital to visit his sick uncle.",
+    "code": "",
+    "language": "",
+    "options": [
+      "a",
+      "the",
+      "an",
+      "no article"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'The' is used when visiting a specific hospital (as a visitor, not a patient). It refers to a particular building."
+  },
+  {
+    "id": 175,
+    "question": "Nothing in life is better than peace of ......... mind.",
+    "code": "",
+    "language": "",
+    "options": [
+      "a",
+      "an",
+      "no article",
+      "the"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Peace of mind' is a fixed expression/idiom that takes no article."
+  },
+  {
+    "id": 176,
+    "question": "I always have ......... breakfast with family at home.",
+    "code": "",
+    "language": "",
+    "options": [
+      "no article",
+      "the",
+      "an",
+      "a"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Meals (breakfast, lunch, dinner) take no article when used in a general sense. 'Have breakfast' is the standard form."
+  },
+  {
+    "id": 177,
+    "question": "......... lunch I had yesterday with my friends was delicious.",
+    "code": "",
+    "language": "",
+    "options": [
+      "A",
+      "An",
+      "The",
+      "No article"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'The' is used because the lunch is specific — identified by 'I had yesterday with my friends'. Specific reference requires 'the'."
+  },
+  {
+    "id": 178,
+    "question": "......... women play an important role in society.",
+    "code": "",
+    "language": "",
+    "options": [
+      "No article",
+      "The",
+      "An",
+      "A"
+    ],
+    "correctAnswer": 0,
+    "explanation": "No article is used when making a general statement about a whole category. 'Women in general' takes no article."
+  },
+  {
+    "id": 179,
+    "question": "My dad played ......... football when he was young.",
+    "code": "",
+    "language": "",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Sports and games take no article: 'play football', 'play tennis', 'play chess' — no article needed."
+  },
+  {
+    "id": 180,
+    "question": "......... poor are always in need of help to lead ......... better life.",
+    "code": "",
+    "language": "",
+    "options": [
+      "a / a",
+      "The / .",
+      "The / a",
+      ". / the"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'The poor' = poor people in general (the + adjective = group of people). 'A better life' uses 'a' as it's a non-specific singular countable noun."
+  },
+  {
+    "id": 181,
+    "question": "People in ......... Europe speak many languages.",
+    "code": "",
+    "language": "",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Continents take no article: 'Europe', 'Africa', 'Asia'. 'In Europe' needs no article."
+  },
+  {
+    "id": 182,
+    "question": "......... fear is a perfectly natural human feeling.",
+    "code": "",
+    "language": "",
+    "options": [
+      "The",
+      "A",
+      "An",
+      "No article"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Abstract nouns used in a general sense take no article. 'Fear' as a general concept needs no article."
+  },
+  {
+    "id": 183,
+    "question": "There are millions of stars in ......... space.",
+    "code": "",
+    "language": "",
+    "options": [
+      "an",
+      "no article",
+      "a",
+      "the"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Space' (outer space) is used without an article when referring to the universe in general."
+  },
+  {
+    "id": 184,
+    "question": "Ali, ......... man you met yesterday, is ......... honest man.",
+    "code": "",
+    "language": "",
+    "options": [
+      "a / a",
+      "the / a",
+      "the / an",
+      "a / an"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'The man you met yesterday' — specific (identified by relative clause) → 'the'. 'An honest man' — 'honest' starts with vowel sound /ɒ/ → 'an'."
+  },
+  {
+    "id": 185,
+    "question": "I don't know what to do, so I am going to ask my teacher for ......... advice.",
+    "code": "",
+    "language": "",
+    "options": [
+      "an",
+      "some",
+      "no article",
+      "both b & c"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Advice' is uncountable. Both 'some advice' and no article ('ask for advice') are correct. 'Both b & c' is the answer."
   }
 ]

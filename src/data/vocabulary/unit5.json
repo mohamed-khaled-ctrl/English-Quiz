@@ -1,92 +1,1357 @@
 [
   {
-    "id": 1,
-    "question": "The ......... provided clear explanations and helpful feedback on my assignments.",
+    "id": 90,
+    "question": "To develop a new idea, we have to ... which means we need to try different ways than the traditional ones.",
     "code": "",
     "language": "",
-    "options": ["instructor", "student", "janitor"],
+    "options": [
+      "spill the beans",
+      "think out of the box",
+      "hit the books",
+      "hold your horses"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Think out of the box' is an idiomatic expression meaning to think creatively or differently from usual methods."
+  },
+  {
+    "id": 91,
+    "question": "I decided to find a career to match my ..................",
+    "code": "",
+    "language": "",
+    "options": [
+      "skirts",
+      "skins",
+      "skulls",
+      "skills"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Skills' refers to one's abilities or expertise, fitting the context of matching a career to one's qualifications."
+  },
+  {
+    "id": 92,
+    "question": "When I have an important decision to .............., I always feel nervous.",
+    "code": "",
+    "language": "",
+    "options": [
+      "make",
+      "do",
+      "get",
+      "act"
+    ],
     "correctAnswer": 0,
-    "explanation": "An instructor is a teacher who explains lessons and provides feedback to students."
+    "explanation": "'Make a decision' is the correct and natural collocation meaning to decide on something."
   },
   {
-    "id": 2,
-    "question": "She has a strong ......... for mathematics and consistently scores well on exams.",
+    "id": 93,
+    "question": "There are a lot of .................. in this company, but we still need more.",
     "code": "",
     "language": "",
-    "options": ["weakness", "aptitude", "difficulty"],
-    "correctAnswer": 1,
-    "explanation": "Aptitude means natural ability or talent in a particular field, like mathematics."
+    "options": [
+      "employers",
+      "employs",
+      "employees",
+      "employment"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Employees' refers to people who work for a company, fitting the context of needing more staff."
   },
   {
-    "id": 3,
-    "question": "The ......... required hours of research and careful analysis before submission.",
+    "id": 94,
+    "question": "To be .................., you must be good at your job.",
     "code": "",
     "language": "",
-    "options": ["exam", "thesis", "quiz"],
-    "correctAnswer": 1,
-    "explanation": "A thesis is a major academic research project that requires extensive work."
+    "options": [
+      "employable",
+      "employer",
+      "employee",
+      "employment"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Employable' means having the skills or qualities needed to get a job, fitting the requirement of being good at one's job."
   },
   {
-    "id": 4,
-    "question": "He decided to ......... his knowledge by taking advanced courses in his field.",
+    "id": 95,
+    "question": "Most creatures have some .................. features.",
     "code": "",
     "language": "",
-    "options": ["forget", "expand", "limit"],
-    "correctAnswer": 1,
-    "explanation": "Expand means to make larger or increase, which is appropriate for growing knowledge."
+    "options": [
+      "insulated",
+      "comment",
+      "complain",
+      "common"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Common features' refers to characteristics shared by most creatures."
   },
   {
-    "id": 5,
-    "question": "The school provides a comprehensive ......... that covers science, arts, and languages.",
+    "id": 96,
+    "question": "Academic qualifications and foreign languages are a sort of .......... skills.",
     "code": "",
     "language": "",
-    "options": ["building", "curriculum", "staff"],
+    "options": [
+      "computing",
+      "hard",
+      "soft",
+      "personal"
+    ],
     "correctAnswer": 1,
-    "explanation": "A curriculum is the set of courses and subjects offered by an educational institution."
+    "explanation": "'Hard skills' refers to teachable, measurable abilities like academic qualifications and language proficiency."
   },
   {
-    "id": 6,
-    "question": "She worked hard to ......... her goals of becoming a doctor by studying medicine.",
+    "id": 97,
+    "question": ".................. of the new bridge will begin in the spring.",
     "code": "",
     "language": "",
-    "options": ["abandon", "achieve", "avoid"],
-    "correctAnswer": 1,
-    "explanation": "Achieve means to accomplish or reach a goal through effort."
+    "options": [
+      "Destruction",
+      "Collection",
+      "Construction",
+      "Prevention"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Construction' refers to the process of building something, fitting the context of a new bridge being built."
   },
   {
-    "id": 7,
-    "question": "The ......... between the lecture notes and the textbook helped clarify difficult concepts.",
+    "id": 98,
+    "question": "Students found the lecture .................. and boring.",
     "code": "",
     "language": "",
-    "options": ["difference", "connection", "disconnect"],
+    "options": [
+      "exciting",
+      "repetitive",
+      "amazing",
+      "impressive"
+    ],
     "correctAnswer": 1,
-    "explanation": "A connection between different learning materials helps students understand better."
+    "explanation": "'Repetitive' means repeating the same thing, which fits the negative description alongside 'boring'."
   },
   {
-    "id": 8,
-    "question": "His ......... in the essay competition earned him recognition and a scholarship.",
+    "id": 99,
+    "question": "Effective .................. leads to better problem-solving and outcomes.",
     "code": "",
     "language": "",
-    "options": ["failure", "success", "attempt"],
-    "correctAnswer": 1,
-    "explanation": "Success in competition resulted in recognition and a scholarship."
+    "options": [
+      "collaboration",
+      "resistance",
+      "separation",
+      "dissociation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Collaboration' means working together, which leads to better problem-solving and outcomes."
   },
   {
-    "id": 9,
-    "question": "The ......... encouraged critical thinking and asked students to analyze information deeply.",
+    "id": 100,
+    "question": "A lack of .................. literacy can limit access to online services and information.",
     "code": "",
     "language": "",
-    "options": ["examination", "lecture", "break"],
-    "correctAnswer": 1,
-    "explanation": "A lecture is a teaching session where instructors present and discuss material."
+    "options": [
+      "original",
+      "literal",
+      "illegal",
+      "digital"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Digital literacy' refers to the ability to use technology effectively, fitting the context of accessing online services."
   },
   {
-    "id": 10,
-    "question": "She received a ......... for her outstanding academic performance throughout the year.",
+    "id": 101,
+    "question": "Successful digital .................. requires changes in culture as well as technology.",
     "code": "",
     "language": "",
-    "options": ["punishment", "scholarship", "warning"],
+    "options": [
+      "formation",
+      "transformation",
+      "mission",
+      "impression"
+    ],
     "correctAnswer": 1,
-    "explanation": "A scholarship is an award given to students for excellent academic achievement."
+    "explanation": "'Digital transformation' refers to the process of adopting digital technology, which requires both cultural and technological change."
+  },
+  {
+    "id": 102,
+    "question": "Her books offer deep human .................. into social relationships.",
+    "code": "",
+    "language": "",
+    "options": [
+      "sight",
+      "oversight",
+      "site",
+      "insight"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Insight into' is the correct and natural collocation meaning a deep understanding of something."
+  },
+  {
+    "id": 103,
+    "question": "A positive .................. helps overcome challenges.",
+    "code": "",
+    "language": "",
+    "options": [
+      "mindset",
+      "mind map",
+      "mind business",
+      "insight"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Mindset' refers to a person's attitude or way of thinking, and a positive one helps in overcoming challenges."
+  },
+  {
+    "id": 104,
+    "question": "Hard work and creativity help employees .................. the career ladder.",
+    "code": "",
+    "language": "",
+    "options": [
+      "jump",
+      "run",
+      "climb",
+      "pick"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Climb the career ladder' is an idiomatic expression meaning to progress and advance in one's career."
+  },{
+    "id": 105,
+    "question": "Never be afraid to be creative and think .......... the box when facing challenges.",
+    "code": "",
+    "language": "",
+    "options": [
+      "outside",
+      "beside",
+      "inside",
+      "next to"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Think outside the box' is an idiomatic expression meaning to think creatively or differently from usual methods."
+  },
+  {
+    "id": 106,
+    "question": "To .......... ahead of the curve, the university introduced AI tools into the curriculum.",
+    "code": "",
+    "language": "",
+    "options": [
+      "leave",
+      "stay",
+      "make",
+      "bring"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Stay ahead of the curve' is an idiomatic expression meaning to be more advanced or up-to-date than others."
+  },
+  {
+    "id": 107,
+    "question": "Successful leaders show .......... when dealing with challenges.",
+    "code": "",
+    "language": "",
+    "options": [
+      "inability",
+      "flexibility",
+      "incapacity",
+      "disability"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Flexibility' means the ability to adapt to changing circumstances, a key trait of successful leaders."
+  },
+  {
+    "id": 108,
+    "question": "Teachers with high .......... intelligence understand students' feelings better.",
+    "code": "",
+    "language": "",
+    "options": [
+      "emotional",
+      "fictional",
+      "irrational",
+      "national"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Emotional intelligence' refers to the ability to understand and manage emotions, helping teachers connect with students' feelings."
+  },
+  {
+    "id": 109,
+    "question": "Our understanding of the disease has .......... significantly thanks to modern technology.",
+    "code": "",
+    "language": "",
+    "options": [
+      "dropped",
+      "fallen",
+      "delayed",
+      "advanced"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Advanced' means progressed or improved, fitting how modern technology has increased understanding of the disease."
+  },
+  {
+    "id": 110,
+    "question": "Our company uses .......... software to analyze data. It's the latest version.",
+    "code": "",
+    "language": "",
+    "options": [
+      "ancient",
+      "outdated",
+      "advanced",
+      "irrelevant"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Advanced software' refers to the latest, most modern version, fitting the description of being the newest version."
+  },
+  {
+    "id": 111,
+    "question": "The new technology will allow scientists to measure air pollution levels with greater ......",
+    "code": "",
+    "language": "",
+    "options": [
+      "fluency",
+      "accuracy",
+      "deficiency",
+      "inadequacy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Accuracy' refers to the precision of measurements, fitting the context of improved technology for measuring pollution."
+  },
+  {
+    "id": 112,
+    "question": "Many patients are .............. with autism after showing early symptoms.",
+    "code": "",
+    "language": "",
+    "options": [
+      "diagnosed",
+      "treated",
+      "lived",
+      "survived"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Diagnosed with' is the correct and natural collocation meaning identified as having a medical condition."
+  },
+  {
+    "id": 113,
+    "question": "His explanation was .............., leaving no room for doubt.",
+    "code": "",
+    "language": "",
+    "options": [
+      "imperfect",
+      "inaccurate",
+      "imprecise",
+      "flawless"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Flawless' means perfect or without errors, fitting an explanation that leaves no room for doubt."
+  },
+  {
+    "id": 114,
+    "question": ".......... response to your inquiry, I'm attaching some documents which explain what our company does.",
+    "code": "",
+    "language": "",
+    "options": [
+      "To",
+      "On",
+      "In",
+      "With"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'In response to' is the correct idiomatic expression meaning as a reply to something."
+  },
+  {
+    "id": 115,
+    "question": "Choosing a ..................proof career can secure long-term opportunities.",
+    "code": "",
+    "language": "",
+    "options": [
+      "nowadays",
+      "future",
+      "past",
+      "present"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Future-proof' means designed to remain useful or relevant in the future, fitting the idea of long-term career security."
+  },
+  {
+    "id": 116,
+    "question": "The fire provided much-needed .............. on the cold night.",
+    "code": "",
+    "language": "",
+    "options": [
+      "warmth",
+      "chilliness",
+      "violence",
+      "indifference"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Warmth' refers to heat, which a fire provides especially needed on a cold night."
+  },
+  {
+    "id": 117,
+    "question": "She was overcome with .............. and burst into tears when she heard the news.",
+    "code": "",
+    "language": "",
+    "options": [
+      "movement",
+      "motion",
+      "promotion",
+      "emotion"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Overcome with emotion' is the correct and natural collocation describing being overwhelmed by feelings."
+  },
+  {
+    "id": 118,
+    "question": "There's a certain .............. in watching a sunrise.",
+    "code": "",
+    "language": "",
+    "options": [
+      "boredom",
+      "monotony",
+      "magic",
+      "carelessness"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Magic' here refers to a wonderful or special quality, fitting the beauty and awe of watching a sunrise."
+  },
+  {
+    "id": 119,
+    "question": "Machines can .............. human speech but not emotions.",
+    "code": "",
+    "language": "",
+    "options": [
+      "decide",
+      "imitate",
+      "compare",
+      "avoid"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Imitate' means to copy or reproduce something, fitting how machines can replicate human speech but not feelings."
+  },
+  {
+    "id": 120,
+    "question": "Before making a decision, we must .......... all possible outcomes.",
+    "code": "",
+    "language": "",
+    "options": [
+      "analyze",
+      "advise",
+      "realize",
+      "devise"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Analyze' means to examine carefully, fitting the need to consider all possible outcomes before deciding."
+  },
+  {
+    "id": 121,
+    "question": "They were .............. to find out who won the game. They say their team played so well.",
+    "code": "",
+    "language": "",
+    "options": [
+      "furious",
+      "indifferent",
+      "unconcerned",
+      "curious"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Curious' means wanting to know something, fitting their eagerness to find out who won given their team played well."
+  },
+  {
+    "id": 122,
+    "question": "The escaped convict was .............. after a week on the run.",
+    "code": "",
+    "language": "",
+    "options": [
+      "set free",
+      "left",
+      "captured",
+      "released"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Captured' means caught or apprehended, fitting the context of an escaped convict being found after running away."
+  },
+  {
+    "id": 123,
+    "question": "Many families rely on a steady .......... to cover living expenses.",
+    "code": "",
+    "language": "",
+    "options": [
+      "income",
+      "money",
+      "cash",
+      "currency"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'A steady income' is the correct and natural collocation referring to regular earnings used to cover expenses."
+  },
+  {
+    "id": 124,
+    "question": "The .............. is responsible for providing a safe working environment.",
+    "code": "",
+    "language": "",
+    "options": [
+      "employer",
+      "employee",
+      "worker",
+      "staff"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Employer' refers to the person or organization responsible for providing safe working conditions for employees."
+  },
+  {
+    "id": 125,
+    "question": "She works hard to keep .......... with the latest trends in technology.",
+    "code": "",
+    "language": "",
+    "options": [
+      "off",
+      "away",
+      "up",
+      "down"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Keep up with' is the correct and natural collocation meaning to stay informed or current with something."
+  },
+  {
+    "id": 126,
+    "question": "She has a very .......... nature, always pushing herself to be the best.",
+    "code": "",
+    "language": "",
+    "options": [
+      "repetitive",
+      "protective",
+      "relative",
+      "competitive"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Competitive' describes someone who strives to be the best, fitting the description of always pushing to excel."
+  },
+  {
+    "id": 127,
+    "question": "The manager asked his .......... to take notes during the meeting.",
+    "code": "",
+    "language": "",
+    "options": [
+      "accountant",
+      "participant",
+      "assistant",
+      "applicant"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Assistant' refers to someone who helps with tasks, fitting the role of taking notes during a meeting."
+  },
+  {
+    "id": 128,
+    "question": "Good data .......... ensures that information is accurate, accessible, and secure.",
+    "code": "",
+    "language": "",
+    "options": [
+      "mismanagement",
+      "management",
+      "mistreatment",
+      "violation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Data management' refers to organizing and handling data properly, ensuring accuracy and security."
+  },
+  {
+    "id": 129,
+    "question": "When students show a .............. of interest, I try to give them extra encouragement.",
+    "code": "",
+    "language": "",
+    "options": [
+      "star",
+      "stain",
+      "stock",
+      "spark"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'A spark of interest' is an idiomatic expression meaning a small sign or beginning of curiosity or enthusiasm."
+  },
+  {
+    "id": 130,
+    "question": "She .......... when she saw the breathtaking view.",
+    "code": "",
+    "language": "",
+    "options": [
+      "respired",
+      "breathed",
+      "gasped",
+      "inspired"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Gasped' means to take a sudden sharp breath, often from surprise or amazement, fitting the reaction to a breathtaking view."
+  },
+  {
+    "id": 131,
+    "question": "Children often find it easier to adapt .......... changes in their routine.",
+    "code": "",
+    "language": "",
+    "options": [
+      "in",
+      "to",
+      "with",
+      "for"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Adapt to' is the correct preposition used to describe adjusting to new conditions or changes."
+  },
+  {
+    "id": 132,
+    "question": "Many people .......... the feeling of being part of a team after retirement.",
+    "code": "",
+    "language": "",
+    "options": [
+      "dismiss",
+      "mess",
+      "press",
+      "miss"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Miss' means to feel the loss or absence of something, fitting the longing for team belonging after retirement."
+  },
+  {
+    "id": 133,
+    "question": "Mozart was famous for his ability to .............. symphonies.",
+    "code": "",
+    "language": "",
+    "options": [
+      "compose",
+      "impose",
+      "decompose",
+      "diagnose"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Compose' means to create or write music, fitting Mozart's famous ability to write symphonies."
+  },
+  {
+    "id": 134,
+    "question": "She .......... the recipe from the old cookbook.",
+    "code": "",
+    "language": "",
+    "options": [
+      "gave",
+      "left",
+      "robbed",
+      "copied"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Copied' means to reproduce something exactly, fitting taking a recipe from a cookbook."
+  },
+  {
+    "id": 135,
+    "question": "The .............. requires him to finish work by the end of the year.",
+    "code": "",
+    "language": "",
+    "options": [
+      "extract",
+      "contact",
+      "contract",
+      "abstract"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Contract' refers to a formal agreement, fitting a work obligation with a deadline."
+  },
+  {
+    "id": 136,
+    "question": "The novel's plot .............. shocked all the readers.",
+    "code": "",
+    "language": "",
+    "options": [
+      "twist",
+      "test",
+      "request",
+      "quest"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Plot twist' refers to an unexpected turn of events in a story, fitting something that shocks readers."
+  },
+  {
+    "id": 137,
+    "question": "The new software update is .............. to the system's security. It will make the system work efficiently.",
+    "code": "",
+    "language": "",
+    "options": [
+      "insignificant",
+      "critical",
+      "useless",
+      "harmful"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Critical to' means extremely important for, fitting how the update is essential for security and efficiency."
+  },
+  {
+    "id": 138,
+    "question": "His skill, .............. with hard work, led to great success.",
+    "code": "",
+    "language": "",
+    "options": [
+      "contacted",
+      "attached",
+      "combined",
+      "compared"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Combined with' is the correct and natural collocation meaning joined together with something else."
+  },
+  {
+    "id": 139,
+    "question": "Leaders need both knowledge and .............. to make the right decisions.",
+    "code": "",
+    "language": "",
+    "options": [
+      "prejudice",
+      "wisdom",
+      "ignorance",
+      "dishonesty"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Wisdom' refers to good judgment, fitting alongside knowledge as needed to make sound decisions."
+  },
+  {
+    "id": 140,
+    "question": "Memories of childhood are a personal ..................",
+    "code": "",
+    "language": "",
+    "options": [
+      "treasure",
+      "torture",
+      "torment",
+      "deception"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Treasure' refers to something highly valued, fitting how childhood memories are often cherished."
+  },{
+    "id": 141,
+    "question": "We woke up .............. the sound of heavy rain on the roof, making us want to stay in bed.",
+    "code": "",
+    "language": "",
+    "options": [
+      "for",
+      "on",
+      "at",
+      "to"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Woke up at the sound of' is the correct preposition used to describe being awakened by a noise."
+  },
+  {
+    "id": 142,
+    "question": "The student .............. a prize for achieving the highest marks in the competition.",
+    "code": "",
+    "language": "",
+    "options": [
+      "gave",
+      "awarded",
+      "won",
+      "granted"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Won a prize' is the correct and natural collocation meaning to receive an award for achievement."
+  },
+  {
+    "id": 143,
+    "question": "The company needs to .............. more workers to meet the growing demand.",
+    "code": "",
+    "language": "",
+    "options": [
+      "fire",
+      "hire",
+      "tire",
+      "dire"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Hire' means to employ someone, fitting the need to bring in more workers to meet demand."
+  },
+  {
+    "id": 144,
+    "question": "The actor's performance helped .............. the story to life on stage.",
+    "code": "",
+    "language": "",
+    "options": [
+      "bring",
+      "take",
+      "change",
+      "charge"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Bring to life' is an idiomatic expression meaning to make something seem real or vivid, as a good performance does."
+  },
+  {
+    "id": 145,
+    "question": "This charity is a well-known.............. that helps children.",
+    "code": "",
+    "language": "",
+    "options": [
+      "store",
+      "department",
+      "market",
+      "organization"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Organization' refers to a group set up for a particular purpose, fitting the description of a charity helping children."
+  },
+  {
+    "id": 146,
+    "question": "His .............. for teaching inspires his students.",
+    "code": "",
+    "language": "",
+    "options": [
+      "hatred",
+      "resentment",
+      "passion",
+      "objection"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Passion for' means a strong enthusiasm for something, fitting how it inspires his students."
+  },
+  {
+    "id": 147,
+    "question": "She gave a/an .............. performance on stage and everyone liked it.",
+    "code": "",
+    "language": "",
+    "options": [
+      "weak",
+      "perfect",
+      "terrible",
+      "unimpressive"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Perfect performance' fits the positive context of everyone liking the show."
+  },
+  {
+    "id": 148,
+    "question": "The team needs to improve its .............. fitness.",
+    "code": "",
+    "language": "",
+    "options": [
+      "physical",
+      "daily",
+      "weekly",
+      "annual"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Physical fitness' refers to the condition of one's body, fitting the context of a team's training needs."
+  },
+  {
+    "id": 149,
+    "question": "A good night's sleep can .............. your energy.",
+    "code": "",
+    "language": "",
+    "options": [
+      "store",
+      "exhaust",
+      "restore",
+      "reclaim"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Restore energy' means to bring back one's energy levels, fitting the benefit of good sleep."
+  },
+  {
+    "id": 150,
+    "question": "The company plans to .............. a new product next month.",
+    "code": "",
+    "language": "",
+    "options": [
+      "reduce",
+      "achieve",
+      "introduce",
+      "implement"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Introduce a product' is the correct and natural collocation meaning to launch something new."
+  },
+  {
+    "id": 151,
+    "question": "My cousin is a .............. expert in artificial intelligence. He's great!",
+    "code": "",
+    "language": "",
+    "options": [
+      "reacting",
+      "leading",
+      "reaching",
+      "failing"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Leading expert' means someone who is among the best or most prominent in a field, fitting the positive description."
+  },
+  {
+    "id": 152,
+    "question": "The government supports .............. to boost the economy.",
+    "code": "",
+    "language": "",
+    "options": [
+      "lecturing",
+      "culturing",
+      "venturing",
+      "manufacturing"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Manufacturing' refers to the production of goods, which the government can support to boost the economy."
+  },
+  {
+    "id": 153,
+    "question": "The curtains perfectly .............. the colour of the walls.",
+    "code": "",
+    "language": "",
+    "options": [
+      "join",
+      "oppose",
+      "match",
+      "appeal"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Match' means to go well together or be the same as something, fitting curtains complementing wall colour."
+  },
+  {
+    "id": 154,
+    "question": "Comedy is my favorite form of ..............",
+    "code": "",
+    "language": "",
+    "options": [
+      "arrangement",
+      "entertainment",
+      "assignment",
+      "attainment"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Entertainment' refers to activities providing amusement, fitting comedy as a favorite form of it."
+  },
+  {
+    "id": 155,
+    "question": "Regular practice can .............. your English skills.",
+    "code": "",
+    "language": "",
+    "options": [
+      "improve",
+      "worsen",
+      "weaken",
+      "approve"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Improve' means to make better, fitting how regular practice enhances skills."
+  },
+  {
+    "id": 156,
+    "question": "People are .............. aware of the importance of healthy diets.",
+    "code": "",
+    "language": "",
+    "options": [
+      "increase",
+      "increased",
+      "increasing",
+      "increasingly"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Increasingly aware' is the correct adverb form used to modify the adjective 'aware', showing a growing degree."
+  },
+  {
+    "id": 157,
+    "question": "She is a confident speaker who always impresses her ..............",
+    "code": "",
+    "language": "",
+    "options": [
+      "crew",
+      "choir",
+      "audience",
+      "council"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Audience' refers to people watching or listening to a speaker, fitting the context of impressing listeners."
+  },
+  {
+    "id": 158,
+    "question": "It was a/an .............. decision to start her own business. Everyone supported her.",
+    "code": "",
+    "language": "",
+    "options": [
+      "cowardly",
+      "brave",
+      "unwise",
+      "unacceptable"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Brave' means showing courage, fitting a decision that everyone supported positively."
+  },
+  {
+    "id": 159,
+    "question": "One of Tamer's hobbies was .............. rare coins.",
+    "code": "",
+    "language": "",
+    "options": [
+      "collecting",
+      "connecting",
+      "addicting",
+      "attracting"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Collecting' refers to gathering items as a hobby, fitting the context of rare coins."
+  },
+  {
+    "id": 160,
+    "question": "The dog .............. around the neighborhood.",
+    "code": "",
+    "language": "",
+    "options": [
+      "wondered",
+      "wander",
+      "wandered",
+      "wondering"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Wandered' is the correct past tense verb meaning to move around without a fixed direction, fitting the dog's action."
+  },
+  {
+    "id": 161,
+    "question": "In a fast-changing world, it's important to stay ..............",
+    "code": "",
+    "language": "",
+    "options": [
+      "adopted",
+      "adopting",
+      "comfortable",
+      "adaptable"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Adaptable' means able to adjust to new conditions, fitting the need to cope with a fast-changing world."
+  },
+  {
+    "id": 162,
+    "question": "The speech was so powerful that it could move people .............. tears.",
+    "code": "",
+    "language": "",
+    "options": [
+      "in",
+      "on",
+      "to",
+      "with"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Move someone to tears' is the correct idiomatic expression meaning to cause someone to cry from strong emotion."
+  },
+  {
+    "id": 163,
+    "question": "Many employees participated .............. the workshop.",
+    "code": "",
+    "language": "",
+    "options": [
+      "on",
+      "in",
+      "at",
+      "into"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Participated in' is the correct preposition used to describe taking part in an activity like a workshop."
+  },
+  {
+    "id": 164,
+    "question": "He shares his ideas .............. his team every week.",
+    "code": "",
+    "language": "",
+    "options": [
+      "with",
+      "to",
+      "at",
+      "on"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Shares ideas with' is the correct preposition used to describe communicating thoughts to others."
+  },
+  {
+    "id": 165,
+    "question": "The stain finally .............. after several washes.",
+    "code": "",
+    "language": "",
+    "options": [
+      "appeared",
+      "developed",
+      "disappeared",
+      "remained"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Disappeared' means to no longer be visible, fitting how a stain is removed after washing several times."
+  },
+  {
+    "id": 166,
+    "question": "Many .............. people live independently and remain active.",
+    "code": "",
+    "language": "",
+    "options": [
+      "orderly",
+      "elderly",
+      "brotherly",
+      "fatherly"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Elderly' refers to older people, fitting the context of living independently while remaining active in old age."
+  },
+  {
+    "id": 167,
+    "question": "The .............. installed new lighting throughout the building.",
+    "code": "",
+    "language": "",
+    "options": [
+      "electrician",
+      "optician",
+      "academician",
+      "mechanic"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Electrician' refers to someone who installs and repairs electrical systems, fitting the task of installing lighting."
+  },
+  {
+    "id": 168,
+    "question": "Governments are investing in .............. energy to reduce carbon emissions.",
+    "code": "",
+    "language": "",
+    "options": [
+      "unclean",
+      "polluting",
+      "fossil",
+      "green"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Green energy' refers to renewable, environmentally friendly energy sources that help reduce carbon emissions."
+  },
+  {
+    "id": 169,
+    "question": "Her .............. was trusted by all her colleagues.",
+    "code": "",
+    "language": "",
+    "options": [
+      "misbehavior",
+      "misjudgment",
+      "judgment",
+      "misconduct"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Judgment' refers to the ability to make good decisions, fitting why colleagues would trust her."
+  },
+  {
+    "id": 170,
+    "question": "This game requires high .............. concentration. You should be very smart.",
+    "code": "",
+    "language": "",
+    "options": [
+      "physical",
+      "mental",
+      "manual",
+      "normal"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Mental concentration' refers to focused thinking, fitting the requirement of being smart for the game."
+  },
+  {
+    "id": 171,
+    "question": "The phrase \"time is a thief\" is a common ..............",
+    "code": "",
+    "language": "",
+    "options": [
+      "metaphor",
+      "word",
+      "question",
+      "exclamation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Metaphor' refers to a figure of speech comparing two things without using 'like' or 'as', fitting the phrase describing time."
+  },
+  {
+    "id": 172,
+    "question": "The key was .............., so we couldn't enter the room.",
+    "code": "",
+    "language": "",
+    "options": [
+      "lacked",
+      "messed",
+      "missed",
+      "missing"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Missing' means absent or not in its proper place, fitting why they couldn't enter the room without the key."
+  },
+  {
+    "id": 173,
+    "question": "creative problem - .............. helped the team overcome the challenge.",
+    "code": "",
+    "language": "",
+    "options": [
+      "boosting",
+      "enhancing",
+      "solving",
+      "escalating"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Problem-solving' is the correct and natural collocation referring to the process of finding solutions to challenges."
+  },
+  {
+    "id": 174,
+    "question": "The village where my uncle lives is in a .............. part of the mountains. It's hard to reach.",
+    "code": "",
+    "language": "",
+    "options": [
+      "near",
+      "remote",
+      "nearby",
+      "not far"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Remote' means far away and difficult to access, fitting the description of a village that's hard to reach."
+  },
+  {
+    "id": 175,
+    "question": "He didn't have enough .............. to lift the heavy box by himself.",
+    "code": "",
+    "language": "",
+    "options": [
+      "weakness",
+      "powerlessness",
+      "feebleness",
+      "strength"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Strength' refers to physical power, fitting the requirement needed to lift a heavy box."
+  },
+  {
+    "id": 176,
+    "question": "Students attended a .............. to develop leadership skills.",
+    "code": "",
+    "language": "",
+    "options": [
+      "workshop",
+      "work experience",
+      "work permit",
+      "workplace"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Workshop' refers to a session focused on developing particular skills, fitting the context of leadership training."
+  },{
+    "id": 177,
+    "question": "The government aims to create jobs to employ more of the local ....................",
+    "code": "",
+    "language": "",
+    "options": [
+      "crew",
+      "employers",
+      "workforce",
+      "bosses"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Workforce' refers to the group of people available for work in a local area, fitting the context of job creation."
+  },
+  {
+    "id": 178,
+    "question": "There was widespread disbelief .................. the reported events.",
+    "code": "",
+    "language": "",
+    "options": [
+      "of",
+      "into",
+      "in",
+      "on"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Disbelief in' is the correct preposition used to describe doubt regarding something."
+  },
+  {
+    "id": 179,
+    "question": "Students should be open .................. learning from their mistakes.",
+    "code": "",
+    "language": "",
+    "options": [
+      "for",
+      "about",
+      "on",
+      "to"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Open to' is the correct preposition used to describe being willing to accept or consider something."
+  },
+  {
+    "id": 180,
+    "question": "The body can react badly .................. certain foods.",
+    "code": "",
+    "language": "",
+    "options": [
+      "on",
+      "to",
+      "at",
+      "with"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'React to' is the correct preposition used to describe a response to something, like certain foods."
+  },
+  {
+    "id": 181,
+    "question": "The police managed to capture the suspect. The synonym of 'capture' is ..................",
+    "code": "",
+    "language": "",
+    "options": [
+      "release",
+      "arrest",
+      "let go",
+      "set free"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Arrest' means to seize and take into custody, which is a synonym of 'capture' in this context."
+  },
+  {
+    "id": 182,
+    "question": "She was curious about ancient civilizations. The antonym of 'curious' is ..................",
+    "code": "",
+    "language": "",
+    "options": [
+      "uninterested",
+      "inquisitive",
+      "interested",
+      "nosy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Uninterested' means not curious or showing no interest, which is the opposite of 'curious'."
+  },
+  {
+    "id": 183,
+    "question": "Her performance was flawless, not a single error. The synonym of 'flawless' is ..................",
+    "code": "",
+    "language": "",
+    "options": [
+      "perfect",
+      "imperfect",
+      "erroneous",
+      "defective"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Perfect' means without any flaws or errors, which is a synonym of 'flawless'."
+  },
+  {
+    "id": 184,
+    "question": "Online courses provide the flexibility students need to balance work and study. The antonym of 'flexibility' is ..................",
+    "code": "",
+    "language": "",
+    "options": [
+      "rigidity",
+      "adaptability",
+      "simplicity",
+      "adjustability"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Rigidity' means inflexibility or being fixed, which is the opposite of 'flexibility'."
+  },
+  {
+    "id": 185,
+    "question": "He imitated his favorite comedian. The synonym of 'imitated' is ..................",
+    "code": "",
+    "language": "",
+    "options": [
+      "invented",
+      "mimicked",
+      "created",
+      "innovated"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Mimicked' means to copy or imitate someone's actions or behavior, which is a synonym of 'imitated'."
+  },
+  {
+    "id": 186,
+    "question": "He greeted us with genuine warmth and kindness. The synonym of 'warmth' is ..................",
+    "code": "",
+    "language": "",
+    "options": [
+      "friendliness",
+      "indifference",
+      "cruelty",
+      "coldness"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Friendliness' means a warm and welcoming manner, which is a synonym of 'warmth' in describing how he greeted them."
   }
 ]

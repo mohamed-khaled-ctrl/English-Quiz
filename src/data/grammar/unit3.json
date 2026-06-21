@@ -1,92 +1,1122 @@
 [
-  {
+   {
     "id": 1,
-    "question": "I ......... this movie before. I ......... it last year.",
+    "question": "The repairs I made .......... have fixed the problem, but they didn't. So I'll have to try again.",
     "code": "",
     "language": "",
-    "options": ["have seen / saw", "saw / have seen", "have seen / have seen", "saw / saw"],
-    "correctAnswer": 0,
-    "explanation": "Present Perfect for an experience up to now, Past Simple for a specific time in the past."
+    "options": [
+      "must",
+      "can't",
+      "should",
+      "shouldn't"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'should have + V3' expresses an expected outcome that didn't actually happen."
   },
   {
     "id": 2,
-    "question": "She ......... in London for ten years. She ......... there in 2014.",
+    "question": "The repairs I made .......... have fixed the problem, as the device is working smoothly now.",
     "code": "",
     "language": "",
-    "options": ["lived / moved", "lives / moved", "has lived / moved", "has been living / has moved"],
-    "correctAnswer": 2,
-    "explanation": "Present Perfect for duration up to now, Past Simple for when the action started."
+    "options": [
+      "must",
+      "can't",
+      "should",
+      "shouldn't"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'must have + V3' expresses near-certainty based on strong present evidence."
   },
   {
     "id": 3,
-    "question": "The project ......... completed yesterday. We ......... on it for three months.",
+    "question": "The repairs I made .......... have fixed the problem, as the device is still not working.",
     "code": "",
     "language": "",
-    "options": ["was / worked", "was / have worked", "has been / have been working", "was / had worked"],
-    "correctAnswer": 3,
-    "explanation": "Past Simple for the completion and Past Perfect for an action before that past moment."
+    "options": [
+      "must",
+      "can't",
+      "should",
+      "shouldn't"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'can't have + V3' expresses certainty that something did not happen."
   },
   {
     "id": 4,
-    "question": "Have you ever ......... to Paris? - Yes, I ......... there in 2019.",
+    "question": "The repairs I made .......... have fixed the problem, but we need to test to know for sure.",
     "code": "",
     "language": "",
-    "options": ["been / went", "gone / went", "gone / have gone", "been / have been"],
-    "correctAnswer": 0,
-    "explanation": "Present Perfect for lifetime experience and Past Simple for the specific time it happened."
+    "options": [
+      "must",
+      "can't",
+      "should",
+      "might"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'might have + V3' expresses an uncertain possibility, matching 'we need to test to know for sure'."
   },
   {
     "id": 5,
-    "question": "By the time we ......... at the airport, the flight ......... .",
+    "question": "Ahmed .......... happy. He has just won a gold medal.",
     "code": "",
     "language": "",
-    "options": ["arrived / had left", "arrived / left", "have arrived / has left", "were arriving / was leaving"],
-    "correctAnswer": 0,
-    "explanation": "Past Simple for arriving and Past Perfect for what already happened before that point."
+    "options": [
+      "might be",
+      "mightn't be",
+      "must be",
+      "can't be"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'must be' expresses strong logical certainty in the present based on clear evidence."
   },
   {
     "id": 6,
-    "question": "They ......... married last month. They ......... together for five years before that.",
+    "question": "Nader .......... cold. He isn't wearing a jacket.",
     "code": "",
     "language": "",
-    "options": ["got / were", "got / had been", "have gotten / were", "got / have been"],
+    "options": [
+      "can be",
+      "can't be",
+      "mustn't be",
+      "must have"
+    ],
     "correctAnswer": 1,
-    "explanation": "Past Simple for marriage event, Past Perfect for the relationship duration before."
+    "explanation": "'can't be' expresses certainty that something is not true, based on the evidence given."
   },
   {
     "id": 7,
-    "question": "I can't find my keys. I ......... them somewhere today.",
+    "question": "She .......... be happy; she has just passed her final exam.",
     "code": "",
     "language": "",
-    "options": ["lost", "have lost", "lose", "am losing"],
-    "correctAnswer": 1,
-    "explanation": "Present Perfect indicates an action in the recent past relevant to the present situation."
+    "options": [
+      "ought not to",
+      "had to",
+      "can't",
+      "must"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'must' expresses logical certainty in the present based on evidence."
   },
   {
     "id": 8,
-    "question": "Oh no! I ......... the milk! It ......... bad yesterday.",
+    "question": "He .......... be French but I am not sure.",
     "code": "",
     "language": "",
-    "options": ["have forgotten / was", "forgot / is", "have forgotten / went", "have forgotten / has gone"],
+    "options": [
+      "might",
+      "must",
+      "can't",
+      "mustn't"
+    ],
     "correctAnswer": 0,
-    "explanation": "Present Perfect for the forgotten milk now and Past Simple for when it became bad."
+    "explanation": "'might' expresses uncertainty/possibility, matching the phrase 'I am not sure'."
   },
   {
     "id": 9,
-    "question": "Since I ......... to university, I ......... many new friends.",
+    "question": "He .......... Egyptian. He doesn't speak Arabic.",
     "code": "",
     "language": "",
-    "options": ["came / made", "have come / made", "came / have made", "have come / have made"],
-    "correctAnswer": 3,
-    "explanation": "Present Perfect for the duration since arriving and for the friends made during that time."
+    "options": [
+      "might be",
+      "can't be",
+      "must be",
+      "will"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'can't be' expresses a strong negative deduction supported by the given evidence."
   },
   {
     "id": 10,
-    "question": "After she ......... her degree, she ......... for a job for two months.",
+    "question": "You .......... right, but I'm going to check to make sure.",
     "code": "",
     "language": "",
-    "options": ["finished / looked", "finished / had looked", "had finished / looked", "had finished / had looked"],
+    "options": [
+      "might be",
+      "can't be",
+      "could be",
+      "a & c"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Both 'might be' and 'could be' correctly express possibility, so the answer is 'a & c'."
+  },
+  {
+    "id": 11,
+    "question": "No one knows where the tourist comes from; he .......... be Italian.",
+    "code": "",
+    "language": "",
+    "options": [
+      "must",
+      "shouldn't",
+      "could",
+      "can't"
+    ],
     "correctAnswer": 2,
-    "explanation": "Past Perfect for completing the degree, then Past Simple for looking for a job after."
+    "explanation": "'could' expresses possibility when the speaker is not certain."
+  },
+  {
+    "id": 12,
+    "question": "This temple .......... be important; it's visited by hundreds of people every day.",
+    "code": "",
+    "language": "",
+    "options": [
+      "must",
+      "can't",
+      "had to",
+      "shouldn't"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'must' expresses certainty drawn from clear evidence."
+  },
+  {
+    "id": 13,
+    "question": "I'm sure she .......... been telling the truth. Everyone said the same thing as she said.",
+    "code": "",
+    "language": "",
+    "options": [
+      "must have",
+      "can't have",
+      "can have",
+      "might have"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'must have been' expresses strong certainty about the past based on evidence."
+  },
+  {
+    "id": 14,
+    "question": "I don't know where he is. He .......... missed the train.",
+    "code": "",
+    "language": "",
+    "options": [
+      "must have",
+      "can't have",
+      "might have",
+      "can have"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'might have' expresses an uncertain possibility about the past, matching 'I don't know'."
+  },
+  {
+    "id": 15,
+    "question": "She has forgotten about the meeting. We .......... reminded her about it yesterday.",
+    "code": "",
+    "language": "",
+    "options": [
+      "can have",
+      "shouldn't have",
+      "must have",
+      "should have"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'should have + V3' expresses a missed obligation/regret about the past."
+  },
+  {
+    "id": 16,
+    "question": "She .......... failed. She is absolutely delighted.",
+    "code": "",
+    "language": "",
+    "options": [
+      "must have",
+      "can't have",
+      "should have",
+      "might have"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'can't have + V3' expresses certainty that something did not happen, supported by her being delighted."
+  },
+  {
+    "id": 17,
+    "question": "You .......... drink lots of water when you're on a diet.",
+    "code": "",
+    "language": "",
+    "options": [
+      "should",
+      "used to",
+      "ought to",
+      "a & c"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Both 'should' and 'ought to' correctly express advice, so the answer is 'a & c'."
+  },
+  {
+    "id": 18,
+    "question": "I .......... quarrelled with my friend; I really regret it.",
+    "code": "",
+    "language": "",
+    "options": [
+      "should have",
+      "must have",
+      "shouldn't have",
+      "can't have"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'shouldn't have + V3' expresses regret about a past action that should not have happened."
+  },
+  {
+    "id": 19,
+    "question": "They .......... had lunch. Their food is in the fridge.",
+    "code": "",
+    "language": "",
+    "options": [
+      "can't have",
+      "must have",
+      "might have",
+      "mightn't have"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'can't have + V3' expresses certainty that something did not happen, supported by the food still being in the fridge."
+  },
+  {
+    "id": 20,
+    "question": "The thieves .......... have escaped through the balcony, but we have no evidence.",
+    "code": "",
+    "language": "",
+    "options": [
+      "should",
+      "must",
+      "might",
+      "mustn't"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'might' expresses an uncertain possibility, matching 'we have no evidence'."
+  },
+  {
+    "id": 21,
+    "question": "I rang you this morning, but you didn't answer. Sorry, I .......... have been asleep.",
+    "code": "",
+    "language": "",
+    "options": [
+      "can",
+      "can't",
+      "must",
+      "oughtn't"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'must have + V3' expresses the speaker's confident self-deduction about the past."
+  },
+  {
+    "id": 22,
+    "question": "It .......... have started raining. Everyone put their umbrellas up.",
+    "code": "",
+    "language": "",
+    "options": [
+      "ought to",
+      "can't",
+      "might",
+      "must"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'must have + V3' expresses certainty based on strong evidence (everyone using umbrellas)."
+  },
+  {
+    "id": 23,
+    "question": "Amir is not here now, so he .......... have gone to the museum by himself.",
+    "code": "",
+    "language": "",
+    "options": [
+      "must",
+      "can't",
+      "should",
+      "can"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'must have + V3' expresses a confident deduction drawn from his current absence."
+  },
+  {
+    "id": 24,
+    "question": "You ought .......... the project last week.",
+    "code": "",
+    "language": "",
+    "options": [
+      "finish",
+      "to finish",
+      "to have finished",
+      "not to finish"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'ought to have + V3' expresses an unfulfilled past obligation, matching 'last week'."
+  },
+  {
+    "id": 25,
+    "question": "A: May I use your dictionary? B: Of course, you .......... ; I don't need it now.",
+    "code": "",
+    "language": "",
+    "options": [
+      "may",
+      "can",
+      "can't",
+      "should"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'can' is used to grant permission in this informal reply."
+  },
+  {
+    "id": 26,
+    "question": "You .......... stop eating fast food; it is bad for your health.",
+    "code": "",
+    "language": "",
+    "options": [
+      "oughtn't to",
+      "mustn't",
+      "had to",
+      "should"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'should' is used to give positive advice or a recommendation."
+  },
+  {
+    "id": 27,
+    "question": "Heba was lucky. She .......... herself when she fell, but she's OK.",
+    "code": "",
+    "language": "",
+    "options": [
+      "must have hurt",
+      "should have hurt",
+      "may be hurt",
+      "could have hurt"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'could have + V3' expresses a possible past outcome that didn't actually happen, matching 'but she's OK'."
+  },
+  {
+    "id": 28,
+    "question": "The meeting .......... canceled; I don't have accurate information.",
+    "code": "",
+    "language": "",
+    "options": [
+      "must have been",
+      "might have been",
+      "must have",
+      "might have"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'might have been + V3 (passive)' expresses uncertainty, matching 'I don't have accurate information'."
+  },
+  {
+    "id": 29,
+    "question": "He .......... the wrong instructions because he made a mistake.",
+    "code": "",
+    "language": "",
+    "options": [
+      "must have given",
+      "can't have been given",
+      "may have given",
+      "must have been given"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'must have been given' (passive) expresses certainty, supported by the fact he made a mistake."
+  },
+  {
+    "id": 30,
+    "question": "He .......... the wrong instructions because he made no mistake.",
+    "code": "",
+    "language": "",
+    "options": [
+      "must have given",
+      "can't have been given",
+      "may have given",
+      "must have been given"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'can't have been given' (passive) expresses certainty that something didn't happen, supported by 'no mistake'."
+  },
+  {
+    "id": 31,
+    "question": "The flight from Paris was four hours late. There .......... bad weather in France.",
+    "code": "",
+    "language": "",
+    "options": [
+      "must have been",
+      "should be",
+      "ought to be",
+      "can't have been"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'must have been' expresses a confident deduction about the past based on evidence (the delay)."
+  },
+  {
+    "id": 32,
+    "question": "Mum .......... got my message; otherwise she would have called me.",
+    "code": "",
+    "language": "",
+    "options": [
+      "must",
+      "can't have",
+      "must have",
+      "can't"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'must have + V3' expresses certainty, since the fact that she didn't call confirms she received it."
+  },
+  {
+    "id": 33,
+    "question": "It .......... be Nada who is crossing the street; Nada is taller.",
+    "code": "",
+    "language": "",
+    "options": [
+      "mustn't",
+      "wouldn't",
+      "shouldn't",
+      "can't"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'can't' expresses present certainty that something is not true."
+  },
+  {
+    "id": 34,
+    "question": "It .......... easy for the man to walk last week because he had a broken leg.",
+    "code": "",
+    "language": "",
+    "options": [
+      "can't be",
+      "should be",
+      "can't have been",
+      "must have been"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'can't have been' expresses certainty about the past, supported by the reason given (a broken leg)."
+  },
+  {
+    "id": 35,
+    "question": "Samir travelled to work by bus. He .......... by train as usual, but he didn't want to.",
+    "code": "",
+    "language": "",
+    "options": [
+      "must have travelled",
+      "had to travel",
+      "could have travelled",
+      "might have travelled"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'could have + V3' expresses an unrealized past possibility, matching 'but he didn't want to'."
+  },
+  {
+    "id": 36,
+    "question": "All the students answered that question well; it .......... so easy.",
+    "code": "",
+    "language": "",
+    "options": [
+      "had to be",
+      "mightn't be",
+      "mustn't have been",
+      "must have been"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'must have been' expresses a confident deduction about the past based on clear evidence."
+  },
+  {
+    "id": 37,
+    "question": "Our car broke down again; it .......... repaired properly yesterday.",
+    "code": "",
+    "language": "",
+    "options": [
+      "can't have",
+      "can't have been",
+      "mustn't have been",
+      "shouldn't have"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'can't have been' (passive) expresses certainty that something did not happen, supported by the car breaking down again."
+  },
+  {
+    "id": 38,
+    "question": "Ann hasn't arrived yet. She .......... the train. Who knows?",
+    "code": "",
+    "language": "",
+    "options": [
+      "should have missed",
+      "might have missed",
+      "had to miss",
+      "must have missed"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'might have + V3' expresses an uncertain possibility, matching 'Who knows?'."
+  },
+  {
+    "id": 39,
+    "question": "Nada .......... forgotten. She's got a good memory.",
+    "code": "",
+    "language": "",
+    "options": [
+      "might have",
+      "mightn't have",
+      "must have",
+      "can't have"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'can't have + V3' expresses certainty that something did not happen, supported by her good memory."
+  },
+  {
+    "id": 40,
+    "question": "No one realized that the document was important. It .......... thrown out.",
+    "code": "",
+    "language": "",
+    "options": [
+      "should have been",
+      "might have been",
+      "must have",
+      "can't have"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'might have been + V3 (passive)' expresses an uncertain past possibility, since no one is sure what actually happened to it."
+  },
+  {
+    "id": 41,
+    "question": "I .......... be able to go to the football match. It depends on my parents' decision.",
+    "code": "",
+    "language": "",
+    "options": [
+      "will",
+      "can't",
+      "might",
+      "must be"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'might' expresses uncertainty, matching 'It depends on my parents' decision'."
+  },
+  {
+    "id": 42,
+    "question": "This is impossible. You .......... be serious!",
+    "code": "",
+    "language": "",
+    "options": [
+      "might not",
+      "can't",
+      "shouldn't",
+      "couldn't"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'can't' expresses strong present certainty that something is not true, matching 'This is impossible'."
+  },
+  {
+    "id": 43,
+    "question": "This is impossible. You .......... be joking!",
+    "code": "",
+    "language": "",
+    "options": [
+      "might not",
+      "can't",
+      "shouldn't",
+      "must"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'can't' expresses strong present certainty that something is not true, matching 'This is impossible'."
+  },
+  {
+    "id": 44,
+    "question": "Oh! It is very cold. I .......... my coat; I feel terribly cold now.",
+    "code": "",
+    "language": "",
+    "options": [
+      "shouldn't have taken",
+      "must have taken",
+      "had to take",
+      "ought to have taken"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'ought to have + V3' expresses regret about a past action that wasn't done, equivalent to 'should have taken'."
+  },
+  {
+    "id": 45,
+    "question": "Oh! This is my father's mobile phone. He left for work. He .......... to take it.",
+    "code": "",
+    "language": "",
+    "options": [
+      "mustn't have remembered",
+      "had to remember",
+      "can't have remembered",
+      "must have remembered"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'can't have + V3' expresses certainty that something did not happen, proven by the phone still being here."
+  },
+  {
+    "id": 46,
+    "question": "I'm so thankful for your help with this difficult lesson. I .......... it without you!",
+    "code": "",
+    "language": "",
+    "options": [
+      "must understand",
+      "can't understand",
+      "must have understood",
+      "can't have understood"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'can't have + V3' expresses a counterfactual past inability ('couldn't have understood it without your help')."
+  },
+  {
+    "id": 47,
+    "question": "I .......... at my sister. She was shocked.",
+    "code": "",
+    "language": "",
+    "options": [
+      "ought not to shout",
+      "ought to have shouted",
+      "ought to shout",
+      "oughtn't to have shouted"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'oughtn't to have + V3' expresses regret about a past action, equivalent to 'shouldn't have shouted'."
+  },
+  {
+    "id": 48,
+    "question": "Dr Farouk El Baz is a great scientist. He .......... a very good student.",
+    "code": "",
+    "language": "",
+    "options": [
+      "must be",
+      "can't be",
+      "can't have been",
+      "must have been"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'must have been' expresses a confident deduction about the past based on his current success."
+  },
+  {
+    "id": 49,
+    "question": "No one is sure where Ali is, but we think he .......... gone to see his uncle.",
+    "code": "",
+    "language": "",
+    "options": [
+      "must have",
+      "can't have",
+      "might have",
+      "needn't have"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'might have + V3' expresses an uncertain guess, matching 'No one is sure'."
+  },
+  {
+    "id": 50,
+    "question": "Surely he .......... finished his tea already. It was really hot.",
+    "code": "",
+    "language": "",
+    "options": [
+      "can't have",
+      "must have",
+      "might have",
+      "should have"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'can't have + V3' expresses strong certainty that something did not happen, since the tea was too hot to finish quickly."
+  },
+  {
+    "id": 51,
+    "question": "They are looking under the table and all around. They .......... something.",
+    "code": "",
+    "language": "",
+    "options": [
+      "can't have lost",
+      "should be lost",
+      "must have lost",
+      "might have lost"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'must have + V3' expresses a confident deduction based on their behavior of searching everywhere."
+  },
+  {
+    "id": 52,
+    "question": "Nada was obliged to do the housework alone. She .......... been content with that.",
+    "code": "",
+    "language": "",
+    "options": [
+      "can't have",
+      "might have",
+      "mustn't be",
+      "can have"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'can't have + V3' expresses certainty that something was not true, since being obliged implies she was unhappy about it."
+  },
+  {
+    "id": 53,
+    "question": "Her late father left her a considerable fortune. He .......... very wealthy.",
+    "code": "",
+    "language": "",
+    "options": [
+      "must be",
+      "must have been",
+      "can't have been",
+      "might have"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'must have been' expresses a confident deduction about the past, supported by the fortune he left."
+  },
+  {
+    "id": 54,
+    "question": "The driver was fined. He .......... exceeded the speed limit.",
+    "code": "",
+    "language": "",
+    "options": [
+      "may be",
+      "might have",
+      "must have",
+      "should have"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'must have + V3' expresses a confident deduction about the past, supported by the fact he was fined."
+  },
+  {
+    "id": 55,
+    "question": "If you'd been trying to lose weight, then you really .......... all that rice.",
+    "code": "",
+    "language": "",
+    "options": [
+      "should eat",
+      "shouldn't eat",
+      "should have eaten",
+      "shouldn't have eaten"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'shouldn't have + V3' expresses regret about a past action that contradicts the stated goal."
+  },
+  {
+    "id": 56,
+    "question": "Farida .......... to the theatre, but she stayed at home to revise for the exam.",
+    "code": "",
+    "language": "",
+    "options": [
+      "must have gone",
+      "should go",
+      "could have gone",
+      "might go"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'could have + V3' expresses an unrealized past possibility, matching 'but she stayed at home'."
+  },
+  {
+    "id": 57,
+    "question": "I think I .......... the air conditioning on. Please can you check?",
+    "code": "",
+    "language": "",
+    "options": [
+      "must have left",
+      "should have left",
+      "mustn't have left",
+      "might have left"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'might have + V3' expresses an uncertain possibility, matching 'I think' and the request to check."
+  },
+  {
+    "id": 58,
+    "question": "My friend left hospital and went to work yesterday. He must have become better. The previous sentence shows ....",
+    "code": "",
+    "language": "",
+    "options": [
+      "necessity",
+      "deduction",
+      "probability",
+      "prohibition"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'must have become' is a logical conclusion drawn from evidence, which is called deduction."
+  },
+  {
+    "id": 59,
+    "question": "He left his glasses at school yesterday, I'm hoping someone .......... found them.",
+    "code": "",
+    "language": "",
+    "options": [
+      "must have",
+      "might have",
+      "can't have",
+      "can have"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'might have + V3' expresses an uncertain, hopeful possibility."
+  },
+  {
+    "id": 60,
+    "question": "Look for your pencil in the drawer. It .......... be there next to the ruler.",
+    "code": "",
+    "language": "",
+    "options": [
+      "can't",
+      "must",
+      "have to",
+      "shouldn't"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'must' expresses a confident expectation about where the pencil logically should be."
+  },
+  {
+    "id": 61,
+    "question": "I only lent you the book this morning! You .......... finished it already!",
+    "code": "",
+    "language": "",
+    "options": [
+      "must have",
+      "may have",
+      "might have",
+      "can't have"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'can't have + V3' expresses disbelief/certainty that something is not true, given the short time that has passed."
+  },
+  {
+    "id": 62,
+    "question": "If Ahmed had studied more, he .......... passed the exam.",
+    "code": "",
+    "language": "",
+    "options": [
+      "must have",
+      "can't have",
+      "might have",
+      "mightn't have"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'might have + V3' expresses an unrealized possibility in this third conditional structure."
+  },
+  {
+    "id": 63,
+    "question": "Habiba .......... remembered our phone number because she called us today.",
+    "code": "",
+    "language": "",
+    "options": [
+      "might",
+      "couldn't have",
+      "must have",
+      "mightn't have"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'must have + V3' expresses certainty, proven by the fact that she actually called."
+  },
+  {
+    "id": 64,
+    "question": "In the morning the streets were flooded. There .......... a cloudburst during the night.",
+    "code": "",
+    "language": "",
+    "options": [
+      "must have been",
+      "has been",
+      "must be",
+      "must to been"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'must have been' expresses a confident deduction about the past based on the flooding evidence."
+  },
+  {
+    "id": 65,
+    "question": "Complete: 'I don't know why Marina is sad. ..........'",
+    "code": "",
+    "language": "",
+    "options": [
+      "She can't have furnished her flat.",
+      "She may have spent a lot of money.",
+      "She must have passed her final exams.",
+      "She couldn't have passed the driving test."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Spending a lot of money is a plausible cause of sadness, while the other options describe positive or unrelated outcomes."
+  },
+  {
+    "id": 66,
+    "question": "Which sentence expresses strong deduction about the present?",
+    "code": "",
+    "language": "",
+    "options": [
+      "He must have been tired after the long trip.",
+      "He might go home.",
+      "He must go home.",
+      "He must be tired after the long trip."
+    ],
+    "correctAnswer": 3,
+    "explanation": "'must be' expresses strong deduction about the present, while the other options refer to the past, possibility, or obligation."
+  },
+  {
+    "id": 67,
+    "question": "Identify the correct sentence:",
+    "code": "",
+    "language": "",
+    "options": [
+      "She might be happy.",
+      "The cake can't have been tasting good.",
+      "I must have been forgetting my keys at home.",
+      "She could be hating some friends."
+    ],
+    "correctAnswer": 0,
+    "explanation": "Stative verbs like 'taste', 'forget', and 'hate' are not normally used in continuous forms, making the other options incorrect."
+  },
+  {
+    "id": 68,
+    "question": "Complete: 'Alaa is over the moon. ..........'",
+    "code": "",
+    "language": "",
+    "options": [
+      "She can't have furnished her flat.",
+      "She may have spent a lot of money.",
+      "She must have passed her final exams.",
+      "She could have passed the driving test."
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Over the moon' means extremely happy, and passing her final exams is the most certain, fitting reason for that joy."
+  },
+  {
+    "id": 69,
+    "question": "In which sentence does the speaker feel sure?",
+    "code": "",
+    "language": "",
+    "options": [
+      "Omar can't have taken your keys.",
+      "Amr might eat his sister's candies.",
+      "Aya may have eaten Nada's chocolate.",
+      "Eslam could have travelled by plane."
+    ],
+    "correctAnswer": 0,
+    "explanation": "'can't have + V3' expresses strong certainty (negative deduction), while the other options use modals of uncertainty (might, may, could)."
+  },
+  {
+    "id": 70,
+    "question": "What is the best way to complete this sentence? 'Impossible! We ..........'",
+    "code": "",
+    "language": "",
+    "options": [
+      "must have lost the game.",
+      "can't have won the game.",
+      "couldn't have passed the test.",
+      "All the above."
+    ],
+    "correctAnswer": 3,
+    "explanation": "All three options are grammatically correct modal perfect structures expressing past deduction, so 'All the above' is correct."
+  },
+  {
+    "id": 71,
+    "question": "Complete: 'I don't know why Habiba is over the moon. ..........'",
+    "code": "",
+    "language": "",
+    "options": [
+      "She can't have furnished her flat.",
+      "She may have spent a lot of money.",
+      "She must have passed her final exams.",
+      "She could have passed the driving test."
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Over the moon' means extremely happy, and passing her final exams is the most certain, fitting reason for that joy."
+  },
+  {
+    "id": 72,
+    "question": "In which sentence was the subject able to do something but they didn't?",
+    "code": "",
+    "language": "",
+    "options": [
+      "Omar can't have taken your keys.",
+      "Aya may have eaten Nada's chocolate.",
+      "Amr ate his sister's candies.",
+      "Eslam could have travelled by plane."
+    ],
+    "correctAnswer": 3,
+    "explanation": "'could have + V3' expresses an unrealized past possibility — the subject had the ability/option but didn't actually do it."
+  },
+  {
+    "id": 73,
+    "question": "Which sentence expresses blame?",
+    "code": "",
+    "language": "",
+    "options": [
+      "You should have been careful.",
+      "You should be careful.",
+      "I shouldn't have been careful.",
+      "I should be careless"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'should have + V3' expresses criticism/blame about a past action that wasn't done, unlike the present-tense advice in the other options."
+  },
+  {
+    "id": 74,
+    "question": "Complete: 'Mariam looks upset. ..........'",
+    "code": "",
+    "language": "",
+    "options": [
+      "She can't have furnished her flat.",
+      "She may have spent a lot of money.",
+      "She must have passed her final exams.",
+      "She could have passed the driving test."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Spending a lot of money is a plausible cause of looking upset, while the other options describe positive or unrelated outcomes."
+  },
+  {
+    "id": 75,
+    "question": "In which sentence is the speaker not sure?",
+    "code": "",
+    "language": "",
+    "options": [
+      "Omar can't have taken your keys.",
+      "Aya may have eaten Nada's chocolate.",
+      "Amr ate his sister's candies.",
+      "Eslam couldn't have travelled by plane."
+    ],
+    "correctAnswer": 1,
+    "explanation": "'may have + V3' expresses uncertainty/possibility, unlike the other options which express certainty or a simple past fact."
+  },
+  {
+    "id": 76,
+    "question": "'He might forgot the meeting yesterday.' Which of the following corrects the mistake in this sentence?",
+    "code": "",
+    "language": "",
+    "options": [
+      "might → must",
+      "forgot → have forgotten",
+      "meeting → meetings",
+      "yesterday → tomorrow"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A modal of deduction must be followed by 'have + V3', so 'forgot' should be corrected to 'have forgotten'."
+  },
+  {
+    "id": 77,
+    "question": "Complete: 'I am sure why Omnia is sad. ..........'",
+    "code": "",
+    "language": "",
+    "options": [
+      "She must have furnished her flat.",
+      "She may have spent a lot of money.",
+      "She mustn't have passed her final exams.",
+      "She couldn't have passed the driving test."
+    ],
+    "correctAnswer": 3,
+    "explanation": "'couldn't have + V3' expresses certain negative deduction, matching 'I am sure', and failing the driving test is a fitting cause of sadness."
+  },
+  {
+    "id": 78,
+    "question": "In which sentence is the speaker 100% sure?",
+    "code": "",
+    "language": "",
+    "options": [
+      "Omar can't have taken your keys.",
+      "Aya may have eaten Nada's chocolate.",
+      "Amr ate his sister's candies.",
+      "Eslam could have travelled by plane."
+    ],
+    "correctAnswer": 0,
+    "explanation": "'can't have + V3' expresses complete certainty (negative deduction), unlike the other options which use uncertain modals or a simple past fact."
+  },
+  {
+    "id": 79,
+    "question": "Which of the following sentences is structurally and logically correct?",
+    "code": "",
+    "language": "",
+    "options": [
+      "Her watch must have cost a lot of money. It's made of gold.",
+      "Her watch can't have cost a lot of money. It's made of gold.",
+      "Her watch should have cost a lot of money. It's made of gold.",
+      "Her watch shouldn't have cost a lot of money. It's made of gold."
+    ],
+    "correctAnswer": 0,
+    "explanation": "'must have + V3' logically fits, since gold is an expensive material, supporting a confident deduction that the watch cost a lot."
+  },
+  {
+    "id": 80,
+    "question": "Which of the following sentences is structurally and logically correct?",
+    "code": "",
+    "language": "",
+    "options": [
+      "Her watch must have cost a lot of money. It's made of plastic.",
+      "Her watch can't have cost a lot of money. It's made of plastic.",
+      "Her watch should have cost a lot of money. It's made of plastic.",
+      "Her watch shouldn't have cost a lot of money. It's made of plastic."
+    ],
+    "correctAnswer": 1,
+    "explanation": "'can't have + V3' logically fits, since plastic is a cheap material, supporting a confident deduction that the watch did not cost a lot."
   }
 ]

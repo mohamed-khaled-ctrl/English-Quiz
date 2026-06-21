@@ -1,92 +1,1246 @@
 [
   {
     "id": 1,
-    "question": "The chef prepared a ......... three-course meal for the special occasion.",
+    "question": "Ahmed's friends didn't .......... him when he returned from a year abroad. He looked so different.",
     "code": "",
     "language": "",
-    "options": ["delicious", "exquisite", "plain"],
-    "correctAnswer": 1,
-    "explanation": "Exquisite means extremely beautiful, delicate, and of high quality, perfect for describing a special meal."
+    "options": [
+      "recognize",
+      "remember",
+      "see",
+      "look"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Recognize' means to know someone again after seeing them; since he looked different, his friends couldn't recognize him."
   },
   {
     "id": 2,
-    "question": "I prefer ......... cuisine because it's lighter and healthier than heavy dishes.",
+    "question": "Lightning is a dangerous but natural ..........",
     "code": "",
     "language": "",
-    "options": ["Mediterranean", "fried", "processed"],
+    "options": [
+      "phenomenon",
+      "eclipse",
+      "sight",
+      "drought"
+    ],
     "correctAnswer": 0,
-    "explanation": "Mediterranean cuisine is known for being light, healthy, and featuring fresh ingredients."
+    "explanation": "A 'phenomenon' is a natural occurrence or fact that can be observed, such as lightning."
   },
   {
     "id": 3,
-    "question": "The ......... of garlic and herbs in the sauce made the dish unforgettable.",
+    "question": "Some people keep on destroying the environment by throwing factory .......... in rivers and seas.",
     "code": "",
     "language": "",
-    "options": ["flavor", "aroma", "taste"],
+    "options": [
+      "waiste",
+      "waste",
+      "paste",
+      "haste"
+    ],
     "correctAnswer": 1,
-    "explanation": "Aroma refers to the pleasant smell of food, particularly fitting for garlic and herbs."
+    "explanation": "'Waste' refers to unwanted material discarded from factories, which pollutes rivers and seas."
   },
   {
     "id": 4,
-    "question": "This restaurant is known for its ......... fish prepared fresh daily.",
+    "question": "Many countries suffer from .......... so they need to use water more wisely.",
     "code": "",
     "language": "",
-    "options": ["frozen", "grilled", "stale"],
-    "correctAnswer": 1,
-    "explanation": "Grilled is a common cooking method that brings out the flavor of fresh fish."
+    "options": [
+      "benefits",
+      "mountains",
+      "droughts",
+      "storms"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Droughts' are long periods without rain, which cause water shortages and require wiser water use."
   },
   {
     "id": 5,
-    "question": "The dessert was ......... with layers of chocolate and cream.",
+    "question": "We can benefit from old newspaper by ..........",
     "code": "",
     "language": "",
-    "options": ["sparse", "elaborate", "simple"],
-    "correctAnswer": 1,
-    "explanation": "Elaborate means carefully and skillfully made with many details, fitting for a fancy dessert."
+    "options": [
+      "recycling",
+      "making",
+      "using",
+      "cleaning"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Recycling' means processing old materials like newspaper for reuse, which benefits the environment."
   },
   {
     "id": 6,
-    "question": "She has a ......... for spicy food and always orders the hottest dishes on the menu.",
+    "question": "The elder brother usually .......... responsibility for his young sisters.",
     "code": "",
     "language": "",
-    "options": ["dislike", "preference", "weakness"],
-    "correctAnswer": 2,
-    "explanation": "A weakness means a fondness or inability to resist something, which describes a strong liking."
+    "options": [
+      "makes",
+      "does",
+      "achieves",
+      "takes"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Takes responsibility for' is the correct and natural collocation."
   },
   {
     "id": 7,
-    "question": "The ......... was perfectly ripe and sweet, making it the best fruit salad ever.",
+    "question": "She experienced a/an .......... feeling of loss after her grandfather's death.",
     "code": "",
     "language": "",
-    "options": ["mango", "bread", "soda"],
-    "correctAnswer": 0,
-    "explanation": "Mango is a tropical fruit that becomes ripe, sweet, and perfect for fruit salads."
+    "options": [
+      "serious",
+      "important",
+      "defined",
+      "profound"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Profound' means very deep or intense, which fits describing a strong feeling of loss."
   },
   {
     "id": 8,
-    "question": "This wine pairs ......... with aged cheese and dark chocolate.",
+    "question": "The scientist studied the strange chemical .......... from the experiment.",
     "code": "",
     "language": "",
-    "options": ["poorly", "wonderfully", "miserably"],
-    "correctAnswer": 1,
-    "explanation": "Wonderfully means in an excellent or pleasing way, describing a good food and wine pairing."
+    "options": [
+      "session",
+      "admission",
+      "emission",
+      "mission"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Emission' refers to a substance released or given off, such as a chemical released from an experiment."
   },
   {
     "id": 9,
-    "question": "The restaurant's ......... list offers options for vegetarians and vegans.",
+    "question": "In times of natural disasters like floods, poor and .......... communities suffer a lot.",
     "code": "",
     "language": "",
-    "options": ["menu", "bill", "receipt"],
-    "correctAnswer": 0,
-    "explanation": "Menu is the list of dishes available at a restaurant."
+    "options": [
+      "rich",
+      "marginalized",
+      "developed",
+      "recognized"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Marginalized' describes communities that are disadvantaged or pushed to the edge of society, making them suffer more in disasters."
   },
   {
     "id": 10,
-    "question": "The ingredients were ......... from local farmers to ensure freshness and quality.",
+    "question": "Young people are currently .......... the brunt of the high unemployment rate.",
     "code": "",
     "language": "",
-    "options": ["imported", "sourced", "invented"],
+    "options": [
+      "bearing",
+      "paying",
+      "carrying",
+      "making"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Bearing the brunt of' is the correct and natural collocation meaning to suffer the worst effects of something."
+  },
+  {
+    "id": 11,
+    "question": "There was no .......... evidence, like fingerprints or a weapon, to support the accusation.",
+    "code": "",
+    "language": "",
+    "options": [
+      "unconvincing",
+      "abstract",
+      "tangible",
+      "indecisive"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Tangible' means clear and definite, able to be perceived; tangible evidence is physical proof like fingerprints or a weapon."
+  },
+  {
+    "id": 12,
+    "question": "The new policy promotes fairness and .......... for all employees.",
+    "code": "",
+    "language": "",
+    "options": [
+      "discrimination",
+      "equity",
+      "injustice",
+      "prejudice"
+    ],
     "correctAnswer": 1,
-    "explanation": "Sourced means obtaining from a particular place or supplier, fitting for farm-fresh ingredients."
+    "explanation": "'Equity' means fairness and justice, which pairs naturally with 'fairness' in the sentence."
+  },
+  {
+    "id": 13,
+    "question": "When the project failed, the manager .......... the heat for the team's mistakes.",
+    "code": "",
+    "language": "",
+    "options": [
+      "took",
+      "caused",
+      "had",
+      "made"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Took the heat' is an idiomatic expression meaning to accept blame or criticism for something."
+  },
+  {
+    "id": 14,
+    "question": "Cars release .......... gases when they burn fuel.",
+    "code": "",
+    "language": "",
+    "options": [
+      "white house",
+      "courthouse",
+      "lighthouse",
+      "greenhouse"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Greenhouse gases' are gases that trap heat in the atmosphere, released by burning fuel."
+  },
+  {
+    "id": 15,
+    "question": "Frogs are the classic .......... creatures, as they can survive in both land and water.",
+    "code": "",
+    "language": "",
+    "options": [
+      "land",
+      "sea",
+      "amphibious",
+      "marine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Amphibious' describes creatures that can live both on land and in water, like frogs."
+  },
+  {
+    "id": 16,
+    "question": "Farmers worried about .......... weather as the long drought was destroying their crops.",
+    "code": "",
+    "language": "",
+    "options": [
+      "moderate",
+      "extreme",
+      "average",
+      "fantastic"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Extreme' weather describes severe conditions like long droughts that can destroy crops."
+  },
+  {
+    "id": 17,
+    "question": "Many elderly people were affected by the intense .......... wave.",
+    "code": "",
+    "language": "",
+    "options": [
+      "heat",
+      "shock",
+      "sound",
+      "light"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A 'heat wave' is a prolonged period of excessively hot weather that can affect vulnerable people like the elderly."
+  },
+  {
+    "id": 18,
+    "question": "The .......... on the morning news predicted that it would rain all weekend.",
+    "code": "",
+    "language": "",
+    "options": [
+      "archaeologist",
+      "biologist",
+      "psychologist",
+      "meteorologist"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A 'meteorologist' is a scientist who studies weather and makes weather predictions."
+  },
+  {
+    "id": 19,
+    "question": "The .......... predicts heavy rains for this weekend, so plan accordingly.",
+    "code": "",
+    "language": "",
+    "options": [
+      "lecture",
+      "presentation",
+      "forecast",
+      "textbook"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A 'forecast' is a prediction about future weather conditions."
+  },
+  {
+    "id": 20,
+    "question": "We need ice cream on this .......... hot summer day.",
+    "code": "",
+    "language": "",
+    "options": [
+      "scratching",
+      "scorching",
+      "stitching",
+      "catching"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Scorching' means extremely hot, often used to describe very hot weather."
+  },
+  {
+    "id": 21,
+    "question": "She had to .......... the burden of managing the entire project alone.",
+    "code": "",
+    "language": "",
+    "options": [
+      "shoulder",
+      "make",
+      "do",
+      "claim"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Shoulder the burden' is an idiomatic expression meaning to take on a heavy responsibility."
+  },
+  {
+    "id": 22,
+    "question": "He's .......... and always thinks he will lose.",
+    "code": "",
+    "language": "",
+    "options": [
+      "hopeful",
+      "definite",
+      "pessimistic",
+      "optimistic"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Pessimistic' describes someone who tends to expect the worst outcome."
+  },
+  {
+    "id": 23,
+    "question": "A sudden rise in temperature, .......... by high humidity, made the weather unbearable.",
+    "code": "",
+    "language": "",
+    "options": [
+      "together",
+      "accompanied",
+      "separated",
+      "added"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Accompanied by' means occurring together with something else, here the rise in temperature occurring along with high humidity."
+  },
+  {
+    "id": 24,
+    "question": "The heat from the sun began to .......... as we entered the desert.",
+    "code": "",
+    "language": "",
+    "options": [
+      "intensify",
+      "solidify",
+      "qualify",
+      "identify"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Intensify' means to become stronger or more extreme, fitting the increasing heat in the desert."
+  },
+  {
+    "id": 25,
+    "question": "Firefighters are often .......... to dangerous chemicals and high heat.",
+    "code": "",
+    "language": "",
+    "options": [
+      "exerted",
+      "extended",
+      "expanded",
+      "exposed"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Exposed to' means to be put in a situation where one is affected by something, such as dangerous chemicals or heat."
+  },
+  {
+    "id": 26,
+    "question": "After skipping work for more than three days, John had to .......... the music when his boss found out.",
+    "code": "",
+    "language": "",
+    "options": [
+      "play",
+      "compose",
+      "face",
+      "write"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Face the music' is an idiomatic expression meaning to accept the consequences of one's actions."
+  },
+  {
+    "id": 27,
+    "question": "A .......... usually has more than 10 million people, according to the UN.",
+    "code": "",
+    "language": "",
+    "options": [
+      "town",
+      "megacity",
+      "village",
+      "country"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A 'megacity' is defined as an urban area with a population of more than 10 million people."
+  },
+  {
+    "id": 28,
+    "question": "The .......... of workers from rural areas to cities increased rapidly.",
+    "code": "",
+    "language": "",
+    "options": [
+      "migration",
+      "delegation",
+      "navigation",
+      "investigation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Migration' refers to the movement of people from one place to another, such as from rural areas to cities."
+  },
+  {
+    "id": 29,
+    "question": "Taking medicine helps .......... the effects of a headache.",
+    "code": "",
+    "language": "",
+    "options": [
+      "increase",
+      "enhance",
+      "worsen",
+      "mitigate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Mitigate' means to make less severe or intense, fitting how medicine reduces the effects of a headache."
+  },
+  {
+    "id": 30,
+    "question": "Climate change is causing a/an .......... loss of polar ice, which is a serious problem.",
+    "code": "",
+    "language": "",
+    "options": [
+      "positive",
+      "amazing",
+      "accelerated",
+      "terrific"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Accelerated' means happening at an increasing rate, describing the rapid loss of polar ice."
+  },
+  {
+    "id": 31,
+    "question": "We want to help students reach their full ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "intention",
+      "potential",
+      "destination",
+      "location"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Reach one's full potential' is the correct and natural collocation meaning to achieve the best one is capable of."
+  },
+  {
+    "id": 32,
+    "question": "The company is moving into large .......... production of electric cars.",
+    "code": "",
+    "language": "",
+    "options": [
+      "scale",
+      "skill",
+      "spread",
+      "progress"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Large-scale production' is the correct and natural collocation meaning production on a big scale."
+  },
+  {
+    "id": 33,
+    "question": "They are focused on the .......... of their services.",
+    "code": "",
+    "language": "",
+    "options": [
+      "expression",
+      "impression",
+      "exaggeration",
+      "expansion"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Expansion' means the act of growing or increasing the scope, fitting the idea of growing their services."
+  },
+  {
+    "id": 34,
+    "question": "It's pretty .......... today, so I didn't need sunglasses.",
+    "code": "",
+    "language": "",
+    "options": [
+      "sunny",
+      "overcast",
+      "hot",
+      "shining"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Overcast' means cloudy, which explains why sunglasses weren't needed since the sun wasn't visible."
+  },{
+    "id": 35,
+    "question": "The manager will .......... the team to handle customer complaints.",
+    "code": "",
+    "language": "",
+    "options": [
+      "empower",
+      "power",
+      "dismiss",
+      "object"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Empower' means to give someone the authority or confidence to do something, fitting the context of enabling the team to handle complaints."
+  },
+  {
+    "id": 36,
+    "question": "This charity .......... a voice to homeless people.",
+    "code": "",
+    "language": "",
+    "options": [
+      "makes",
+      "gives",
+      "produces",
+      "causes"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Gives a voice to' is the correct and natural collocation meaning to provide representation or a means of expression."
+  },
+  {
+    "id": 37,
+    "question": "They stayed inside because it was .......... with rain.",
+    "code": "",
+    "language": "",
+    "options": [
+      "falling",
+      "dropping",
+      "pouring",
+      "spilling"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Pouring with rain' is the correct idiomatic expression meaning it was raining heavily."
+  },
+  {
+    "id": 38,
+    "question": "Low .......... families are struggling to afford basic necessities.",
+    "code": "",
+    "language": "",
+    "options": [
+      "money",
+      "income",
+      "cash",
+      "currency"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Low-income families' is the correct and natural collocation referring to families with little earnings."
+  },
+  {
+    "id": 39,
+    "question": "Fog often forms in the low- .......... fields near the river.",
+    "code": "",
+    "language": "",
+    "options": [
+      "lying",
+      "laying",
+      "drying",
+      "tying"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Low-lying' describes land that is at a low elevation, where fog commonly forms."
+  },
+  {
+    "id": 40,
+    "question": "Severe storms will .......... travel across the region tonight.",
+    "code": "",
+    "language": "",
+    "options": [
+      "connect",
+      "contact",
+      "attract",
+      "impact"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Impact travel' means to affect or disrupt travel, fitting the context of severe storms affecting the region."
+  },
+  {
+    "id": 41,
+    "question": "Black jackets are the main .......... for this winter season.",
+    "code": "",
+    "language": "",
+    "options": [
+      "attitude",
+      "situation",
+      "trend",
+      "track"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Trend' refers to a popular style or fashion, fitting the context of black jackets being popular this winter."
+  },
+  {
+    "id": 42,
+    "question": "The candidate won the election by a narrow ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "minority",
+      "popularity",
+      "priority",
+      "majority"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'A narrow majority' refers to winning by a small margin of votes."
+  },
+  {
+    "id": 43,
+    "question": "It is the manager's job to .......... the changes decided by the committee.",
+    "code": "",
+    "language": "",
+    "options": [
+      "experiment",
+      "comment",
+      "avoid",
+      "implement"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Implement' means to put a decision or plan into effect, fitting the manager's role in carrying out the committee's changes."
+  },
+  {
+    "id": 44,
+    "question": "The reason .......... my quitting the job was low salary.",
+    "code": "",
+    "language": "",
+    "options": [
+      "why",
+      "for",
+      "of",
+      "that"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'The reason for' is the correct preposition used before a noun phrase describing the cause."
+  },
+  {
+    "id": 45,
+    "question": "The reason .......... the plan failed was poor communication.",
+    "code": "",
+    "language": "",
+    "options": [
+      "why",
+      "for",
+      "of",
+      "with"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'The reason why' is the correct structure used before a clause explaining the cause."
+  },
+  {
+    "id": 46,
+    "question": "The new rules will .......... a difference to how we operate.",
+    "code": "",
+    "language": "",
+    "options": [
+      "do",
+      "make",
+      "act",
+      "see"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Make a difference' is the correct and natural collocation meaning to have a significant effect."
+  },
+  {
+    "id": 47,
+    "question": "Neglecting regular dental checkups has serious health ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "benefits",
+      "implications",
+      "advantages",
+      "upsides"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Implications' refers to possible consequences, fitting the negative effects of neglecting dental checkups."
+  },
+  {
+    "id": 48,
+    "question": "We can't go sailing in this .......... weather.",
+    "code": "",
+    "language": "",
+    "options": [
+      "amazing",
+      "fantastic",
+      "pleasant",
+      "stormy"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Stormy' describes weather with strong winds and rain, which would prevent sailing."
+  },
+  {
+    "id": 49,
+    "question": "We need to find more .......... energy sources, such as solar and wind power.",
+    "code": "",
+    "language": "",
+    "options": [
+      "limited",
+      "temporary",
+      "sustainable",
+      "brief"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Sustainable' describes energy sources like solar and wind that can be used without depleting resources."
+  },
+  {
+    "id": 50,
+    "question": "The robber .......... the shopkeeper with a gun.",
+    "code": "",
+    "language": "",
+    "options": [
+      "demanded",
+      "threatened",
+      "commanded",
+      "persuaded"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Threatened with a gun' is the correct and natural collocation describing intimidation using a weapon."
+  },
+  {
+    "id": 51,
+    "question": "The .......... organized a march to demand better working conditions for all employees.",
+    "code": "",
+    "language": "",
+    "options": [
+      "activists",
+      "students",
+      "enemies",
+      "rivals"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Activists' are people who campaign for social or political change, fitting those organizing a march for workers' rights."
+  },
+  {
+    "id": 52,
+    "question": "Choosing to cycle to work is a personal .......... strategy for health.",
+    "code": "",
+    "language": "",
+    "options": [
+      "destructive",
+      "negative",
+      "passive",
+      "adaptive"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Adaptive' describes a strategy that helps someone adjust positively to improve their situation, like cycling for health."
+  },
+  {
+    "id": 53,
+    "question": "We decided not to go for a run this afternoon because the weather is ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "sticking",
+      "striking",
+      "boiling",
+      "beating"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Boiling' describes extremely hot weather, which would be a reason to avoid running."
+  },
+  {
+    "id": 54,
+    "question": "The manager carries the greatest .......... of responsibility.",
+    "code": "",
+    "language": "",
+    "options": [
+      "share",
+      "burden",
+      "session",
+      "decision"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Burden of responsibility' is the correct and natural collocation meaning a heavy responsibility."
+  },
+  {
+    "id": 55,
+    "question": "We're making small lifestyle changes like eating less meat to reduce our carbon ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "footprint",
+      "fingerprint",
+      "misprint",
+      "reprint"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Carbon footprint' refers to the amount of carbon dioxide produced by one's activities, which can be reduced through lifestyle changes."
+  },
+  {
+    "id": 56,
+    "question": "I'm feeling a bit ..........; could someone please close the window?",
+    "code": "",
+    "language": "",
+    "options": [
+      "hot",
+      "scorched",
+      "warm",
+      "chilly"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Chilly' means feeling cold, fitting the request to close the window to stay warm."
+  },
+  {
+    "id": 57,
+    "question": "The nation aims to negotiate a new climate .......... to reduce global emissions.",
+    "code": "",
+    "language": "",
+    "options": [
+      "discussion",
+      "disagreement",
+      "agreement",
+      "dispute"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Climate agreement' refers to a formal arrangement between parties to reduce emissions, like the Paris Agreement."
+  },
+  {
+    "id": 58,
+    "question": "Burning gas and coal causes climate .......... by trapping heat.",
+    "code": "",
+    "language": "",
+    "options": [
+      "stability",
+      "change",
+      "charge",
+      "mildness"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Climate change' refers to long-term shifts in temperatures caused by trapped heat from burning fossil fuels."
+  },
+  {
+    "id": 59,
+    "question": "The fishing village near the ocean is known for its beautiful .......... views.",
+    "code": "",
+    "language": "",
+    "options": [
+      "coastal",
+      "digital",
+      "fictional",
+      "mutual"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Coastal views' describes scenery near the coast or ocean, fitting the description of a fishing village."
+  },
+  {
+    "id": 60,
+    "question": "The disease resulted .......... the death of many people.",
+    "code": "",
+    "language": "",
+    "options": [
+      "in",
+      "from",
+      "on",
+      "at"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Resulted in' is the correct preposition used to show the outcome or consequence of something."
+  },
+  {
+    "id": 61,
+    "question": "Japan is a fully .......... developed nation known for its technological advancements.",
+    "code": "",
+    "language": "",
+    "options": [
+      "pressurized",
+      "industrialized",
+      "minimized",
+      "realized"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Industrialized' describes a nation with advanced industry and technology, fitting Japan's description."
+  },
+  {
+    "id": 62,
+    "question": "The invention of the internet was a/an .......... event in human history.",
+    "code": "",
+    "language": "",
+    "options": [
+      "significant",
+      "trivial",
+      "useless",
+      "unwanted"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Significant' means important or impactful, fitting how the internet greatly changed human history."
+  },
+  {
+    "id": 63,
+    "question": "The recent hot, .......... weather is affecting air quality.",
+    "code": "",
+    "language": "",
+    "options": [
+      "fluid",
+      "liquid",
+      "solid",
+      "humid"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Humid' describes weather with high moisture in the air, which along with heat can affect air quality."
+  },
+  {
+    "id": 64,
+    "question": "Building houses in flood .......... areas is very dangerous.",
+    "code": "",
+    "language": "",
+    "options": [
+      "near",
+      "far",
+      "prone",
+      "side"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Flood-prone' describes areas that are likely to experience flooding, making building there dangerous."
+  },
+  {
+    "id": 65,
+    "question": "The road ahead was .........., which made it too hard to see.",
+    "code": "",
+    "language": "",
+    "options": [
+      "sunny",
+      "foggy",
+      "shiny",
+      "perfect"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Foggy' describes low visibility conditions caused by fog, making it hard to see the road."
+  },
+  {
+    "id": 66,
+    "question": "A new law aims to reduce the .......... of road accidents has been passed.",
+    "code": "",
+    "language": "",
+    "options": [
+      "efficiency",
+      "burden",
+      "emergency",
+      "frequency"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Frequency' refers to how often something occurs, fitting the goal of reducing how often road accidents happen."
+  },
+  {
+    "id": 67,
+    "question": "After the rain, the air turned .......... cold, making everyone stay indoors.",
+    "code": "",
+    "language": "",
+    "options": [
+      "pleasing",
+      "increasing",
+      "freezing",
+      "burning"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Freezing cold' is the correct and natural collocation describing extremely cold temperatures."
+  },
+  {
+    "id": 68,
+    "question": "Global .......... means that resources should be shared fairly between different countries.",
+    "code": "",
+    "language": "",
+    "options": [
+      "unfairness",
+      "justice",
+      "disagreement",
+      "conference"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Justice' refers to fairness, fitting the idea of resources being shared fairly between countries."
+  },
+  {
+    "id": 69,
+    "question": "The first .......... case of disease was reported in 1996.",
+    "code": "",
+    "language": "",
+    "options": [
+      "implemented",
+      "experimented",
+      "attended",
+      "documented"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Documented case' refers to a case that has been officially recorded, fitting the context of a reported disease case."
+  },
+  {
+    "id": 70,
+    "question": "She .......... the importance of fresh fruit and vegetables in the diet.",
+    "code": "",
+    "language": "",
+    "options": [
+      "civilized",
+      "emphasized",
+      "computerized",
+      "digitized"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Emphasized' means to give special importance to something, fitting the context of stressing the value of fresh produce."
+  },{
+    "id": 71,
+    "question": "I can't believe how .......... it is outside; my car feels like a pizza oven inside.",
+    "code": "",
+    "language": "",
+    "options": [
+      "backing",
+      "breaking",
+      "baking",
+      "chilly"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Baking' describes extremely hot weather, fitting the comparison to a car feeling like a pizza oven."
+  },
+  {
+    "id": 72,
+    "question": "Each team member was a valuable .......... to the project's success.",
+    "code": "",
+    "language": "",
+    "options": [
+      "contributor",
+      "contractor",
+      "connector",
+      "contractor"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Contributor' refers to someone who helps bring about a result, fitting a team member's role in a project's success."
+  },
+  {
+    "id": 73,
+    "question": "The government is trying to solve the current economic ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "victory",
+      "success",
+      "crisis",
+      "achievement"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Crisis' refers to a difficult or dangerous situation, fitting the context of an economic problem the government must solve."
+  },
+  {
+    "id": 74,
+    "question": "A strong immune system is the body's natural .......... against illness.",
+    "code": "",
+    "language": "",
+    "options": [
+      "presence",
+      "defense",
+      "absence",
+      "license"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Defense against' is the correct and natural collocation describing protection from illness."
+  },
+  {
+    "id": 75,
+    "question": "The flood .......... hundreds of families from their homes.",
+    "code": "",
+    "language": "",
+    "options": [
+      "replaced",
+      "placed",
+      "collected",
+      "displaced"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Displaced' means forced to leave one's home, fitting the effect of a flood on families."
+  },
+  {
+    "id": 76,
+    "question": ".......... its core, the new software is a simple tool for organizing files.",
+    "code": "",
+    "language": "",
+    "options": [
+      "At",
+      "In",
+      "On",
+      "With"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'At its core' is the correct idiomatic expression meaning fundamentally or essentially."
+  },
+  {
+    "id": 77,
+    "question": "Stress can have a negative .......... on your health.",
+    "code": "",
+    "language": "",
+    "options": [
+      "affect",
+      "defect",
+      "effect",
+      "reflect"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Effect on' is the correct noun form used to describe the result or influence on something, like health."
+  },
+  {
+    "id": 78,
+    "question": "The company needs to .......... action on customer complaints.",
+    "code": "",
+    "language": "",
+    "options": [
+      "make",
+      "do",
+      "take",
+      "bring"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Take action' is the correct and natural collocation meaning to do something about a situation."
+  },
+  {
+    "id": 79,
+    "question": "The whole family took part .......... the holiday activities.",
+    "code": "",
+    "language": "",
+    "options": [
+      "at",
+      "on",
+      "in",
+      "to"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Take part in' is the correct preposition used with this phrase, meaning to participate in something."
+  },
+  {
+    "id": 80,
+    "question": "After the floods, contaminated water was a serious threat .......... public health.",
+    "code": "",
+    "language": "",
+    "options": [
+      "for",
+      "to",
+      "about",
+      "from"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Threat to' is the correct preposition used to describe danger directed at something, like public health."
+  },
+  {
+    "id": 81,
+    "question": "Planning is complete, and now the project is in its .......... stage.",
+    "code": "",
+    "language": "",
+    "options": [
+      "imitation",
+      "implementation",
+      "formation",
+      "exclusion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Implementation stage' refers to the phase where a plan is put into action after planning is finished."
+  },
+  {
+    "id": 82,
+    "question": "The team was hopeful .......... winning the championship after their recent victories.",
+    "code": "",
+    "language": "",
+    "options": [
+      "about",
+      "at",
+      "on",
+      "in"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Hopeful about' is the correct preposition used to express positive expectation regarding something."
+  },
+  {
+    "id": 83,
+    "question": "The volunteers contributed their time .......... cleaning up the local park.",
+    "code": "",
+    "language": "",
+    "options": [
+      "on",
+      "about",
+      "to",
+      "over"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Contribute time to' is the correct preposition used to describe dedicating time toward an activity."
+  },
+  {
+    "id": 84,
+    "question": "Although they were both employed, they were still .......... dependent on their parents.",
+    "code": "",
+    "language": "",
+    "options": [
+      "physically",
+      "mentally",
+      "financially",
+      "bodily"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Financially dependent' means relying on someone else for money, fitting the context of being employed yet still relying on parents."
+  },
+  {
+    "id": 85,
+    "question": "Learning a language is a long .......... that requires patience.",
+    "code": "",
+    "language": "",
+    "options": [
+      "opening",
+      "procession",
+      "time",
+      "process"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'A long process' describes a series of steps over time, fitting how learning a language requires patience and time."
+  },
+  {
+    "id": 86,
+    "question": "They .......... precautions against fire by installing smoke detectors.",
+    "code": "",
+    "language": "",
+    "options": [
+      "took",
+      "reduced",
+      "removed",
+      "invented"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Take precautions' is the correct and natural collocation meaning to act in advance to prevent harm."
+  },
+  {
+    "id": 87,
+    "question": "We need an expansion of trade with other countries. The antonym of \"expansion\" is ......",
+    "code": "",
+    "language": "",
+    "options": [
+      "enhancement",
+      "enlargement",
+      "growth",
+      "contraction"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Contraction' means a decrease or shrinking, which is the opposite of 'expansion' meaning growth or increase."
+  },
+  {
+    "id": 88,
+    "question": "Trees can help mitigate the effects of climate change. The synonym of \"mitigate\" is .......",
+    "code": "",
+    "language": "",
+    "options": [
+      "worsen",
+      "intensify",
+      "increase",
+      "reduce"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Reduce' means to make something less severe or smaller in degree, which is a synonym of 'mitigate'."
+  },
+  {
+    "id": 89,
+    "question": "His mother's illness had a profound impact on him. The antonym of \"profound\" is .......",
+    "code": "",
+    "language": "",
+    "options": [
+      "deep",
+      "superficial",
+      "severe",
+      "meaningful"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Superficial' means shallow or lacking depth, which is the opposite of 'profound' meaning deep or intense."
   }
 ]

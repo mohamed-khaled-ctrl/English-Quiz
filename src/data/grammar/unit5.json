@@ -1,92 +1,1458 @@
 [
   {
-    "id": 1,
-    "question": "You ......... speak English fluently. You've lived here for years.",
+    "id": 81,
+    "question": "It's impossible to .......... my parents to tidy up my room.",
     "code": "",
     "language": "",
-    "options": ["can", "could", "should", "may"],
+    "options": [
+      "get",
+      "make",
+      "have",
+      "let"
+    ],
     "correctAnswer": 0,
-    "explanation": "'can' indicates present ability or capability."
+    "explanation": "'get someone to do something' is the correct causative structure followed by a to-infinitive."
   },
   {
-    "id": 2,
-    "question": "When I was young, I ......... play tennis well. Now I've forgotten how.",
+    "id": 82,
+    "question": "We will have to get the phone .......... right away.",
     "code": "",
     "language": "",
-    "options": ["can", "could", "should", "must"],
-    "correctAnswer": 1,
-    "explanation": "'could' indicates past ability that is no longer present."
-  },
-  {
-    "id": 3,
-    "question": "You ......... call your parents. They're worried about you.",
-    "code": "",
-    "language": "",
-    "options": ["can", "could", "should", "may"],
-    "correctAnswer": 2,
-    "explanation": "'should' gives advice or suggests what is the right thing to do."
-  },
-  {
-    "id": 4,
-    "question": "You ......... finish this work today. It can wait until tomorrow.",
-    "code": "",
-    "language": "",
-    "options": ["must", "mustn't", "don't have to", "shouldn't"],
-    "correctAnswer": 2,
-    "explanation": "'don't have to' means there is no obligation or necessity."
-  },
-  {
-    "id": 5,
-    "question": "It's very dark. You ......... forget your flashlight on a night hike.",
-    "code": "",
-    "language": "",
-    "options": ["must", "mustn't", "shouldn't", "don't have to"],
-    "correctAnswer": 1,
-    "explanation": "'mustn't' means something is forbidden or not allowed."
-  },
-  {
-    "id": 6,
-    "question": "I ......... help you with your homework if you ask me.",
-    "code": "",
-    "language": "",
-    "options": ["can", "could", "shall", "would"],
-    "correctAnswer": 0,
-    "explanation": "'can' offers present ability or willingness to help."
-  },
-  {
-    "id": 7,
-    "question": "If you study harder, you ......... pass the exam.",
-    "code": "",
-    "language": "",
-    "options": ["can", "could", "might", "should"],
-    "correctAnswer": 2,
-    "explanation": "'might' expresses possibility, especially with conditional meaning."
-  },
-  {
-    "id": 8,
-    "question": "You ......... wait here while I get the doctor.",
-    "code": "",
-    "language": "",
-    "options": ["must", "should", "may", "can"],
-    "correctAnswer": 2,
-    "explanation": "'may' gives permission or approval for someone to do something."
-  },
-  {
-    "id": 9,
-    "question": "She ......... be at the meeting tomorrow. She hasn't confirmed yet.",
-    "code": "",
-    "language": "",
-    "options": ["might", "could", "may", "all of the above"],
+    "options": [
+      "fix",
+      "fixes",
+      "to fix",
+      "fixed"
+    ],
     "correctAnswer": 3,
-    "explanation": "All three modals express possibility about an uncertain future event."
+    "explanation": "'get something done' (causative passive) requires the past participle 'fixed'."
   },
   {
-    "id": 10,
-    "question": "As a child, I ......... swim, but my father taught me when I was seven.",
+    "id": 83,
+    "question": "I am going to .......... a technician to check my air conditioner.",
     "code": "",
     "language": "",
-    "options": ["couldn't", "can't", "shouldn't", "mustn't"],
+    "options": [
+      "get",
+      "have",
+      "let",
+      "make"
+    ],
     "correctAnswer": 0,
-    "explanation": "'couldn't' indicates past inability to do something."
+    "explanation": "'get someone to do something' is the correct causative structure, matching the to-infinitive 'to check'."
+  },
+  {
+    "id": 84,
+    "question": "I got my homework ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "to do",
+      "do",
+      "done",
+      "doing"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'get something done' (causative passive) requires the past participle 'done'."
+  },
+  {
+    "id": 85,
+    "question": "I'm .......... my car serviced now.",
+    "code": "",
+    "language": "",
+    "options": [
+      "making",
+      "getting",
+      "allowed",
+      "allowing"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'get something done' (causative passive) fits with the past participle 'serviced'."
+  },
+  {
+    "id": 86,
+    "question": "He .......... the car checked every month.",
+    "code": "",
+    "language": "",
+    "options": [
+      "has",
+      "have",
+      "gets",
+      "a & c"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Both 'has' and 'gets' correctly form the causative passive structure 'have/get something done', so the answer is 'a & c'."
+  },
+  {
+    "id": 87,
+    "question": "I'm going to get my hair .......... as it is very long.",
+    "code": "",
+    "language": "",
+    "options": [
+      "shortens",
+      "lengthens",
+      "shortened",
+      "lengthened"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'get something done' (causative passive) requires the past participle 'shortened', fitting the context of very long hair."
+  },
+  {
+    "id": 88,
+    "question": "I had my car repaired, but I .......... my room painted.",
+    "code": "",
+    "language": "",
+    "options": [
+      "didn't make",
+      "had",
+      "got",
+      "didn't get"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The contrast 'but' signals the opposite causative action did not happen, so 'didn't get my room painted' fits."
+  },
+  {
+    "id": 89,
+    "question": "I want to get the house .......... before winter.",
+    "code": "",
+    "language": "",
+    "options": [
+      "paints",
+      "painted",
+      "paint",
+      "to paint"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'get something done' (causative passive) requires the past participle 'painted'."
+  },
+  {
+    "id": 90,
+    "question": "The teacher .......... the students correct all the mistakes.",
+    "code": "",
+    "language": "",
+    "options": [
+      "make",
+      "had",
+      "caused",
+      "allowed"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'have someone do something' is followed directly by the bare infinitive 'correct', matching the causative structure 'had the students correct'."
+  },
+  {
+    "id": 91,
+    "question": "Never have your homework .......... ; always do it yourself.",
+    "code": "",
+    "language": "",
+    "options": [
+      "done",
+      "doing",
+      "to be doing",
+      "did"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'have something done' (causative passive) requires the past participle 'done'."
+  },
+  {
+    "id": 92,
+    "question": "Do you think we can .......... our father take us to Aswan?",
+    "code": "",
+    "language": "",
+    "options": [
+      "allow",
+      "had",
+      "get",
+      "have"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'have someone do something' is followed by the bare infinitive 'take', matching the causative structure 'have our father take'."
+  },
+  {
+    "id": 93,
+    "question": "Do you usually do the washing up? No, I usually have my son .......... the dishes for us.",
+    "code": "",
+    "language": "",
+    "options": [
+      "wash",
+      "to wash",
+      "to washing",
+      "washes"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'have someone do something' is followed by the bare infinitive 'wash'."
+  },
+  {
+    "id": 94,
+    "question": "We usually .......... our food made as we are busy studying.",
+    "code": "",
+    "language": "",
+    "options": [
+      "cause",
+      "make",
+      "gets",
+      "have"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'have something done' (causative passive) is the correct structure, matching the past participle 'made'."
+  },
+  {
+    "id": 95,
+    "question": "I usually .......... once a month.",
+    "code": "",
+    "language": "",
+    "options": [
+      "make my hair",
+      "have cut my hair",
+      "get my hair",
+      "have my hair cut"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'have something done' (causative passive) is the standard structure: 'have my hair cut'."
+  },
+  {
+    "id": 96,
+    "question": "I had my computer fixed. This means that ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "it wasn't fixed",
+      "no one fixed it",
+      "I fixed it",
+      "someone fixed it"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'had something done' means the speaker arranged for someone else to do it, not themselves."
+  },
+  {
+    "id": 97,
+    "question": "The teacher .......... me do my homework again.",
+    "code": "",
+    "language": "",
+    "options": [
+      "got",
+      "gets",
+      "make",
+      "made"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'make someone do something' is followed by the bare infinitive 'do', matching the past tense form 'made'."
+  },
+  {
+    "id": 98,
+    "question": "The teacher made me .......... my homework again.",
+    "code": "",
+    "language": "",
+    "options": [
+      "do",
+      "to do",
+      "done",
+      "doing"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'make someone do something' (active causative) is followed by the bare infinitive 'do'."
+  },
+  {
+    "id": 99,
+    "question": "I was made .......... my homework again.",
+    "code": "",
+    "language": "",
+    "options": [
+      "do",
+      "to do",
+      "done",
+      "doing"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The passive form of the causative 'make' requires a to-infinitive: 'be made to do'."
+  },
+  {
+    "id": 100,
+    "question": "He was .......... to work on Friday, although he hated working at weekends.",
+    "code": "",
+    "language": "",
+    "options": [
+      "allowed",
+      "made",
+      "had",
+      "got"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'be made to do something' (passive causative) expresses being forced, fitting 'although he hated working'."
+  },
+  {
+    "id": 101,
+    "question": "Aya always .......... her brothers .......... their beds.",
+    "code": "",
+    "language": "",
+    "options": [
+      "makes / tidy",
+      "got / tidy",
+      "let / tidying",
+      "get / tidy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'make someone do something' is followed by the bare infinitive, and the subject 'Aya' requires the present-tense form 'makes'."
+  },
+  {
+    "id": 102,
+    "question": "My son was made .......... the windows before he could go outside to play.",
+    "code": "",
+    "language": "",
+    "options": [
+      "washes",
+      "wash",
+      "to wash",
+      "washed"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The passive form of the causative 'make' requires a to-infinitive: 'be made to wash'."
+  },
+  {
+    "id": 103,
+    "question": "The doctor made the patient .......... in bed.",
+    "code": "",
+    "language": "",
+    "options": [
+      "stay",
+      "to stay",
+      "stayed",
+      "to be stayed"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'make someone do something' (active causative) is followed by the bare infinitive 'stay'."
+  },
+  {
+    "id": 104,
+    "question": "He had got his sister .......... his shirt before he went out.",
+    "code": "",
+    "language": "",
+    "options": [
+      "to iron",
+      "to ironing",
+      "irons",
+      "ironed"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'get someone to do something' is the correct causative structure, requiring a to-infinitive."
+  },
+  {
+    "id": 105,
+    "question": "The teacher allowed me .......... my homework again.",
+    "code": "",
+    "language": "",
+    "options": [
+      "do",
+      "to do",
+      "done",
+      "doing"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'allow someone to do something' requires a to-infinitive."
+  },
+  {
+    "id": 106,
+    "question": "They don't allow .......... in public places.",
+    "code": "",
+    "language": "",
+    "options": [
+      "to smoke",
+      "smoking",
+      "smoke",
+      "smoked"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'allow' followed by a general activity (no specific object) takes the gerund: 'allow smoking'."
+  },
+  {
+    "id": 107,
+    "question": "People aren't allowed .......... in public places.",
+    "code": "",
+    "language": "",
+    "options": [
+      "to smoke",
+      "smoking",
+      "smoke",
+      "smoked"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The passive structure 'be allowed to do something' requires a to-infinitive."
+  },
+  {
+    "id": 108,
+    "question": "They don't permit .......... in public places.",
+    "code": "",
+    "language": "",
+    "options": [
+      "to smoke",
+      "smoking",
+      "smoke",
+      "smoked"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'permit' followed by a general activity (no specific object) takes the gerund: 'permit smoking'."
+  },
+  {
+    "id": 109,
+    "question": "The teacher .......... the students to correct all the mistakes.",
+    "code": "",
+    "language": "",
+    "options": [
+      "make",
+      "had",
+      "get",
+      "allowed"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'get someone to do something' requires a to-infinitive, matching 'to correct' in the sentence."
+  },
+  {
+    "id": 110,
+    "question": "I let my friends use my mobile phone. This means that I .......... them to use it.",
+    "code": "",
+    "language": "",
+    "options": [
+      "made",
+      "suggested",
+      "forced",
+      "allowed"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'let someone do something' means to give permission, paraphrased as 'allowed'."
+  },
+  {
+    "id": 111,
+    "question": "We weren't .......... to take photographs inside the palace by the security staff.",
+    "code": "",
+    "language": "",
+    "options": [
+      "got",
+      "allowed",
+      "let",
+      "have"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The passive structure 'be allowed to do something ... by [agent]' is the correct form here."
+  },
+  {
+    "id": 112,
+    "question": "Mum had .......... feed the birds.",
+    "code": "",
+    "language": "",
+    "options": [
+      "I",
+      "me",
+      "myself",
+      "my"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'have someone do something' requires an object pronoun followed by the bare infinitive: 'had me feed'."
+  },
+  {
+    "id": 113,
+    "question": "I'm worried about my eyes. I get .......... checked regularly.",
+    "code": "",
+    "language": "",
+    "options": [
+      "they",
+      "their",
+      "them",
+      "it"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'get something done' requires the object pronoun 'them', referring back to the plural 'eyes'."
+  },
+  {
+    "id": 114,
+    "question": "Mohamed has offered to repair my PC, but I'd rather .......... by a professional.",
+    "code": "",
+    "language": "",
+    "options": [
+      "have done it",
+      "have it done",
+      "do it",
+      "to get it done"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'would rather have something done' (causative passive) is the correct structure."
+  },
+  {
+    "id": 115,
+    "question": "'I cooked my dinner.' This means ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "I cooked my dinner by myself.",
+      "I got my dinner cooked.",
+      "I cooked the dinner for someone.",
+      "someone cooked my dinner for me."
+    ],
+    "correctAnswer": 0,
+    "explanation": "A direct statement without a causative verb means the speaker personally performed the action."
+  },
+  {
+    "id": 116,
+    "question": "'I had my dinner cooked.' This means ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "I cooked my dinner by myself.",
+      "I got my dinner to cook.",
+      "I cooked the dinner for someone.",
+      "someone cooked my dinner for me."
+    ],
+    "correctAnswer": 3,
+    "explanation": "'have something done' (causative passive) means someone else performed the action for the speaker."
+  },
+  {
+    "id": 117,
+    "question": "'I had my dinner cooked.' This means ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "I cooked my dinner by myself.",
+      "I got my dinner cooked.",
+      "I got my dinner to cook.",
+      "b & c"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'got my dinner cooked' is a correct synonym for the causative passive 'had my dinner cooked', while 'got my dinner to cook' has a different, incorrect meaning."
+  },
+  {
+    "id": 118,
+    "question": "My car was repaired. This means that I ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "had my car repaired",
+      "had repaired my car",
+      "had my car repair",
+      "has my car repaired"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'had my car repaired' (causative passive) correctly paraphrases that the car was repaired by someone else on the speaker's behalf."
+  },
+  {
+    "id": 119,
+    "question": "I usually have my eyes checked every year. This means that .......... every year.",
+    "code": "",
+    "language": "",
+    "options": [
+      "I check my eyes myself",
+      "my eyes are never checked",
+      "I allow an oculist check my eyes",
+      "an oculist checks my eyes"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'have something done' means someone else (a professional) performs the action, here an oculist."
+  },
+  {
+    "id": 120,
+    "question": "Are you going to have your shoes polished? No, I will .......... myself.",
+    "code": "",
+    "language": "",
+    "options": [
+      "get it polished",
+      "polish it",
+      "polish them",
+      "have them polished"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'myself' signals the speaker will do it personally (active, not causative), and 'them' correctly agrees with the plural 'shoes'."
+  },
+  {
+    "id": 121,
+    "question": "Are you making food now? No, I .......... ; I am busy doing my homework.",
+    "code": "",
+    "language": "",
+    "options": [
+      "am making it",
+      "am having it made",
+      "had made",
+      "make it"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'am having it made' (causative passive) explains why the speaker is free to do homework — someone else is preparing the food."
+  },
+  {
+    "id": 122,
+    "question": "Father always stops me .......... my time.",
+    "code": "",
+    "language": "",
+    "options": [
+      "waste",
+      "from wasting",
+      "wasting",
+      "B & C"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'stop someone (from) doing something' is correct both with and without 'from', so the answer is 'B & C'."
+  },
+  {
+    "id": 123,
+    "question": "A good teacher encourages his/her students .......... in discussions in an organized way.",
+    "code": "",
+    "language": "",
+    "options": [
+      "to sharing",
+      "sharing",
+      "to share",
+      "share"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'encourage someone to do something' requires a to-infinitive."
+  },
+  {
+    "id": 124,
+    "question": "I was asked .......... the exercise again as the first one was full of mistakes.",
+    "code": "",
+    "language": "",
+    "options": [
+      "to do",
+      "doing",
+      "to doing",
+      "do"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The passive structure 'be asked to do something' requires a to-infinitive."
+  },
+  {
+    "id": 125,
+    "question": "The test is causing them .......... . It's really difficult.",
+    "code": "",
+    "language": "",
+    "options": [
+      "panic",
+      "to panic",
+      "panicked",
+      "panics"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'cause someone to do something' requires a to-infinitive, matching the object 'them'."
+  },
+  {
+    "id": 126,
+    "question": "The test is causing .......... . A lot of students are struggling to finish it.",
+    "code": "",
+    "language": "",
+    "options": [
+      "panic",
+      "to panic",
+      "panicked",
+      "panics"
+    ],
+    "correctAnswer": 0,
+    "explanation": "With no object pronoun present, 'panic' is used as a noun: 'causing panic'."
+  },
+  {
+    "id": 127,
+    "question": "Unfortunately, the bad weather .......... us .......... out.",
+    "code": "",
+    "language": "",
+    "options": [
+      "made / to go",
+      "allowed / to go",
+      "stopped / from going",
+      "prevented / to go"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'stop someone from doing something' correctly pairs the verb with the preposition 'from' and the gerund 'going'."
+  },
+  {
+    "id": 128,
+    "question": "My teacher helped me .......... this job.",
+    "code": "",
+    "language": "",
+    "options": [
+      "to get",
+      "got",
+      "gets",
+      "to getting"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'help someone to do something' is correctly followed by the to-infinitive 'to get'."
+  },
+  {
+    "id": 129,
+    "question": "If you ask nicely, mother will probably .......... a piece of cake.",
+    "code": "",
+    "language": "",
+    "options": [
+      "let you have",
+      "get you have",
+      "make you to have",
+      "to let you have"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'let someone do something' (active causative) is followed by the bare infinitive 'have'."
+  },
+  {
+    "id": 130,
+    "question": "Yesterday, you should .......... him explain why he made such a mistake.",
+    "code": "",
+    "language": "",
+    "options": [
+      "get",
+      "have",
+      "allow",
+      "have had"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'have someone do something' is followed directly by the bare infinitive 'explain'."
+  },
+  {
+    "id": 131,
+    "question": "We won't paint our house ourselves. We .......... by a clever painter.",
+    "code": "",
+    "language": "",
+    "options": [
+      "won't paint it",
+      "will have painted it",
+      "will have it painted",
+      "will paint it"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The future causative passive 'will have it painted' fits, since someone else (a painter) will do the action."
+  },
+  {
+    "id": 132,
+    "question": "Have your daughter .......... her homework.",
+    "code": "",
+    "language": "",
+    "options": [
+      "does",
+      "do",
+      "to do",
+      "done"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'have someone do something' (active causative) is followed by the bare infinitive 'do'."
+  },
+  {
+    "id": 133,
+    "question": "I went to the bank to ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "make a cheque cashed",
+      "get a cheque cashed",
+      "have cashed a cheque",
+      "have to cashed a cheque"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'get something done' (causative passive) correctly forms the purpose clause 'to get a cheque cashed'."
+  },
+  {
+    "id": 134,
+    "question": "Ali .......... his hair cut when somebody called him.",
+    "code": "",
+    "language": "",
+    "options": [
+      "got",
+      "was having",
+      "will have",
+      "has got"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The past continuous causative 'was having his hair cut' fits, since it was interrupted by another past action."
+  },
+  {
+    "id": 135,
+    "question": "'Why did Omnia call?' 'She wants .......... her load some boxes into her car.'",
+    "code": "",
+    "language": "",
+    "options": [
+      "that we help",
+      "us helping",
+      "us help",
+      "us to help"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'want someone to do something' requires a to-infinitive: 'wants us to help'."
+  },
+  {
+    "id": 136,
+    "question": "The boss wants the project .......... before the deadline.",
+    "code": "",
+    "language": "",
+    "options": [
+      "complete",
+      "to complete",
+      "completing",
+      "to be completed"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'want something done' requires the passive infinitive 'to be completed'."
+  },
+  {
+    "id": 137,
+    "question": "I usually .......... because I am always busy doing my work.",
+    "code": "",
+    "language": "",
+    "options": [
+      "iron my clothes",
+      "have ironed my clothes",
+      "have my clothes ironed",
+      "ironed my clothes"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'have something done' (causative passive) fits, since being busy means someone else irons the clothes."
+  },
+  {
+    "id": 138,
+    "question": "Ali is .......... He is a clever student and studies hard.",
+    "code": "",
+    "language": "",
+    "options": [
+      "doing his homework",
+      "getting done his homework",
+      "getting his homework done",
+      "done his homework"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Since he studies hard himself, the active (non-causative) form 'doing his homework' fits best."
+  },
+  {
+    "id": 139,
+    "question": "Father is going to .......... because he is busy doing other tasks.",
+    "code": "",
+    "language": "",
+    "options": [
+      "have written the invitation cards",
+      "write the invitation cards",
+      "send the invitation cards",
+      "have the invitation cards sent"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'have something done' (causative passive) fits, since being busy means he will delegate the task."
+  },
+  {
+    "id": 140,
+    "question": "After we .........., we started to receive guests.",
+    "code": "",
+    "language": "",
+    "options": [
+      "make all the preparations",
+      "had all the preparations made",
+      "are making all the preparations",
+      "have had all the preparations made"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The past perfect causative passive 'have had all the preparations made' fits, showing the action was completed before another past action."
+  },
+  {
+    "id": 141,
+    "question": "We .......... at the dry cleaner's tomorrow.",
+    "code": "",
+    "language": "",
+    "options": [
+      "will clean the curtains",
+      "will have cleaned the curtains",
+      "going to have the curtains cleaned",
+      "will have the curtains cleaned"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The future causative passive 'will have the curtains cleaned' fits, since the dry cleaner (someone else) does the cleaning."
+  },
+  {
+    "id": 142,
+    "question": "Ali is .......... He is always lazy and never does it on his own.",
+    "code": "",
+    "language": "",
+    "options": [
+      "doing his homework",
+      "getting done his homework",
+      "getting his homework done",
+      "done his homework"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Since he is lazy and never does it himself, the causative passive 'getting his homework done' fits."
+  },
+  {
+    "id": 143,
+    "question": "I was having .......... in the garden.",
+    "code": "",
+    "language": "",
+    "options": [
+      "some trees planting",
+      "a gardener plant some trees",
+      "some trees to plant",
+      "a gardener to plant some trees"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'have someone do something' (active causative) is followed by the bare infinitive: 'having a gardener plant some trees'."
+  },
+  {
+    "id": 144,
+    "question": "I was getting .......... in the garden.",
+    "code": "",
+    "language": "",
+    "options": [
+      "some trees planting",
+      "a gardener plant some trees",
+      "some trees to plant",
+      "a gardener to plant some trees"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'get someone to do something' requires a to-infinitive: 'getting a gardener to plant some trees'."
+  },
+  {
+    "id": 145,
+    "question": ".......... before going to yesterday's wedding party? Yes, I got a technician to fix it.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Had you fixed your camera",
+      "Have you fixed your camera",
+      "Had you got your camera fixed",
+      "Have you got your camera fixed"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The past perfect causative passive 'Had you got your camera fixed' fits, since the action happened before another past event (the wedding party)."
+  },
+  {
+    "id": 146,
+    "question": "After I .......... at El-Nasr car service, I drove to Ras Elbar.",
+    "code": "",
+    "language": "",
+    "options": [
+      "had serviced my car",
+      "had had my car serviced",
+      "have had my car serviced",
+      "serviced"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The past perfect causative passive 'had had my car serviced' fits, showing completion before another past action."
+  },
+  {
+    "id": 147,
+    "question": "When I was a child, I ..........; I was too young to do so.",
+    "code": "",
+    "language": "",
+    "options": [
+      "used to have my room tidied",
+      "used to tidy my room",
+      "tidied my room",
+      "have tidied my room"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'too young to do so' implies someone else did it for the speaker, fitting the habitual causative 'used to have my room tidied'."
+  },
+  {
+    "id": 148,
+    "question": "While Amin .........., he had lunch at the nearest restaurant.",
+    "code": "",
+    "language": "",
+    "options": [
+      "has got his car to service",
+      "has got his car serviced",
+      "was getting his car serviced",
+      "was getting his car servicing"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The past continuous causative passive 'was getting his car serviced' fits, paralleling another past action ('had lunch')."
+  },
+  {
+    "id": 149,
+    "question": "Be careful, you ..........; have a technician to check it.",
+    "code": "",
+    "language": "",
+    "options": [
+      "need to check this machine",
+      "need to have this machine checked",
+      "need to have checked this machine",
+      "must check this machine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'need to have something done' (causative passive) fits, matching the advice to call a technician."
+  },
+  {
+    "id": 150,
+    "question": "He .......... when the barber cut his cheek by accident.",
+    "code": "",
+    "language": "",
+    "options": [
+      "was shaving his beard",
+      "shaved his beard",
+      "was getting his beard shaved",
+      "will have his beard shaved"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The past continuous causative passive 'was getting his beard shaved' fits, since the barber (someone else) was doing the shaving."
+  },
+  {
+    "id": 151,
+    "question": "I went to hospital to ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "check my blood pressure",
+      "have checked my blood pressure",
+      "have my blood pressure checked",
+      "have my blood pressure checking"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'have something done' (causative passive) correctly forms the purpose clause 'to have my blood pressure checked'."
+  },
+  {
+    "id": 152,
+    "question": "Hani stopped at the petrol station to ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "filled the tank",
+      "have the tank filled",
+      "have filled the tank",
+      "have to fill the tank"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'have something done' (causative passive) correctly forms the purpose clause 'to have the tank filled'."
+  },
+  {
+    "id": 153,
+    "question": "Dina .......... last week.",
+    "code": "",
+    "language": "",
+    "options": [
+      "gets her house to decorate",
+      "has her house decorated",
+      "got her house to decorate",
+      "had her house decorated"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The past tense causative passive 'had her house decorated' fits, matching 'last week'."
+  },
+  {
+    "id": 154,
+    "question": "You can .......... on a T-shirt in that shop.",
+    "code": "",
+    "language": "",
+    "options": [
+      "printing your name",
+      "have printed your name",
+      "get your name printed",
+      "get printed your name"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'get something done' (causative passive) is the correct structure: 'get your name printed'."
+  },
+  {
+    "id": 155,
+    "question": "I .......... at a service centre last week.",
+    "code": "",
+    "language": "",
+    "options": [
+      "had my car repaired",
+      "have my car repaired",
+      "had to repair my car",
+      "repaired my car"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The past tense causative passive 'had my car repaired' fits, matching 'last week'."
+  },
+  {
+    "id": 156,
+    "question": "He often .......... at the dry cleaner's.",
+    "code": "",
+    "language": "",
+    "options": [
+      "has his suits cleaned",
+      "cleans his suits",
+      "has cleaned his suit",
+      "is cleaning"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'have something done' (causative passive) fits, since the dry cleaner (someone else) does the cleaning."
+  },
+  {
+    "id": 157,
+    "question": "Which sentence correctly uses a causative verb?",
+    "code": "",
+    "language": "",
+    "options": [
+      "Yousef had his car repaired yesterday.",
+      "Yousef was repairing his car yesterday.",
+      "Yousef repaired his car yesterday.",
+      "Yousef had to repair his car yesterday."
+    ],
+    "correctAnswer": 0,
+    "explanation": "'had his car repaired' is the correct causative passive structure, indicating someone else performed the action."
+  },
+  {
+    "id": 158,
+    "question": "'I had the mechanic to repair my car.' Which of the following corrects the mistake in this sentence?",
+    "code": "",
+    "language": "",
+    "options": [
+      "to repair → repair",
+      "had → made",
+      "had → got",
+      "a & c"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'have someone do something' takes a bare infinitive (so 'to repair' should be 'repair'), and changing 'had' to 'got' also fixes it since 'get someone to do something' correctly takes a to-infinitive — so both 'a' and 'c' work."
+  },
+  {
+    "id": 159,
+    "question": "Identify the correct sentence:",
+    "code": "",
+    "language": "",
+    "options": [
+      "I haven't my lunch prepared by my sister.",
+      "Mariam hadn't her sister help her understand the lesson.",
+      "You haven't had your shoes polished, have you?",
+      "I got my dogs guarded the farm at night."
+    ],
+    "correctAnswer": 2,
+    "explanation": "This sentence correctly uses the causative passive in the present perfect negative with a matching question tag, while the other options contain grammatical errors."
+  },
+  {
+    "id": 160,
+    "question": "Which sentence means 'I made all arrangements on my own'?",
+    "code": "",
+    "language": "",
+    "options": [
+      "I had all arrangements made.",
+      "I got all arrangements made.",
+      "I had my brother make all arrangements.",
+      "All arrangements were made by me."
+    ],
+    "correctAnswer": 3,
+    "explanation": "'on my own' means personally, without causative help, so the simple passive 'All arrangements were made by me' correctly conveys this meaning."
+  },
+  {
+    "id": 161,
+    "question": "There are too .......... books in the bag. I can't carry it easily.",
+    "code": "",
+    "language": "",
+    "options": [
+      "much",
+      "many",
+      "a lot",
+      "few"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'many' is used with countable plural nouns like 'books'."
+  },
+  {
+    "id": 162,
+    "question": "There .......... several boys playing in the middle of the road.",
+    "code": "",
+    "language": "",
+    "options": [
+      "was",
+      "were",
+      "had",
+      "have"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'several boys' is plural, requiring the plural verb 'were'."
+  },
+  {
+    "id": 163,
+    "question": "The police .......... looking for a fair-haired man in his twenties.",
+    "code": "",
+    "language": "",
+    "options": [
+      "is",
+      "are",
+      "was",
+      "has been"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'police' is always treated as a plural noun in English, requiring 'are'."
+  },
+  {
+    "id": 164,
+    "question": "The trousers you bought for me .......... fit me.",
+    "code": "",
+    "language": "",
+    "options": [
+      "doesn't",
+      "don't",
+      "isn't",
+      "aren't"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'trousers' is a plural noun, requiring the plural auxiliary 'don't'."
+  },
+  {
+    "id": 165,
+    "question": "Statistics .......... that women live longer than men.",
+    "code": "",
+    "language": "",
+    "options": [
+      "show",
+      "shows",
+      "is showing",
+      "has shown"
+    ],
+    "correctAnswer": 0,
+    "explanation": "When 'statistics' refers to data/findings (not the subject of study), it is treated as plural: 'show'."
+  },
+  {
+    "id": 166,
+    "question": "Statistics .......... an easy subject.",
+    "code": "",
+    "language": "",
+    "options": [
+      "is",
+      "are",
+      "has",
+      "have"
+    ],
+    "correctAnswer": 0,
+    "explanation": "When 'statistics' refers to the academic subject, it is treated as singular: 'is'."
+  },
+  {
+    "id": 167,
+    "question": "Politics .......... a complicated business.",
+    "code": "",
+    "language": "",
+    "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+    ],
+    "correctAnswer": 0,
+    "explanation": "When referring to the field/subject, 'politics' is treated as singular: 'is'."
+  },
+  {
+    "id": 168,
+    "question": "Athletics .......... my favourite sport.",
+    "code": "",
+    "language": "",
+    "options": [
+      "is",
+      "are",
+      "has",
+      "have"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Athletics', referring to the sport/subject, is treated as singular: 'is'."
+  },
+  {
+    "id": 169,
+    "question": "The Egyptian team .......... playing well.",
+    "code": "",
+    "language": "",
+    "options": [
+      "is",
+      "are",
+      "has",
+      "have"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'team' is treated as a singular collective noun when referring to it as one unit: 'is'."
+  },
+  {
+    "id": 170,
+    "question": "All the team .......... leaving the pitch.",
+    "code": "",
+    "language": "",
+    "options": [
+      "is",
+      "are",
+      "has",
+      "have"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'All the team' emphasizes the individual members, requiring the plural verb 'are'."
+  },
+  {
+    "id": 171,
+    "question": "Fifty pounds .......... much to pay for a book.",
+    "code": "",
+    "language": "",
+    "options": [
+      "isn't",
+      "aren't",
+      "weren't",
+      "hasn't"
+    ],
+    "correctAnswer": 0,
+    "explanation": "An amount of money is treated as a single quantity, requiring the singular 'isn't'."
+  },
+  {
+    "id": 172,
+    "question": "Two weeks .......... long enough for a good holiday.",
+    "code": "",
+    "language": "",
+    "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A period of time is treated as a single unit, requiring the singular 'is'."
+  },
+  {
+    "id": 173,
+    "question": "Money .......... the root of evil.",
+    "code": "",
+    "language": "",
+    "options": [
+      "is",
+      "are",
+      "be",
+      "to have"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Money' is an uncountable noun, requiring the singular verb 'is'."
+  },
+  {
+    "id": 174,
+    "question": "The passengers' luggage .......... searched carefully at the airport customs.",
+    "code": "",
+    "language": "",
+    "options": [
+      "was",
+      "has",
+      "were",
+      "had"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'luggage' is an uncountable noun, requiring the singular passive verb 'was'."
+  },
+  {
+    "id": 175,
+    "question": "He hasn't got .......... luggage.",
+    "code": "",
+    "language": "",
+    "options": [
+      "many",
+      "much",
+      "a lot",
+      "some"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'much' is used with the uncountable noun 'luggage' in negative sentences."
+  },
+  {
+    "id": 176,
+    "question": "He had .......... money, so he couldn't buy the shirt he wanted.",
+    "code": "",
+    "language": "",
+    "options": [
+      "few",
+      "a few",
+      "little",
+      "much"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'little' (almost none) fits the uncountable noun 'money' and matches the negative result of not being able to buy the shirt."
+  },
+  {
+    "id": 177,
+    "question": "Twenty kilometres .......... not a long way by car nowadays.",
+    "code": "",
+    "language": "",
+    "options": [
+      "are",
+      "were",
+      "is",
+      "was"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A distance is treated as a single unit, requiring the singular present tense 'is'."
+  },
+  {
+    "id": 178,
+    "question": "I want to print some documents, but the printer is out of .......... .",
+    "code": "",
+    "language": "",
+    "options": [
+      "papers",
+      "paper",
+      "a paper",
+      "many papers"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'paper' as a material is an uncountable noun and is not used in the plural form here."
+  },
+  {
+    "id": 179,
+    "question": "There is .......... money in the bank, I'm afraid.",
+    "code": "",
+    "language": "",
+    "options": [
+      "any",
+      "much",
+      "a lot",
+      "no"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'no money' forms a complete positive statement that matches the worried tone of 'I'm afraid'."
+  },
+  {
+    "id": 180,
+    "question": ".......... people watched the final match at the stadium.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Little",
+      "Several",
+      "Much",
+      "Lot of"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Several' is used with the countable plural noun 'people'."
+  },
+  {
+    "id": 181,
+    "question": "Boys, behave .......... or I'll complain to the teacher.",
+    "code": "",
+    "language": "",
+    "options": [
+      "themselves",
+      "yourself",
+      "oneself",
+      "yourselves"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Since 'Boys' is directly addressed (second person plural), the reflexive pronoun 'yourselves' is correct."
+  },
+  {
+    "id": 182,
+    "question": "The boys should behave .......... or I'll complain to the teacher.",
+    "code": "",
+    "language": "",
+    "options": [
+      "themselves",
+      "yourself",
+      "oneself",
+      "yourselves"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Since 'The boys' is referred to in the third person plural, the reflexive pronoun 'themselves' is correct."
+  },
+  {
+    "id": 183,
+    "question": "At university, you have to be independent and work by .......... .",
+    "code": "",
+    "language": "",
+    "options": [
+      "your own",
+      "yourself",
+      "yours",
+      "your"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'by yourself' is the correct idiomatic reflexive expression meaning 'alone/independently'."
+  },
+  {
+    "id": 184,
+    "question": "We all can find .......... appropriate jobs.",
+    "code": "",
+    "language": "",
+    "options": [
+      "us",
+      "themselves",
+      "ours",
+      "ourselves"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The subject 'We' requires the matching reflexive pronoun 'ourselves'."
   }
 ]

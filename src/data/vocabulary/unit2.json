@@ -1,92 +1,1190 @@
 [
   {
     "id": 1,
-    "question": "We decided to take a ......... through Europe instead of a typical beach vacation.",
+    "question": "My daily .......... begins when my alarm clock goes off at 6.30.",
     "code": "",
     "language": "",
-    "options": ["cruise", "tour", "flight"],
-    "correctAnswer": 1,
-    "explanation": "A tour is a journey to visit multiple places, which fits traveling through Europe."
+    "options": [
+      "routine",
+      "custom",
+      "red tape",
+      "traditions"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Routine' means a regular sequence of actions, which fits 'daily routine' perfectly."
   },
   {
     "id": 2,
-    "question": "The ......... was delayed by two hours due to bad weather conditions.",
+    "question": "The director's instructions have .......... the staff and improved their work.",
     "code": "",
     "language": "",
-    "options": ["luggage", "departure", "destination"],
-    "correctAnswer": 1,
-    "explanation": "Departure refers to the act of leaving or the scheduled time a flight leaves, which can be delayed."
+    "options": [
+      "charged",
+      "given",
+      "influenced",
+      "associated"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Influenced' means to have an effect on someone or something, which fits the context."
   },
   {
     "id": 3,
-    "question": "She packed her ......... with clothes and toiletries for the week-long trip.",
+    "question": "She was in .......... of the company during my absence.",
     "code": "",
     "language": "",
-    "options": ["vehicle", "suitcase", "ticket"],
+    "options": [
+      "role",
+      "charge",
+      "part",
+      "responsibility"
+    ],
     "correctAnswer": 1,
-    "explanation": "A suitcase is a piece of luggage used for carrying belongings while traveling."
+    "explanation": "'In charge of' is the correct collocation meaning to be responsible for something."
   },
   {
     "id": 4,
-    "question": "The ......... provided comfortable seating and meals during the long flight.",
+    "question": "It is important for people to .......... their work life from their home life.",
     "code": "",
     "language": "",
-    "options": ["cabin", "platform", "station"],
+    "options": [
+      "separate",
+      "join",
+      "include",
+      "mix"
+    ],
     "correctAnswer": 0,
-    "explanation": "Cabin refers to the passenger compartment inside an aircraft."
+    "explanation": "'Separate' means to keep two things apart, which fits the context of work-life balance."
   },
   {
     "id": 5,
-    "question": "We took a ......... ride through the city to see all the major attractions.",
+    "question": "I'm going to .......... some information about space invasion from the internet.",
     "code": "",
     "language": "",
-    "options": ["shuttle", "tour", "taxi"],
-    "correctAnswer": 1,
-    "explanation": "A tour ride is a journey designed to see attractions and tourist sites."
+    "options": [
+      "download",
+      "overload",
+      "upload",
+      "unload"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Download' means to transfer data from the internet to your device."
   },
   {
     "id": 6,
-    "question": "The ......... was breathtaking as we reached the top of the mountain pass.",
+    "question": "Don't argue .......... him. You can't persuade him as he is stubborn.",
     "code": "",
     "language": "",
-    "options": ["landscape", "view", "scenery"],
+    "options": [
+      "for",
+      "by",
+      "with",
+      "at"
+    ],
     "correctAnswer": 2,
-    "explanation": "Scenery refers to the natural or landscape features visible in a location."
+    "explanation": "'Argue with' is the correct preposition collocation."
   },
   {
     "id": 7,
-    "question": "I need to check in at the ......... before boarding the airplane.",
+    "question": "They try to solve the .......... of drugs.",
     "code": "",
     "language": "",
-    "options": ["desk", "gate", "counter"],
-    "correctAnswer": 2,
-    "explanation": "A counter is where passengers check in their luggage and get boarding passes at airports."
+    "options": [
+      "theme",
+      "operation",
+      "point",
+      "issue"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Issue' means an important topic or problem, fitting 'the issue of drugs'."
   },
   {
     "id": 8,
-    "question": "We booked a hotel near the ......... so we could easily access the beach.",
+    "question": "The rate at which goods are produced, and the amount produced, especially in relation to the work time and money needed to produce them is called ..........",
     "code": "",
     "language": "",
-    "options": ["harbor", "resort", "shore"],
-    "correctAnswer": 2,
-    "explanation": "Shore refers to the edge of the sea or ocean where the beach is located."
+    "options": [
+      "productivity",
+      "priority",
+      "brainstorming",
+      "progress"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Productivity' refers to the efficiency of production, matching the definition given."
   },
   {
     "id": 9,
-    "question": "The ......... included daily breakfast and access to the resort's activities.",
+    "question": "Energy from the sun is a form of .......... energy.",
     "code": "",
     "language": "",
-    "options": ["schedule", "package", "itinerary"],
+    "options": [
+      "non renewable",
+      "renewable",
+      "hydroelectric",
+      "atomic"
+    ],
     "correctAnswer": 1,
-    "explanation": "A travel package is a bundled offer that includes multiple services like meals and activities."
+    "explanation": "Solar energy is a 'renewable' energy source as it is naturally replenished."
   },
   {
     "id": 10,
-    "question": "We had to go through ......... at the airport to check for security reasons.",
+    "question": "Aswan is a .......... place to visit, with a wonderfully rich culture and history.",
     "code": "",
     "language": "",
-    "options": ["inspection", "screening", "examination"],
+    "options": [
+      "fascinating",
+      "boring",
+      "fearful",
+      "depressing"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Fascinating' means extremely interesting, which matches the positive description of Aswan."
+  },
+  {
+    "id": 11,
+    "question": "The ancient Egyptian .......... ended when the pharaoh died without an heir.",
+    "code": "",
+    "language": "",
+    "options": [
+      "family",
+      "dynasty",
+      "household",
+      "community"
+    ],
     "correctAnswer": 1,
-    "explanation": "Security screening is the mandatory process passengers go through at airports for safety."
+    "explanation": "'Dynasty' refers to a line of rulers from the same family, fitting the ancient Egyptian context."
+  },
+  {
+    "id": 12,
+    "question": "Researchers needed a more .......... model to understand the complex data.",
+    "code": "",
+    "language": "",
+    "options": [
+      "sophisticated",
+      "dedicated",
+      "educated",
+      "repeated"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Sophisticated' means advanced and complex, suitable for understanding complex data."
+  },
+  {
+    "id": 13,
+    "question": "Yesterday's meeting was to .......... the groundwork for the task ahead.",
+    "code": "",
+    "language": "",
+    "options": [
+      "pay",
+      "play",
+      "betray",
+      "lay"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Lay the groundwork' is a fixed collocation meaning to prepare the foundation for something."
+  },
+  {
+    "id": 14,
+    "question": "Before the invention of the cotton .........., separating seeds by hand was very slow.",
+    "code": "",
+    "language": "",
+    "options": [
+      "gem",
+      "grain",
+      "gin",
+      "gain"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The cotton 'gin' is a machine that separates cotton fibers from their seeds."
+  },
+  {
+    "id": 15,
+    "question": "The discovery of DNA .......... biology and forensic science.",
+    "code": "",
+    "language": "",
+    "options": [
+      "delayed",
+      "hindered",
+      "obstructed",
+      "revolutionized"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Revolutionized' means to completely change something, which DNA discovery did to biology and forensics."
+  },
+  {
+    "id": 16,
+    "question": "The government needs to .......... stricter laws to stop environmental pollution.",
+    "code": "",
+    "language": "",
+    "options": [
+      "delete",
+      "drop",
+      "adopt",
+      "cancel"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Adopt' means to formally accept or implement something, fitting 'adopt stricter laws'."
+  },
+  {
+    "id": 17,
+    "question": "The government launched a new green energy ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "initial",
+      "initiative",
+      "essential",
+      "potential"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Initiative' means a new plan or action to achieve a goal, fitting 'green energy initiative'."
+  },
+  {
+    "id": 18,
+    "question": "They formed a .......... to expand their market reach.",
+    "code": "",
+    "language": "",
+    "options": [
+      "partnership",
+      "citizenship",
+      "apprenticeship",
+      "scholarship"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Partnership' means a cooperative relationship between two or more parties."
+  },
+  {
+    "id": 19,
+    "question": "More money is needed to improve the .......... of our country.",
+    "code": "",
+    "language": "",
+    "options": [
+      "structure",
+      "construction",
+      "constriction",
+      "infrastructure"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Infrastructure' refers to basic systems and structures like roads, bridges, and utilities."
+  },
+  {
+    "id": 20,
+    "question": "Companies use .......... to cut labor costs and increase productivity.",
+    "code": "",
+    "language": "",
+    "options": [
+      "observation",
+      "operation",
+      "automation",
+      "organisation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Automation' means using machines/technology to do work instead of people, reducing labor costs."
+  },
+  {
+    "id": 21,
+    "question": "The museum displays priceless .......... from ancient civilizations, like pottery and jewelry.",
+    "code": "",
+    "language": "",
+    "options": [
+      "facts",
+      "artifacts",
+      "truths",
+      "information"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Artifacts' are objects made by humans from an earlier period, like pottery and jewelry."
+  },
+  {
+    "id": 22,
+    "question": "It is now a matter of .......... that aid reaches the people in the disaster zone.",
+    "code": "",
+    "language": "",
+    "options": [
+      "urgency",
+      "fluency",
+      "frequency",
+      "hesitancy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Urgency' means requiring immediate action, fitting a disaster relief situation."
+  },
+  {
+    "id": 23,
+    "question": "If you need to delete or rename a file, right-__________ its icon to bring up the menu.",
+    "code": "",
+    "language": "",
+    "options": [
+      "stick",
+      "block",
+      "click",
+      "check"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Right-click' is the computer term for pressing the right mouse button to open a context menu."
+  },
+  {
+    "id": 24,
+    "question": "There's a difference between online and .......... shopping experiences.",
+    "code": "",
+    "language": "",
+    "options": [
+      "in line",
+      "offline",
+      "outline",
+      "of line"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Offline' means not connected to the internet, contrasting with 'online' shopping."
+  },
+  {
+    "id": 25,
+    "question": "The company specializes in .......... cleaning products.",
+    "code": "",
+    "language": "",
+    "options": [
+      "apartment",
+      "household",
+      "flat",
+      "room"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Household' refers to things related to the home, fitting 'household cleaning products'."
+  },
+  {
+    "id": 26,
+    "question": "The factory was brought to a/an .......... by the workers' strike.",
+    "code": "",
+    "language": "",
+    "options": [
+      "standstill",
+      "start",
+      "beginning",
+      "final"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Standstill' means a complete stop, and 'brought to a standstill' is a common collocation."
+  },
+  {
+    "id": 27,
+    "question": "The operating system uses computer .......... to communicate with other devices.",
+    "code": "",
+    "language": "",
+    "options": [
+      "drivers",
+      "divers",
+      "folders",
+      "files"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Drivers' are software programs that allow the OS to communicate with hardware devices."
+  },
+  {
+    "id": 28,
+    "question": "Engineers worked to .......... the satellite's communication failure.",
+    "code": "",
+    "language": "",
+    "options": [
+      "shoot",
+      "transport",
+      "transfer",
+      "troubleshoot"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Troubleshoot' means to identify and fix problems, especially in technical systems."
+  },
+  {
+    "id": 29,
+    "question": "This is the new .......... of the app with added features.",
+    "code": "",
+    "language": "",
+    "options": [
+      "revision",
+      "review",
+      "version",
+      "vision"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Version' refers to a particular form or release of software with specific features."
+  },
+  {
+    "id": 30,
+    "question": "One of our .......... will repair the machine.",
+    "code": "",
+    "language": "",
+    "options": [
+      "dieticians",
+      "technicians",
+      "politicians",
+      "physicians"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Technicians' are people skilled in technical or mechanical work, who repair machines."
+  },
+  {
+    "id": 31,
+    "question": "The .......... connects the computer to the power source.",
+    "code": "",
+    "language": "",
+    "options": [
+      "cable",
+      "mouse",
+      "printer",
+      "keyboard"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Cable' is used to physically connect a computer to a power source or other devices."
+  },
+  {
+    "id": 32,
+    "question": "This software needs to be ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "updated",
+      "outdated",
+      "stated",
+      "related"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Updated' means to bring software to the latest version, which is what software needs."
+  },
+  {
+    "id": 33,
+    "question": "Energy-efficient .......... help lower your utility bills.",
+    "code": "",
+    "language": "",
+    "options": [
+      "applications",
+      "appliances",
+      "instruments",
+      "tools"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Appliances' are household machines like washing machines and refrigerators that use energy."
+  },{
+    "id": 34,
+    "question": "The bank's new .......... teller machines (ATMs) offer 24/7 service.",
+    "code": "",
+    "language": "",
+    "options": [
+      "manual",
+      "electric",
+      "automated",
+      "authentic"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Automated' means operated by machines without human intervention, which describes ATMs."
+  },
+  {
+    "id": 35,
+    "question": "The children are each responsible for their own set of ..., including taking out the trash and feeding the dog.",
+    "code": "",
+    "language": "",
+    "options": [
+      "shifts",
+      "homework",
+      "works",
+      "chores"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Chores' are routine household tasks children are assigned to do."
+  },
+  {
+    "id": 36,
+    "question": "She gets through her work with speed and ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "deficiency",
+      "emergency",
+      "efficiency",
+      "frequency"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Efficiency' means doing something well with minimum waste of time or effort."
+  },
+  {
+    "id": 37,
+    "question": "This app helps you .......... your daily steps and calories.",
+    "code": "",
+    "language": "",
+    "options": [
+      "trick",
+      "tick",
+      "deal",
+      "track"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Track' means to monitor or record progress over time, fitting a fitness app context."
+  },
+  {
+    "id": 38,
+    "question": "Cleaning the polluted river was a/an .......... effort that took years to complete.",
+    "code": "",
+    "language": "",
+    "options": [
+      "mental",
+      "monumental",
+      "momentary",
+      "annual"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Monumental' means extremely large or significant, describing the scale of the effort."
+  },
+  {
+    "id": 39,
+    "question": "We've got the funding and the team; let's charge full steam .......... and get this software launched as soon as possible.",
+    "code": "",
+    "language": "",
+    "options": [
+      "above",
+      "ahead",
+      "over",
+      "behind"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Full steam ahead' is a fixed idiom meaning to proceed with full energy and determination."
+  },
+  {
+    "id": 40,
+    "question": "He was a successful teacher who blended .......... ideas together.",
+    "code": "",
+    "language": "",
+    "options": [
+      "new and modern",
+      "old and ancient",
+      "old and new",
+      "complex and complicated"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Old and new' contrasts ideas from different time periods, which is what blending implies."
+  },
+  {
+    "id": 41,
+    "question": "We add sugar to .......... the fruit for the winter.",
+    "code": "",
+    "language": "",
+    "options": [
+      "preserve",
+      "reserve",
+      "serve",
+      "deserve"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Preserve' means to keep food fresh for a long time, often using sugar."
+  },
+  {
+    "id": 42,
+    "question": "The new building has wheelchair .......... at every entrance to ensure easy access for all.",
+    "code": "",
+    "language": "",
+    "options": [
+      "steps",
+      "stairs",
+      "lifts",
+      "ramps"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Ramps' are sloped surfaces that allow wheelchair users to enter buildings easily."
+  },
+  {
+    "id": 43,
+    "question": "The new coach will .......... the one who retired last season.",
+    "code": "",
+    "language": "",
+    "options": [
+      "replace",
+      "displace",
+      "destroy",
+      "remove"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Replace' means to take the position of someone who has left."
+  },
+  {
+    "id": 44,
+    "question": "Banks .......... an important role in the economic development of a country.",
+    "code": "",
+    "language": "",
+    "options": [
+      "make",
+      "play",
+      "act",
+      "bring"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Play a role' is the correct collocation meaning to have a function or part in something."
+  },
+  {
+    "id": 45,
+    "question": "Patients with severe respiratory issues may rely heavily .......... ventilators.",
+    "code": "",
+    "language": "",
+    "options": [
+      "in",
+      "at",
+      "of",
+      "on"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Rely on' is the correct preposition collocation meaning to depend on something."
+  },
+  {
+    "id": 46,
+    "question": "My .......... didn't go off, so I was late for work.",
+    "code": "",
+    "language": "",
+    "options": [
+      "fridge",
+      "heater",
+      "machine",
+      "alarm clock"
+    ],
+    "correctAnswer": 3,
+    "explanation": "An 'alarm clock' is a device that 'goes off' to wake you up at a set time."
+  },
+  {
+    "id": 47,
+    "question": "We need to .......... the flour and sugar before adding the eggs.",
+    "code": "",
+    "language": "",
+    "options": [
+      "blend",
+      "mend",
+      "attach",
+      "fix"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Blend' means to mix ingredients together smoothly, a common cooking term."
+  },
+  {
+    "id": 48,
+    "question": "We need a more efficient, .......... way to manage customer accounts.",
+    "code": "",
+    "language": "",
+    "options": [
+      "criticized",
+      "economized",
+      "realized",
+      "computerized"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Computerized' means using computers to manage processes more efficiently."
+  },
+  {
+    "id": 49,
+    "question": "After months of training, she was excited to .......... her goal of completing the marathon.",
+    "code": "",
+    "language": "",
+    "options": [
+      "score",
+      "replace",
+      "achieve",
+      "repeat"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Achieve a goal' is the correct collocation meaning to successfully reach an objective."
+  },
+  {
+    "id": 50,
+    "question": "Please remain seated until the plane has .......... to a complete standstill.",
+    "code": "",
+    "language": "",
+    "options": [
+      "come",
+      "brought",
+      "gone",
+      "left"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Come to a standstill' is a fixed collocation meaning to stop completely."
+  },
+  {
+    "id": 51,
+    "question": "The new manager was hired to drive the company .......... into new markets.",
+    "code": "",
+    "language": "",
+    "options": [
+      "inward",
+      "downward",
+      "backward",
+      "forward"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Forward' means toward the future or progress, fitting the context of entering new markets."
+  },
+  {
+    "id": 52,
+    "question": "The manager's charisma helped him .......... power over his employees. He was really great.",
+    "code": "",
+    "language": "",
+    "options": [
+      "abuse",
+      "hold",
+      "misuse",
+      "reuse"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Hold power' is the correct collocation meaning to possess or maintain authority."
+  },
+  {
+    "id": 53,
+    "question": ".......... conclusion, we should move forward with this plan.",
+    "code": "",
+    "language": "",
+    "options": [
+      "In",
+      "On",
+      "At",
+      "For"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'In conclusion' is a fixed phrase used to introduce a final summary or decision."
+  },
+  {
+    "id": 54,
+    "question": "They are .......... preparations for their daughter's wedding.",
+    "code": "",
+    "language": "",
+    "options": [
+      "bringing",
+      "acting",
+      "making",
+      "doing"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Making preparations' is the correct collocation for getting ready for an event."
+  },
+  {
+    "id": 55,
+    "question": "Society shapes technology, not the other way ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "off",
+      "round",
+      "about",
+      "up"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'The other way round' is a fixed phrase meaning the opposite or reverse situation."
+  },
+  {
+    "id": 56,
+    "question": "The soil is rich .......... nutrients which help plants to grow.",
+    "code": "",
+    "language": "",
+    "options": [
+      "in",
+      "of",
+      "on",
+      "at"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Rich in' is the correct preposition collocation meaning containing a large amount of something."
+  },
+  {
+    "id": 57,
+    "question": "We must stay .......... the right track to complete the construction before the deadline.",
+    "code": "",
+    "language": "",
+    "options": [
+      "in",
+      "at",
+      "with",
+      "on"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Stay on the right track' is a fixed collocation meaning to continue doing things correctly."
+  },
+  {
+    "id": 58,
+    "question": "They have built a security system that uses .......... intelligence.",
+    "code": "",
+    "language": "",
+    "options": [
+      "industrial",
+      "facial",
+      "artificial",
+      "unnatural"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Artificial intelligence' (AI) refers to computer systems that simulate human intelligence."
+  },
+  {
+    "id": 59,
+    "question": "The potter has been studying his .......... for two decades.",
+    "code": "",
+    "language": "",
+    "options": [
+      "profession",
+      "operation",
+      "position",
+      "craft"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Craft' refers to a skilled activity or trade, fitting the context of pottery."
+  },
+  {
+    "id": 60,
+    "question": "Reading diverse texts helps to .......... your vocabulary and comprehension.",
+    "code": "",
+    "language": "",
+    "options": [
+      "reduce",
+      "remove",
+      "enhance",
+      "replace"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Enhance' means to improve or increase the quality of something."
+  },
+  {
+    "id": 61,
+    "question": "Egypt is .......... half its food from Western countries.",
+    "code": "",
+    "language": "",
+    "options": [
+      "importing",
+      "exporting",
+      "consuming",
+      "selling"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Importing' means bringing goods into a country from abroad."
+  },
+  {
+    "id": 62,
+    "question": "Japan is a major .......... nation with a strong manufacturing base.",
+    "code": "",
+    "language": "",
+    "options": [
+      "normal",
+      "artificial",
+      "natural",
+      "industrial"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Industrial nation' refers to a country with a highly developed manufacturing and production sector."
+  },
+  {
+    "id": 63,
+    "question": "Our company has made many .......... in lighting technology.",
+    "code": "",
+    "language": "",
+    "options": [
+      "activities",
+      "innovations",
+      "adoptions",
+      "alterations"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Innovations' means new ideas, methods, or products, fitting the context of technological advancement."
+  },
+  {
+    "id": 64,
+    "question": "Washing hands frequently helps .......... the spread of viruses.",
+    "code": "",
+    "language": "",
+    "options": [
+      "minimize",
+      "enhance",
+      "boost",
+      "develop"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Minimize' means to reduce something to the smallest possible amount."
+  },
+  {
+    "id": 65,
+    "question": "After Tamer was fired, the boss decided to look for a/an .......... to take his position.",
+    "code": "",
+    "language": "",
+    "options": [
+      "assignment",
+      "appointment",
+      "replacement",
+      "original"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Replacement' means a person who takes the place of another who has left."
+  },
+  {
+    "id": 66,
+    "question": "Scientists tried to connect the disease .......... a specific gene.",
+    "code": "",
+    "language": "",
+    "options": [
+      "about",
+      "for",
+      "with",
+      "on"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Connect with' is the correct preposition meaning to link or associate one thing with another."
+  },
+  {
+    "id": 67,
+    "question": "The printer needs to be connected .......... the computer via USB.",
+    "code": "",
+    "language": "",
+    "options": [
+      "within",
+      "of",
+      "for",
+      "to"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Connected to' is the correct preposition collocation for linking devices together."
+  },
+  {
+    "id": 68,
+    "question": "The initial research .......... the groundwork for the entire experiment.",
+    "code": "",
+    "language": "",
+    "options": [
+      "made",
+      "laid",
+      "did",
+      "paved"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Laid the groundwork' is a fixed collocation meaning to create the foundation or basis for something."
+  },{
+    "id": 69,
+    "question": "Living in the city offers excitement; .......... the other hand, it can be noisy and expensive.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Of",
+      "In",
+      "At",
+      "On"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'On the other hand' is a fixed phrase used to introduce a contrasting point."
+  },
+  {
+    "id": 70,
+    "question": "After years of tireless .........., the team finally completed the complex project.",
+    "code": "",
+    "language": "",
+    "options": [
+      "job",
+      "demand",
+      "unemployment",
+      "labour"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Labour' means hard work or effort, fitting the context of completing a difficult project."
+  },
+  {
+    "id": 71,
+    "question": "The taps have a .......... to control the mix of hot and cold water.",
+    "code": "",
+    "language": "",
+    "options": [
+      "liver",
+      "cover",
+      "lever",
+      "mover"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Lever' is a handle or bar used to control or adjust something, like a tap mixer."
+  },
+  {
+    "id": 72,
+    "question": "There were some .......... wires hanging out of the wall. You should be careful.",
+    "code": "",
+    "language": "",
+    "options": [
+      "loss",
+      "loose",
+      "cross",
+      "glass"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Loose' means not firmly fixed or attached, describing wires that are dangerously exposed."
+  },
+  {
+    "id": 73,
+    "question": "The ancient Egyptians built incredible .......... of engineering.",
+    "code": "",
+    "language": "",
+    "options": [
+      "marvels",
+      "motels",
+      "hotels",
+      "malls"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Marvels' means wonderful or extraordinary things, fitting the incredible achievements of ancient Egypt."
+  },
+  {
+    "id": 74,
+    "question": "Learning new skills helps to .......... your career potential.",
+    "code": "",
+    "language": "",
+    "options": [
+      "economize",
+      "minimize",
+      "civilize",
+      "maximize"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Maximize' means to increase something to the greatest possible extent."
+  },
+  {
+    "id": 75,
+    "question": "Babylon was considered one of the seven .......... of the ancient world.",
+    "code": "",
+    "language": "",
+    "options": [
+      "failures",
+      "wonders",
+      "flaws",
+      "defects"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Seven Wonders' is a historical reference to remarkable constructions of the ancient world."
+  },
+  {
+    "id": 76,
+    "question": "Before electricity, the .......... engine powered everything.",
+    "code": "",
+    "language": "",
+    "options": [
+      "vapour",
+      "steam",
+      "water",
+      "hybrid"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Steam engine' is the historical machine that powered industry before electricity."
+  },
+  {
+    "id": 77,
+    "question": "Security cameras have been .......... throughout the building. Now we are safe.",
+    "code": "",
+    "language": "",
+    "options": [
+      "constructed",
+      "disabled",
+      "developed",
+      "installed"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Installed' means to fix equipment in position and ready for use."
+  },
+  {
+    "id": 78,
+    "question": "Modern air .......... has made global travel common.",
+    "code": "",
+    "language": "",
+    "options": [
+      "connection",
+      "contact",
+      "transportation",
+      "attachment"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Air transportation' refers to travel by aircraft, which has made global travel accessible."
+  },
+  {
+    "id": 79,
+    "question": "I'm taking a course in .......... marketing to grow my business.",
+    "code": "",
+    "language": "",
+    "options": [
+      "digital",
+      "accidental",
+      "experimental",
+      "mental"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Digital marketing' refers to promoting products or services through online platforms."
+  },
+  {
+    "id": 80,
+    "question": "The teacher used clay to teach the children how to .......... different objects.",
+    "code": "",
+    "language": "",
+    "options": [
+      "share",
+      "do",
+      "participate",
+      "shape"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Shape' means to form or mold something into a particular form, fitting the clay activity."
+  },
+  {
+    "id": 81,
+    "question": "He adopted a scientific approach to problem-solving. The antonym of 'adopted' is ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "accepted",
+      "rejected",
+      "embraced",
+      "approved"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Rejected' is the antonym of 'adopted', meaning refused or dismissed."
+  },
+  {
+    "id": 82,
+    "question": "Modern appliances make housework easier. The synonym of 'appliances' is ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "shapes",
+      "styles",
+      "forms",
+      "devices"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Devices' is a synonym of 'appliances', both referring to machines or equipment."
+  },
+  {
+    "id": 83,
+    "question": "The firm used new software to increase efficiency. The antonym of 'efficiency' is ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "productivity",
+      "effectiveness",
+      "success",
+      "inefficiency"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Inefficiency' is the direct antonym of 'efficiency', meaning lack of effectiveness."
+  },
+  {
+    "id": 84,
+    "question": "I think a more sophisticated approach is needed to solve this problem. The antonym of 'sophisticated' is ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "simple",
+      "complicated",
+      "complex",
+      "advanced"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Simple' is the antonym of 'sophisticated', meaning basic or easy to understand."
+  },
+  {
+    "id": 85,
+    "question": "I had to troubleshoot my Wi-Fi for an hour. The antonym of 'troubleshoot' is ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "break",
+      "fix",
+      "solve",
+      "hinder"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Hinder' is the antonym of 'troubleshoot', meaning to obstruct or make solving a problem harder."
   }
 ]

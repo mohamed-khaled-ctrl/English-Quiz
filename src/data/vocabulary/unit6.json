@@ -1,92 +1,1343 @@
 [
   {
-    "id": 1,
-    "question": "The ......... examined the patient and diagnosed a common viral infection.",
+    "id": 86,
+    "question": ".......... is how good you feel in your body and how happy you are.",
     "code": "",
     "language": "",
-    "options": ["surgeon", "physician", "pharmacist"],
-    "correctAnswer": 1,
-    "explanation": "A physician is a medical doctor who examines patients and diagnoses illnesses."
-  },
-  {
-    "id": 2,
-    "question": "She needed ......... from the hospital after her surgery to ensure proper healing.",
-    "code": "",
-    "language": "",
-    "options": ["vacation", "recovery", "escape"],
-    "correctAnswer": 1,
-    "explanation": "Recovery is the period during which someone heals after surgery or illness."
-  },
-  {
-    "id": 3,
-    "question": "The doctor ......... antibiotics to treat the bacterial infection.",
-    "code": "",
-    "language": "",
-    "options": ["refused", "prescribed", "created"],
-    "correctAnswer": 1,
-    "explanation": "Prescribed means to recommend or order medication for a patient."
-  },
-  {
-    "id": 4,
-    "question": "Regular exercise and a healthy diet are ......... for preventing chronic diseases.",
-    "code": "",
-    "language": "",
-    "options": ["irrelevant", "essential", "optional"],
-    "correctAnswer": 1,
-    "explanation": "Essential means absolutely necessary or vital for achieving something, like disease prevention."
-  },
-  {
-    "id": 5,
-    "question": "The patient reported ......... symptoms including fever and persistent cough.",
-    "code": "",
-    "language": "",
-    "options": ["absent", "mild", "severe"],
+    "options": [
+      "Self-care",
+      "Stress",
+      "Well-being",
+      "Mental Health"
+    ],
     "correctAnswer": 2,
-    "explanation": "Severe means very serious or intense, describing dangerous symptoms."
+    "explanation": "'Well-being' refers to the overall state of being comfortable, healthy, and happy."
   },
   {
-    "id": 6,
-    "question": "The hospital's ......... team worked together to develop the best treatment plan.",
+    "id": 87,
+    "question": "It takes a long time to walk to the top of the hill but it's .......... the effort.",
     "code": "",
     "language": "",
-    "options": ["catering", "medical", "security"],
+    "options": [
+      "worse",
+      "worth",
+      "worst",
+      "worthy"
+    ],
     "correctAnswer": 1,
-    "explanation": "The medical team includes doctors, nurses, and other healthcare professionals."
+    "explanation": "'Worth the effort' is a fixed collocation meaning the result justifies the effort made."
   },
   {
-    "id": 7,
-    "question": "He suffered a serious ......... that required emergency surgery and hospitalization.",
+    "id": 88,
+    "question": "The electrician is .......... for work next weekend.",
     "code": "",
     "language": "",
-    "options": ["dream", "injury", "complaint"],
-    "correctAnswer": 1,
-    "explanation": "An injury is damage to the body that requires medical treatment."
+    "options": [
+      "available",
+      "sustainable",
+      "bearable",
+      "reasonable"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Available' means free or able to be used, fitting the context of scheduling a worker."
   },
   {
-    "id": 8,
-    "question": "The ......... of the medication should be taken exactly as written by the doctor.",
+    "id": 89,
+    "question": "The most recent major .......... was an explosion at an oil refinery.",
     "code": "",
     "language": "",
-    "options": ["color", "dosage", "brand"],
-    "correctAnswer": 1,
-    "explanation": "Dosage refers to the specific amount of medicine to be taken."
+    "options": [
+      "occasion",
+      "festival",
+      "organization",
+      "incident"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Incident' means an event, especially a serious or notable one, fitting an explosion."
   },
   {
-    "id": 9,
-    "question": "Mental health is equally important as physical health for overall ......... .",
+    "id": 90,
+    "question": "To get a .........., you have to make outstanding achievements.",
     "code": "",
     "language": "",
-    "options": ["strength", "appearance", "wellness"],
+    "options": [
+      "mission",
+      "permission",
+      "promotion",
+      "motion"
+    ],
     "correctAnswer": 2,
-    "explanation": "Wellness refers to the state of being in good health physically and mentally."
+    "explanation": "'Promotion' means advancement to a higher position, earned through outstanding achievements."
   },
   {
-    "id": 10,
-    "question": "The vaccine helped ......... people against serious diseases and complications.",
+    "id": 91,
+    "question": "My little sister is a/an .......... person. She enjoys the company of others.",
     "code": "",
     "language": "",
-    "options": ["expose", "protect", "harm"],
+    "options": [
+      "introvert",
+      "sociable",
+      "pessimistic",
+      "boring"
+    ],
     "correctAnswer": 1,
-    "explanation": "Protect means to keep safe from harm or disease, which is what vaccines do."
+    "explanation": "'Sociable' means enjoying the company of others and being friendly, which matches the description."
+  },
+  {
+    "id": 92,
+    "question": "He found it .......... to realize everyone had heard his rude comment.",
+    "code": "",
+    "language": "",
+    "options": [
+      "qualifying",
+      "clarifying",
+      "classifying",
+      "mortifying"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Mortifying' means causing extreme embarrassment, fitting the situation described."
+  },
+  {
+    "id": 93,
+    "question": "He prefers to .......... out with a small group of friends.",
+    "code": "",
+    "language": "",
+    "options": [
+      "waste",
+      "spend",
+      "hang",
+      "send"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Hang out' is a phrasal verb meaning to spend time relaxing with others."
+  },
+  {
+    "id": 94,
+    "question": "The two friends decided to .......... the town after finishing their exams.",
+    "code": "",
+    "language": "",
+    "options": [
+      "get",
+      "hit",
+      "rob",
+      "take"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Hit the town' is a fixed phrase meaning to go out and enjoy the entertainment the town offers."
+  },
+  {
+    "id": 95,
+    "question": "We usually cook at home on ..............",
+    "code": "",
+    "language": "",
+    "options": [
+      "daylight",
+      "weeknights",
+      "fortnight",
+      "tonight"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Weeknights' refers to the evenings of weekdays (Monday to Friday), a common time for home cooking."
+  },
+  {
+    "id": 96,
+    "question": "The flood was a natural .......... that displaced thousands of people in Pakistan.",
+    "code": "",
+    "language": "",
+    "options": [
+      "merit",
+      "benefit",
+      "advantage",
+      "disaster"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Disaster' refers to a sudden catastrophic event causing widespread destruction."
+  },
+  {
+    "id": 97,
+    "question": "A salt .......... was placed on every table in the restaurant.",
+    "code": "",
+    "language": "",
+    "options": [
+      "funnel",
+      "cup",
+      "shaker",
+      "tube"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Salt shaker' is a container with holes in the top used for sprinkling salt on food."
+  },
+  {
+    "id": 98,
+    "question": "His .......... caused him to spill coffee all over the desk.",
+    "code": "",
+    "language": "",
+    "options": [
+      "clumsiness",
+      "accuracy",
+      "carefulness",
+      "neatness"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Clumsiness' means lack of coordination or grace, which leads to spilling things."
+  },
+  {
+    "id": 99,
+    "question": "The company moved into a .......... new headquarters downtown.",
+    "code": "",
+    "language": "",
+    "options": [
+      "land",
+      "band",
+      "stand",
+      "brand"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Brand new' is a fixed collocation meaning completely new."
+  },
+  {
+    "id": 100,
+    "question": "He looked pale .......... a ghost after hearing the terrible news.",
+    "code": "",
+    "language": "",
+    "options": [
+      "unlike",
+      "like",
+      "as",
+      "similar"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Like a ghost' uses 'like' for comparison, describing someone who looks extremely pale."
+  },
+  {
+    "id": 101,
+    "question": "She promised to stand .......... my side no matter what.",
+    "code": "",
+    "language": "",
+    "options": [
+      "in",
+      "by",
+      "with",
+      "for"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Stand by' is a phrasal verb meaning to support someone in a difficult situation."
+  },{
+    "id": 102,
+    "question": "A true friend stays with you .......... thick and thin.",
+    "code": "",
+    "language": "",
+    "options": [
+      "through",
+      "on",
+      "at",
+      "about"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Through thick and thin' is a fixed idiom meaning through both good and bad times."
+  },
+  {
+    "id": 103,
+    "question": "She finds it hard to .......... in large groups.",
+    "code": "",
+    "language": "",
+    "options": [
+      "realize",
+      "prioritize",
+      "digitize",
+      "socialize"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Socialize' means to mix and interact with others, which can be hard for some people in large groups."
+  },
+  {
+    "id": 104,
+    "question": ".......... regulate many processes in the body, including growth and mood.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Neutrons",
+      "Protons",
+      "Hormones",
+      "Drones"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Hormones' are chemical substances in the body that regulate growth, mood, and other processes."
+  },
+  {
+    "id": 105,
+    "question": "These exercises are designed to .......... your muscles.",
+    "code": "",
+    "language": "",
+    "options": [
+      "weaken",
+      "strengthen",
+      "harm",
+      "remove"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Strengthen' means to make something stronger, which is the purpose of exercise."
+  },
+  {
+    "id": 106,
+    "question": "It is important to .......... a healthy work-life balance.",
+    "code": "",
+    "language": "",
+    "options": [
+      "maintain",
+      "resist",
+      "ignore",
+      "avoid"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Maintain' means to keep something in the same state, fitting 'maintain a healthy balance'."
+  },
+  {
+    "id": 107,
+    "question": "Tiredness, loss of appetite, and sleeping problems are all symptoms of ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "composition",
+      "procession",
+      "admission",
+      "depression"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Depression' is a mental health condition whose symptoms include tiredness, appetite loss, and sleep problems."
+  },
+  {
+    "id": 108,
+    "question": "His .......... before public speaking was obvious in his trembling hands.",
+    "code": "",
+    "language": "",
+    "options": [
+      "confidence",
+      "assurance",
+      "anxiety",
+      "variety"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Anxiety' means intense worry or nervousness, which causes physical symptoms like trembling."
+  },
+  {
+    "id": 109,
+    "question": "He apologized .......... without admitting fault.",
+    "code": "",
+    "language": "",
+    "options": [
+      "honestly",
+      "superficially",
+      "truthfully",
+      "faithfully"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Superficially' means appearing on the surface without genuine depth, fitting an insincere apology."
+  },
+  {
+    "id": 110,
+    "question": "Social .......... plays a vital role in developing communication skills.",
+    "code": "",
+    "language": "",
+    "options": [
+      "interaction",
+      "action",
+      "reaction",
+      "infection"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Social interaction' refers to communication and engagement between people."
+  },
+  {
+    "id": 111,
+    "question": "They reached a .......... after hours of negotiation.",
+    "code": "",
+    "language": "",
+    "options": [
+      "promise",
+      "disagreement",
+      "conflict",
+      "compromise"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Compromise' means an agreement reached by both sides making concessions after negotiation."
+  },
+  {
+    "id": 112,
+    "question": "The train was so .......... that passengers could hardly move.",
+    "code": "",
+    "language": "",
+    "options": [
+      "picked",
+      "checked",
+      "packed",
+      "crashed"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Packed' means extremely crowded, fitting a train where passengers could hardly move."
+  },
+  {
+    "id": 113,
+    "question": "Unemployment can have a/an .......... effect on individuals.",
+    "code": "",
+    "language": "",
+    "options": [
+      "productive",
+      "destructive",
+      "protective",
+      "active"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Destructive' means causing serious harm or damage, fitting the negative impact of unemployment."
+  },
+  {
+    "id": 114,
+    "question": "The amount of homework this week feels .......... to the students. It's too much.",
+    "code": "",
+    "language": "",
+    "options": [
+      "overwhelming",
+      "curious",
+      "slight",
+      "tiny"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Overwhelming' means too much to deal with, fitting the feeling of having excessive homework."
+  },
+  {
+    "id": 115,
+    "question": "Movies are a popular form of ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "promise",
+      "entertainment",
+      "assignment",
+      "imprisonment"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Entertainment' refers to activities that provide enjoyment, like watching movies."
+  },
+  {
+    "id": 116,
+    "question": "Be careful not to bump .......... anyone in the crowded hallway.",
+    "code": "",
+    "language": "",
+    "options": [
+      "into",
+      "to",
+      "of",
+      "from"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Bump into' is the correct phrasal verb meaning to accidentally collide with someone."
+  },
+  {
+    "id": 117,
+    "question": "The gentle .......... made the hot afternoon more bearable.",
+    "code": "",
+    "language": "",
+    "options": [
+      "drought",
+      "heat",
+      "blizzard",
+      "breeze"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Breeze' is a gentle wind that provides cooling relief on a hot day."
+  },
+  {
+    "id": 118,
+    "question": "He looked .......... when everyone laughed at his clumsiness.",
+    "code": "",
+    "language": "",
+    "options": [
+      "embarrass",
+      "embarrassing",
+      "embarrassed",
+      "embarrassment"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Embarrassed' is the adjective describing how someone feels when they are ashamed or self-conscious."
+  },
+  {
+    "id": 119,
+    "question": "It was an .......... moment at the supermarket when she discovered she had forgotten to bring any money.",
+    "code": "",
+    "language": "",
+    "options": [
+      "embarrass",
+      "embarrassing",
+      "embarrassed",
+      "embarrassment"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Embarrassing' is used to describe a situation or thing that causes embarrassment."
+  },
+  {
+    "id": 120,
+    "question": "He leads a .......... life filled with travel and events.",
+    "code": "",
+    "language": "",
+    "options": [
+      "glamorous",
+      "gloomy",
+      "desperate",
+      "miserable"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Glamorous' means attractively exciting and connected with wealth and success."
+  },
+  {
+    "id": 121,
+    "question": "A/An .......... environment in schools boosts students' confidence.",
+    "code": "",
+    "language": "",
+    "options": [
+      "inactive",
+      "inattentive",
+      "insensitive",
+      "supportive"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Supportive' means providing encouragement and help, which boosts students' confidence."
+  },
+  {
+    "id": 122,
+    "question": "The noise continued .......... the night. It was really annoying.",
+    "code": "",
+    "language": "",
+    "options": [
+      "about",
+      "from",
+      "throughout",
+      "though"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Throughout' means during the whole of a period of time, fitting noise continuing all night."
+  },
+  {
+    "id": 123,
+    "question": "The pain was really .......... without medication.",
+    "code": "",
+    "language": "",
+    "options": [
+      "unable",
+      "unbearable",
+      "disabled",
+      "unavailable"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Unbearable' means too painful or difficult to endure."
+  },
+  {
+    "id": 124,
+    "question": "She was .......... by the sad, unexpected news.",
+    "code": "",
+    "language": "",
+    "options": [
+      "upset",
+      "overjoyed",
+      "delighted",
+      "thrilled"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Upset' means emotionally disturbed or distressed, fitting a reaction to sad news."
+  },
+  {
+    "id": 125,
+    "question": "The company introduced .......... hours to improve employees' well-being.",
+    "code": "",
+    "language": "",
+    "options": [
+      "mixing",
+      "unsuitable",
+      "unfit",
+      "flexible"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Flexible hours' means adjustable work schedules, which improve work-life balance and well-being."
+  },
+  {
+    "id": 126,
+    "question": "His great kindness goes .......... words. Everyone admired him.",
+    "code": "",
+    "language": "",
+    "options": [
+      "about",
+      "beneath",
+      "beyond",
+      "over"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Goes beyond words' is a fixed phrase meaning something is too great to be expressed in words."
+  },
+  {
+    "id": 127,
+    "question": "He enjoys .......... socially with people from different backgrounds.",
+    "code": "",
+    "language": "",
+    "options": [
+      "distancing",
+      "mixing",
+      "separating",
+      "avoiding"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Mixing socially' means interacting and socializing with people from various backgrounds."
+  },
+  {
+    "id": 128,
+    "question": "The resort offers many outdoor activities to .......... during the day.",
+    "code": "",
+    "language": "",
+    "options": [
+      "make",
+      "act",
+      "do",
+      "bring"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Do activities' is the correct collocation for participating in leisure or outdoor activities."
+  },
+  {
+    "id": 129,
+    "question": "I need to catch up .......... the school assignments I missed.",
+    "code": "",
+    "language": "",
+    "options": [
+      "in",
+      "for",
+      "from",
+      "on"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Catch up on' is the correct phrasal verb meaning to do something you missed earlier."
+  },
+  {
+    "id": 130,
+    "question": "Final exams are a major source of .......... for most students.",
+    "code": "",
+    "language": "",
+    "options": [
+      "pleasure",
+      "delight",
+      "stress",
+      "relaxation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Stress' is the feeling of pressure or worry, commonly caused by final exams."
+  },
+  {
+    "id": 131,
+    "question": "A good teacher shows .......... toward struggling students.",
+    "code": "",
+    "language": "",
+    "options": [
+      "avoidance",
+      "empathy",
+      "negligence",
+      "cruelty"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Empathy' means understanding and sharing the feelings of others, an important quality in teachers."
+  },
+  {
+    "id": 132,
+    "question": "His apology seemed .......... and insincere, so she didn't accept it.",
+    "code": "",
+    "language": "",
+    "options": [
+      "superficial",
+      "special",
+      "real",
+      "truthful"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Superficial' means lacking depth or genuineness, fitting an insincere apology."
+  },
+  {
+    "id": 133,
+    "question": "A family .......... was held to celebrate the father's promotion.",
+    "code": "",
+    "language": "",
+    "options": [
+      "connection",
+      "unity",
+      "harmony",
+      "gathering"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Gathering' means a group of people meeting together, fitting a family celebration event."
+  },
+  {
+    "id": 134,
+    "question": "He received strong .......... from his family and friends, which encouraged him to succeed.",
+    "code": "",
+    "language": "",
+    "options": [
+      "support",
+      "objection",
+      "rejection",
+      "opposition"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Support' means encouragement and help given to someone, which motivates success."
+  },
+  {
+    "id": 135,
+    "question": "Regular exercise and proper sleep help strengthen the immune ..............",
+    "code": "",
+    "language": "",
+    "options": [
+      "part",
+      "portion",
+      "device",
+      "system"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Immune system' is the body's defense mechanism against disease and infection."
+  },{
+    "id": 136,
+    "question": "The sudden .......... of dark clouds signaled an approaching storm.",
+    "code": "",
+    "language": "",
+    "options": [
+      "disappearance",
+      "hiding",
+      "appearance",
+      "cancelling"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Appearance' means the act of becoming visible, fitting dark clouds suddenly appearing."
+  },
+  {
+    "id": 137,
+    "question": "The café had a warm, relaxed .......... that encouraged conversation.",
+    "code": "",
+    "language": "",
+    "options": [
+      "reference",
+      "atmosphere",
+      "interference",
+      "attachment"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Atmosphere' refers to the mood or feeling of a place, fitting a warm relaxed café."
+  },
+  {
+    "id": 138,
+    "question": "Many people .......... their savings in property to secure their future.",
+    "code": "",
+    "language": "",
+    "options": [
+      "invest",
+      "send",
+      "waste",
+      "release"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Invest' means to put money into something to gain a future benefit or profit."
+  },
+  {
+    "id": 139,
+    "question": "She felt .......... explaining the misunderstanding to her colleagues.",
+    "code": "",
+    "language": "",
+    "options": [
+      "awarded",
+      "ordered",
+      "rewarded",
+      "awkward"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Awkward' means feeling uncomfortable or embarrassed in a social situation."
+  },
+  {
+    "id": 140,
+    "question": "Childhood experiences often have a .......... impact on personality.",
+    "code": "",
+    "language": "",
+    "options": [
+      "messing",
+      "missing",
+      "lasting",
+      "listing"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Lasting' means continuing for a long time, fitting the long-term impact of childhood experiences."
+  },
+  {
+    "id": 141,
+    "question": "A balanced diet is .......... to both physical and mental health.",
+    "code": "",
+    "language": "",
+    "options": [
+      "unnecessary",
+      "beneficial",
+      "unwanted",
+      "unsuitable"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Beneficial' means having a good or positive effect, fitting the value of a balanced diet."
+  },
+  {
+    "id": 142,
+    "question": "The children are so .......... and full of energy.",
+    "code": "",
+    "language": "",
+    "options": [
+      "lively",
+      "ugly",
+      "likely",
+      "probably"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Lively' means full of life and energy, which matches being energetic."
+  },
+  {
+    "id": 143,
+    "question": "The new Grand Egyptian Museum will .......... tourism in Egypt.",
+    "code": "",
+    "language": "",
+    "options": [
+      "destroy",
+      "damage",
+      "hurt",
+      "boost"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Boost' means to increase or improve something, fitting the positive effect of the museum on tourism."
+  },
+  {
+    "id": 144,
+    "question": "The product comes with a one-year ..............",
+    "code": "",
+    "language": "",
+    "options": [
+      "evidence",
+      "test",
+      "guarantee",
+      "examination"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Guarantee' is a promise by a manufacturer to repair or replace a product within a specified time."
+  },
+  {
+    "id": 145,
+    "question": "She .......... the customer's complaint professionally.",
+    "code": "",
+    "language": "",
+    "options": [
+      "dealt",
+      "handled",
+      "operated",
+      "related"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Handled' means dealt with a situation in a particular way, fitting managing a customer complaint."
+  },
+  {
+    "id": 146,
+    "question": "She remained .......... by his explanation. He didn't know what else to do.",
+    "code": "",
+    "language": "",
+    "options": [
+      "unconvinced",
+      "persuaded",
+      "convinced",
+      "understood"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Unconvinced' means not persuaded or satisfied by an argument or explanation."
+  },
+  {
+    "id": 147,
+    "question": "She found it hard to .......... friends at her new school.",
+    "code": "",
+    "language": "",
+    "options": [
+      "establish",
+      "construct",
+      "build",
+      "make"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Make friends' is the correct collocation meaning to form new friendships."
+  },
+  {
+    "id": 148,
+    "question": "They finally met face .......... face after months of online communication.",
+    "code": "",
+    "language": "",
+    "options": [
+      "to",
+      "for",
+      "with",
+      "on"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Face to face' is a fixed expression meaning meeting in person."
+  },
+  {
+    "id": 149,
+    "question": "The baby finally .......... asleep after hours of crying.",
+    "code": "",
+    "language": "",
+    "options": [
+      "did",
+      "made",
+      "acted",
+      "fell"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Fell asleep' is the correct collocation meaning to transition from being awake to sleeping."
+  },
+  {
+    "id": 150,
+    "question": "The suspect was .......... due to a lack of sufficient evidence.",
+    "code": "",
+    "language": "",
+    "options": [
+      "imprisoned",
+      "released",
+      "executed",
+      "hanged"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Released' means set free, which happens when there is insufficient evidence to hold someone."
+  },
+  {
+    "id": 151,
+    "question": "The water level has risen .......... following the very heavy rains.",
+    "code": "",
+    "language": "",
+    "options": [
+      "significantly",
+      "lightly",
+      "slightly",
+      "hardly"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Significantly' means by a large or important amount, fitting the rise after very heavy rains."
+  },
+  {
+    "id": 152,
+    "question": "He found the movie .......... and predictable, so he left the cinema before the end.",
+    "code": "",
+    "language": "",
+    "options": [
+      "fantastic",
+      "terrific",
+      "dull",
+      "exciting"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Dull' means boring and uninteresting, which would cause someone to leave before the end."
+  },
+  {
+    "id": 153,
+    "question": "Water .......... onto the floor as the child jumped into the pool.",
+    "code": "",
+    "language": "",
+    "options": [
+      "flashed",
+      "splashed",
+      "smashed",
+      "crashed"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Splashed' means water scattered in drops when something hits it, fitting jumping into a pool."
+  },
+  {
+    "id": 154,
+    "question": "He gave a/an .......... answer despite the difficult question.",
+    "code": "",
+    "language": "",
+    "options": [
+      "shaky",
+      "confident",
+      "hesitant",
+      "illogical"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Confident' means showing assurance and self-belief, contrasting with the difficulty of the question."
+  },
+  {
+    "id": 155,
+    "question": "There has been a sharp .......... in temperature lately. We need heavy clothes.",
+    "code": "",
+    "language": "",
+    "options": [
+      "decline",
+      "rise",
+      "increase",
+      "height"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Decline' means a decrease or drop, and needing heavy clothes suggests a sharp drop in temperature."
+  },
+  {
+    "id": 156,
+    "question": "He accidentally knocked .......... the glass, spilling water all over the table.",
+    "code": "",
+    "language": "",
+    "options": [
+      "on",
+      "at",
+      "in",
+      "over"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Knocked over' is a phrasal verb meaning to cause something to fall by hitting it."
+  },
+  {
+    "id": 157,
+    "question": "Long working hours can seriously affect .......... health.",
+    "code": "",
+    "language": "",
+    "options": [
+      "mental",
+      "dental",
+      "annual",
+      "local"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Mental health' refers to psychological well-being, which is seriously affected by overwork."
+  },
+  {
+    "id": 158,
+    "question": "Miss Mai is known as a/an .......... teacher who truly listens to her students.",
+    "code": "",
+    "language": "",
+    "options": [
+      "carless",
+      "unkind",
+      "caring",
+      "ruthless"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Caring' means showing kindness and concern for others, fitting a teacher who listens to students."
+  },
+  {
+    "id": 159,
+    "question": "He .......... an effort to arrive on time, but the traffic was too heavy.",
+    "code": "",
+    "language": "",
+    "options": [
+      "did",
+      "made",
+      "spent",
+      "invented"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Made an effort' is the correct collocation meaning to try hard to do something."
+  },
+  {
+    "id": 160,
+    "question": "This region is characterized .......... mild winters and hot summers.",
+    "code": "",
+    "language": "",
+    "options": [
+      "by",
+      "from",
+      "in",
+      "of"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Characterized by' is the correct preposition collocation meaning defined or distinguished by certain features."
+  },
+  {
+    "id": 161,
+    "question": "You have the .......... to stay or go. It's up to you.",
+    "code": "",
+    "language": "",
+    "options": [
+      "action",
+      "option",
+      "decision",
+      "intention"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Option' means a choice available to someone, fitting the context of choosing to stay or go."
+  },
+  {
+    "id": 162,
+    "question": "We gathered to .......... my younger brother's promotion.",
+    "code": "",
+    "language": "",
+    "options": [
+      "find",
+      "know",
+      "understand",
+      "celebrate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Celebrate' means to mark a special occasion with festivities, fitting a promotion gathering."
+  },
+  {
+    "id": 163,
+    "question": "Everyone congratulated Sarah .......... her promotion.",
+    "code": "",
+    "language": "",
+    "options": [
+      "in",
+      "at",
+      "on",
+      "over"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Congratulate someone on' is the correct preposition collocation for praising an achievement."
+  },
+  {
+    "id": 164,
+    "question": "It's wise to .......... plans before starting a big project.",
+    "code": "",
+    "language": "",
+    "options": [
+      "do",
+      "see",
+      "make",
+      "exist"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Make plans' is the correct collocation meaning to prepare or organize for the future."
+  },
+  {
+    "id": 165,
+    "question": "The unexpected .......... of the experiment surprised the researchers.",
+    "code": "",
+    "language": "",
+    "options": [
+      "step",
+      "number",
+      "outcome",
+      "outbreak"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Outcome' means the result or consequence of an experiment or action."
+  },
+  {
+    "id": 166,
+    "question": "He greeted the guests with a .......... smile. He's so kind.",
+    "code": "",
+    "language": "",
+    "options": [
+      "gloomy",
+      "sad",
+      "depressing",
+      "cheerful"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Cheerful' means noticeably happy and optimistic, fitting a kind person greeting guests warmly."
+  },
+  {
+    "id": 167,
+    "question": "She knows how to deal .......... difficult situations calmly.",
+    "code": "",
+    "language": "",
+    "options": [
+      "with",
+      "in",
+      "at",
+      "for"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Deal with' is the correct phrasal verb meaning to handle or manage a situation."
+  },
+  {
+    "id": 168,
+    "question": "Neurotransmitters act as chemical .......... between nerve cells in the brain.",
+    "code": "",
+    "language": "",
+    "options": [
+      "signs",
+      "marks",
+      "remarks",
+      "messengers"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Messengers' refers to carriers of information, which is exactly the function of neurotransmitters."
+  },
+  {
+    "id": 169,
+    "question": "She felt grateful .......... the opportunity she was given.",
+    "code": "",
+    "language": "",
+    "options": [
+      "for",
+      "to",
+      "at",
+      "with"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Grateful for' is the correct preposition collocation expressing thankfulness for something."
+  },
+  {
+    "id": 170,
+    "question": "Technology helps families stay .......... across distances.",
+    "code": "",
+    "language": "",
+    "options": [
+      "communicated",
+      "separated",
+      "connected",
+      "joined"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Stay connected' means to maintain communication and relationships, which technology enables."
+  },
+  {
+    "id": 171,
+    "question": "Teachers should focus on the .......... of learning, not quantity.",
+    "code": "",
+    "language": "",
+    "options": [
+      "authority",
+      "complexity",
+      "quality",
+      "inequality"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Quality' refers to the standard or excellence of something, contrasting with quantity."
+  },{
+    "id": 172,
+    "question": "When he went abroad, he stayed .......... touch with his former colleagues.",
+    "code": "",
+    "language": "",
+    "options": [
+      "at",
+      "for",
+      "on",
+      "in"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Stay in touch' is a fixed collocation meaning to maintain communication with someone."
+  },
+  {
+    "id": 173,
+    "question": "Regular exercise can .......... stress levels and enhance physical fitness.",
+    "code": "",
+    "language": "",
+    "options": [
+      "boost",
+      "increase",
+      "release",
+      "reduce"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Reduce stress levels' is the correct collocation meaning to lower the amount of stress."
+  },
+  {
+    "id": 174,
+    "question": "Carbon dioxide is .......... to people's health.",
+    "code": "",
+    "language": "",
+    "options": [
+      "useful",
+      "beneficial",
+      "artificial",
+      "harmful"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Harmful' means causing damage or injury, which carbon dioxide is when in excess."
+  },
+  {
+    "id": 175,
+    "question": "This diet certainly provides long-term health .......... You should try it.",
+    "code": "",
+    "language": "",
+    "options": [
+      "downsides",
+      "demerits",
+      "benefits",
+      "disadvantages"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Benefits' means positive effects or advantages, fitting the recommendation to try the diet."
+  },
+  {
+    "id": 176,
+    "question": "Many people feel deeply connected .......... their hometown.",
+    "code": "",
+    "language": "",
+    "options": [
+      "to",
+      "for",
+      "of",
+      "about"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Connected to' is the correct preposition collocation meaning having a bond or link with something."
+  },
+  {
+    "id": 177,
+    "question": "I like this man. He avoids discussing personal matters .......... public.",
+    "code": "",
+    "language": "",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "for"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'In public' is the correct fixed phrase meaning in a place or situation where others can see or hear."
+  },
+  {
+    "id": 178,
+    "question": "There is widespread unease .......... the new policy. Many people object to it.",
+    "code": "",
+    "language": "",
+    "options": [
+      "on",
+      "about",
+      "for",
+      "in"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Unease about' is the correct preposition collocation meaning worry or anxiety regarding something."
+  },
+  {
+    "id": 179,
+    "question": "Buying that house turned out to be a financial \"disaster\". The synonym of \"disaster\" is ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "catastrophe",
+      "triumph",
+      "success",
+      "victory"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Catastrophe' is a synonym of 'disaster', both meaning a sudden event causing great damage or suffering."
+  },
+  {
+    "id": 180,
+    "question": "The teacher encouraged \"interaction\" between students from different cultures. The antonym of \"interaction\" is ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "isolation",
+      "connection",
+      "socialization",
+      "communication"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Isolation' is the antonym of 'interaction', meaning the state of being separated from others."
+  },
+  {
+    "id": 181,
+    "question": "When my dad started singing loudly in the restaurant, it was completely \"mortifying\". The synonym of \"mortifying\" is ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "pleasing",
+      "amazing",
+      "embarrassing",
+      "delightful"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Embarrassing' is a synonym of 'mortifying', both meaning causing a feeling of shame or humiliation."
   }
 ]

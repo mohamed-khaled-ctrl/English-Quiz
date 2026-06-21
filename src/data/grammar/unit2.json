@@ -1,92 +1,1120 @@
 [
   {
     "id": 1,
-    "question": "When I ......... home, the phone ......... ringing.",
+    "question": "Adham .......... his father watched the match with his friends.",
     "code": "",
     "language": "",
-    "options": ["arrived / started", "arrived / was ringing", "was arriving / started", "was arriving / was ringing"],
-    "correctAnswer": 1,
-    "explanation": "Past Simple for the main action (arrived) and Past Continuous for the background action (was already happening)."
+    "options": [
+      "said",
+      "promised",
+      "asked",
+      "told"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Said' is used here without an object. 'Said' + that-clause is correct for reported statements."
   },
   {
     "id": 2,
-    "question": "They ......... dinner when the guests ......... at the door.",
+    "question": "I .......... him what I was planning to do the following day.",
     "code": "",
     "language": "",
-    "options": ["prepared / knocked", "were preparing / knocked", "prepared / were knocking", "were preparing / were knocking"],
-    "correctAnswer": 1,
-    "explanation": "Past Continuous for the interrupted action (were preparing) and Past Simple for the interrupting event (knocked)."
+    "options": [
+      "said",
+      "wondered",
+      "told",
+      "asked"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Told' requires an object (him). 'Tell someone something' is the correct structure."
   },
   {
     "id": 3,
-    "question": "It ......... heavily all day yesterday. When I ......... out, it still ......... .",
+    "question": "Tony .......... if he had had more free time, he would have joined a club.",
     "code": "",
     "language": "",
-    "options": ["rained / went / rained", "was raining / went / was raining", "rained / was going / was raining", "was raining / was going / rained"],
+    "options": [
+      "asked",
+      "said",
+      "wondered",
+      "advised"
+    ],
     "correctAnswer": 1,
-    "explanation": "Past Continuous for the continuous action throughout the day and when you went out."
+    "explanation": "'Said' is used with a that-clause or conditional clause without requiring an object."
   },
   {
     "id": 4,
-    "question": "While the children ......... in the garden, their parents ......... inside.",
+    "question": "Ahmed .......... not to arrive late.",
     "code": "",
     "language": "",
-    "options": ["played / were working", "were playing / worked", "were playing / were working", "played / worked"],
-    "correctAnswer": 2,
-    "explanation": "Both actions were happening simultaneously, so use Past Continuous for both."
+    "options": [
+      "advised",
+      "told",
+      "said",
+      "was told"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Was told' (passive) fits here as no subject is doing the advising explicitly. 'Was told not to' is a natural reported command."
   },
   {
     "id": 5,
-    "question": "I ......... TV when she ......... home with the news.",
+    "question": "Wael .......... me that he was going to have his teeth checked.",
     "code": "",
     "language": "",
-    "options": ["watched / came", "was watching / came", "watched / was coming", "was watching / was coming"],
-    "correctAnswer": 1,
-    "explanation": "Past Continuous for the activity in progress (watching TV) and Past Simple for the interruption (came)."
+    "options": [
+      "asked",
+      "announced",
+      "said",
+      "told"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Told' + object + that-clause is the correct structure for reported statements."
   },
   {
     "id": 6,
-    "question": "The accident ......... at 5 PM. It ......... because the driver ......... attention.",
+    "question": "The teacher .......... us that today's lesson is about morals.",
     "code": "",
     "language": "",
-    "options": ["happened / occurred / was not paying", "was happening / happened / was not paying", "happened / was occurring / was not paying", "was happening / was occurring / did not pay"],
-    "correctAnswer": 0,
-    "explanation": "Past Simple for the events (happened, occurred) and Past Continuous for the ongoing state (was not paying)."
+    "options": [
+      "says",
+      "said",
+      "tells",
+      "told"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Told' + object + that-clause. Since it's past context, 'told' is correct."
   },
   {
     "id": 7,
-    "question": "We ......... for three hours when we finally ......... somewhere to rest.",
+    "question": "Our teacher says that he .......... ready to help all the pupils.",
     "code": "",
     "language": "",
-    "options": ["were walking / found", "walked / found", "were walking / were finding", "walked / were finding"],
-    "correctAnswer": 0,
-    "explanation": "Past Continuous for the long activity (walking for three hours) and Past Simple for the point in time (found)."
+    "options": [
+      "would be",
+      "is",
+      "had been",
+      "was"
+    ],
+    "correctAnswer": 1,
+    "explanation": "When the reporting verb is present tense ('says'), no backshift is needed, so 'is' remains."
   },
   {
     "id": 8,
-    "question": "Yesterday at 3 PM, I ......... in a meeting. What ......... you ......... at that time?",
+    "question": "Ali told me that all his close friends .......... next semester.",
     "code": "",
     "language": "",
-    "options": ["was / were / doing", "was / did / do", "was / were / were doing", "was sitting / were / doing"],
-    "correctAnswer": 0,
-    "explanation": "Use Past Continuous to describe what someone was doing at a specific time in the past."
+    "options": [
+      "will travel",
+      "had travelled",
+      "would travel",
+      "were travelling"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Will' backshifts to 'would' in reported speech when the reporting verb is past tense."
   },
   {
     "id": 9,
-    "question": "The old man ......... on the bench when the young man ......... past him.",
+    "question": "My friend suggested .......... part in the game.",
     "code": "",
     "language": "",
-    "options": ["sat / ran", "was sitting / ran", "was sitting / was running", "sat / was running"],
-    "correctAnswer": 1,
-    "explanation": "Past Continuous for the state of sitting and Past Simple for the action of running past."
+    "options": [
+      "to take",
+      "take",
+      "to taking",
+      "taking"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Suggest' is followed by a gerund (verb+ing) when no object is present."
   },
   {
     "id": 10,
-    "question": "As I ......... the door, I ......... a familiar voice calling my name.",
+    "question": "My friend suggested that .......... part in the game.",
     "code": "",
     "language": "",
-    "options": ["was opening / heard", "opened / was hearing", "was opening / was hearing", "opened / heard"],
+    "options": [
+      "to take",
+      "we take",
+      "to taking",
+      "taking"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Suggest that + subject + bare infinitive (subjunctive)' is the correct structure."
+  },
+  {
+    "id": 11,
+    "question": "My friend suggested we .......... part in the game.",
+    "code": "",
+    "language": "",
+    "options": [
+      "to take",
+      "should take",
+      "to taking",
+      "taking"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Suggest + subject + should + bare infinitive' is a correct reported speech structure."
+  },
+  {
+    "id": 12,
+    "question": "My friend suggested .......... part in the game as it might be risky.",
+    "code": "",
+    "language": "",
+    "options": [
+      "not taking",
+      "take",
+      "to taking",
+      "taking"
+    ],
     "correctAnswer": 0,
-    "explanation": "Past Continuous for the ongoing action (opening the door) and Past Simple for the moment of discovery (heard)."
+    "explanation": "Negative suggestion uses 'suggest + not + gerund'."
+  },
+  {
+    "id": 13,
+    "question": "My friend suggested that he .......... part in the game.",
+    "code": "",
+    "language": "",
+    "options": [
+      "to take",
+      "take",
+      "to taking",
+      "taking"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Suggest that + subject + bare infinitive (subjunctive)' is the correct structure."
+  },
+  {
+    "id": 14,
+    "question": "He said just now that he .......... a new car next month as planned.",
+    "code": "",
+    "language": "",
+    "options": [
+      "would buy",
+      "will buy",
+      "is going to buy",
+      "buys"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Just now' and 'next month' indicate the statement is still current/valid, so no backshift is needed."
+  },
+  {
+    "id": 15,
+    "question": "Doaa said a moment ago that she .......... at ten o'clock every night.",
+    "code": "",
+    "language": "",
+    "options": [
+      "is sleeping",
+      "sleeps",
+      "was sleeping",
+      "had slept"
+    ],
+    "correctAnswer": 1,
+    "explanation": "General truths and habits don't backshift. 'Sleeps' remains as it describes a regular habit."
+  },
+  {
+    "id": 16,
+    "question": "He said that the ocean .......... deeper than the sea.",
+    "code": "",
+    "language": "",
+    "options": [
+      "was",
+      "will be",
+      "is",
+      "would be"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Scientific/general facts don't backshift in reported speech. 'Is' stays as 'is'."
+  },
+  {
+    "id": 17,
+    "question": "My uncle explained that many people in India .......... English.",
+    "code": "",
+    "language": "",
+    "options": [
+      "speak",
+      "will speak",
+      "speaks",
+      "are speaking"
+    ],
+    "correctAnswer": 0,
+    "explanation": "General facts don't require backshift. 'Speak' is correct as a general truth."
+  },
+  {
+    "id": 18,
+    "question": "Our science teacher told us that water .......... at 100°C.",
+    "code": "",
+    "language": "",
+    "options": [
+      "boiled",
+      "have boiled",
+      "boils",
+      "had boiled"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Scientific facts don't backshift in reported speech. 'Boils' remains unchanged."
+  },
+  {
+    "id": 19,
+    "question": "She tells us that she .......... away for a few days. I expect she will be back on Friday.",
+    "code": "",
+    "language": "",
+    "options": [
+      "would be",
+      "will be",
+      "has been",
+      "was going to be"
+    ],
+    "correctAnswer": 1,
+    "explanation": "When the reporting verb is present tense ('tells'), no backshift is needed, so 'will be' stays."
+  },
+  {
+    "id": 20,
+    "question": "Sherif tells me that he .......... to work because he is ill. He is in bed now.",
+    "code": "",
+    "language": "",
+    "options": [
+      "isn't going to go",
+      "wasn't going to go",
+      "is going to go",
+      "hadn't gone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Present tense reporting verb ('tells') means no backshift. 'Isn't going to go' is correct."
+  },
+  {
+    "id": 21,
+    "question": "She said her favourite hobby .......... reading.",
+    "code": "",
+    "language": "",
+    "options": [
+      "has been",
+      "is",
+      "had",
+      "will be"
+    ],
+    "correctAnswer": 1,
+    "explanation": "When referring to a still-true fact or habit, backshift is optional. 'Is' is acceptable here."
+  },
+  {
+    "id": 22,
+    "question": "The criminal .......... that he killed his neighbour deliberately.",
+    "code": "",
+    "language": "",
+    "options": [
+      "promised",
+      "suggested",
+      "threatened",
+      "admitted"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Admitted' means to confess to doing something wrong. It fits the context of a criminal acknowledging guilt."
+  },
+  {
+    "id": 23,
+    "question": "I .......... that Ahmed go by his car.",
+    "code": "",
+    "language": "",
+    "options": [
+      "promised",
+      "said",
+      "suggested",
+      "told"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Suggested that + subject + bare infinitive' is the correct structure for suggestions."
+  },
+  {
+    "id": 24,
+    "question": "Omnia .......... that she had a headache.",
+    "code": "",
+    "language": "",
+    "options": [
+      "complained",
+      "told",
+      "asked",
+      "warned"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Complained' fits when someone expresses dissatisfaction or a physical ailment like a headache."
+  },
+  {
+    "id": 25,
+    "question": "Our parents .......... us not to eat food after its expiry date.",
+    "code": "",
+    "language": "",
+    "options": [
+      "said",
+      "warned",
+      "were told",
+      "explained"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Warned + object + not to' is used when cautioning someone against something potentially harmful."
+  },
+  {
+    "id": 26,
+    "question": "Ahmed finally .......... copying the homework from the Internet.",
+    "code": "",
+    "language": "",
+    "options": [
+      "admitted",
+      "denied",
+      "told",
+      "refused"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Admitted + gerund' means to confess to doing something. Ahmed confessed to copying."
+  },
+  {
+    "id": 27,
+    "question": "Doaa .......... to break up with him if Jack didn't stop smoking.",
+    "code": "",
+    "language": "",
+    "options": [
+      "said",
+      "warned",
+      "told",
+      "threatened"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Threatened + to infinitive' means to warn of harmful consequences if conditions aren't met."
+  },
+  {
+    "id": 28,
+    "question": "The general manager .......... that he was going to give us a raise for our great efforts.",
+    "code": "",
+    "language": "",
+    "options": [
+      "told",
+      "asked",
+      "declared",
+      "ordered"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Declared' is used for official or formal announcements. The manager formally announced the raise."
+  },
+  {
+    "id": 29,
+    "question": "He said, \"I will leave now.\" He .......... on leaving then.",
+    "code": "",
+    "language": "",
+    "options": [
+      "warned",
+      "refused",
+      "insisted",
+      "denied"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Insisted on + gerund' means to firmly maintain a position or action."
+  },
+  {
+    "id": 30,
+    "question": "\"I won't answer any questions,\" said the thief. The thief .......... to answer any questions.",
+    "code": "",
+    "language": "",
+    "options": [
+      "denied",
+      "admitted",
+      "rejects",
+      "refused"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Refused + to infinitive' is used when someone declines to do something. The thief refused to answer."
+  },
+  {
+    "id": 31,
+    "question": "\"Cigarette?\" he said. \"No, thanks,\" I said. He .......... me a cigarette but I ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "suggests / denied",
+      "offered / admitted",
+      "offered / refused",
+      "suggests / oppose"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Offered' = presented something; 'refused' = declined it. Both fit the context perfectly."
+  },
+  {
+    "id": 32,
+    "question": "\"I must confess that I ate the cake last night.\" She .......... that she had eaten the cake.",
+    "code": "",
+    "language": "",
+    "options": [
+      "proposed",
+      "opposed",
+      "admitted",
+      "denied"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Admitted' = confessed to doing something. The word 'confess' in the direct speech signals this."
+  },
+  {
+    "id": 33,
+    "question": "\"Can you lend me some money until next week?\" He .......... some money from me.",
+    "code": "",
+    "language": "",
+    "options": [
+      "rejected",
+      "offered",
+      "denied",
+      "demanded"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Demanded' fits when someone asks for something insistently or as if they have a right to it."
+  },
+  {
+    "id": 34,
+    "question": "\"Do you want a cup of coffee?\" He .......... me a cup of coffee.",
+    "code": "",
+    "language": "",
+    "options": [
+      "demanded",
+      "offered",
+      "admitted",
+      "opposed"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Offered' = presented something to someone voluntarily. Offering coffee is a classic use."
+  },
+  {
+    "id": 35,
+    "question": "\"Don't park here.\" The policeman said we .......... park there.",
+    "code": "",
+    "language": "",
+    "options": [
+      "should",
+      "mustn't",
+      "shouldn't",
+      "must"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Negative imperative 'Don't park' backshifts to 'shouldn't' in reported speech."
+  },
+  {
+    "id": 36,
+    "question": "Bosy said that if she .......... a car, she would arrive on time.",
+    "code": "",
+    "language": "",
+    "options": [
+      "were",
+      "had",
+      "has had",
+      "had had"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Second conditional: 'If + past simple, would + infinitive'. 'Had' is the correct past simple form here."
+  },
+  {
+    "id": 37,
+    "question": "The manager stated that new workers .......... the following month.",
+    "code": "",
+    "language": "",
+    "options": [
+      "has been employed",
+      "were going to employ",
+      "had been employed",
+      "were going to be employed"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Were going to be employed' is the passive backshifted form of 'are going to be employed'."
+  },
+  {
+    "id": 38,
+    "question": "The mechanic told me that the car .......... well.",
+    "code": "",
+    "language": "",
+    "options": [
+      "had been checked",
+      "had checked",
+      "has been checked",
+      "has checked"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Had been checked' is the passive past perfect, used when backshifting 'has been checked' in reported speech."
+  },
+  {
+    "id": 39,
+    "question": "He said that he .......... the bus the following day.",
+    "code": "",
+    "language": "",
+    "options": [
+      "will catch",
+      "is going to catch",
+      "would catch",
+      "had catched"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Will catch' backshifts to 'would catch' in reported speech. 'Had catched' is grammatically incorrect."
+  },{
+    "id": 40,
+    "question": "Aya said she had not visited her aunt ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "yesterday",
+      "the day after",
+      "the previous day",
+      "the following day"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Yesterday' in direct speech backshifts to 'the previous day' in reported speech."
+  },
+  {
+    "id": 41,
+    "question": "The teacher said he .......... the lesson again to help us minimize mistakes.",
+    "code": "",
+    "language": "",
+    "options": [
+      "is going to explain",
+      "has explained",
+      "would be explained",
+      "would explain"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Will explain' backshifts to 'would explain' in reported speech. The active form is needed here."
+  },
+  {
+    "id": 42,
+    "question": "He said that he .......... the bus the day before.",
+    "code": "",
+    "language": "",
+    "options": [
+      "would missed",
+      "will miss",
+      "might miss",
+      "had missed"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'The day before' signals past time. 'Had missed' is the past perfect backshift of 'missed'."
+  },
+  {
+    "id": 43,
+    "question": "My PE teacher said I .......... more exercise to be fitter. I appreciate his advice.",
+    "code": "",
+    "language": "",
+    "options": [
+      "should have done",
+      "shall do",
+      "should do",
+      "might do"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Should have done' implies advice about a past action not taken. The context of 'to be fitter' suggests this was advice about past missed exercise."
+  },
+  {
+    "id": 44,
+    "question": "He told me that he .......... come if he could finish work early.",
+    "code": "",
+    "language": "",
+    "options": [
+      "may",
+      "had",
+      "has",
+      "would"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Would' is used in reported speech as a backshift of 'will', fitting the conditional structure here."
+  },
+  {
+    "id": 45,
+    "question": "\"We want to go to the Pyramids\", the tourists said. They said that .......... to go to the Pyramids.",
+    "code": "",
+    "language": "",
+    "options": [
+      "we want",
+      "we wanted",
+      "they want",
+      "they wanted"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'We' changes to 'they' (pronoun shift) and 'want' backshifts to 'wanted' in reported speech."
+  },
+  {
+    "id": 46,
+    "question": "Ibrahim promised that he .......... us as soon as the plane arrives.",
+    "code": "",
+    "language": "",
+    "options": [
+      "will phone",
+      "would phone",
+      "phoned",
+      "phone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The time clause 'as soon as the plane arrives' (present tense) indicates the promise is still valid/future, so 'will phone' is correct without backshift."
+  },
+  {
+    "id": 47,
+    "question": "My brother promised .......... me as soon as the plane landed.",
+    "code": "",
+    "language": "",
+    "options": [
+      "will phone",
+      "is going to phone",
+      "would phone",
+      "to phone"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Promised + to infinitive' is the correct structure. 'To phone' follows 'promised' directly."
+  },
+  {
+    "id": 48,
+    "question": "My brother promises he .......... me as soon as the plane lands.",
+    "code": "",
+    "language": "",
+    "options": [
+      "will phone",
+      "going to phone",
+      "would phone",
+      "to phone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Present tense reporting verb ('promises') means no backshift. 'Will phone' stays as is."
+  },
+  {
+    "id": 49,
+    "question": "Alaa promised that she .......... home the next morning.",
+    "code": "",
+    "language": "",
+    "options": [
+      "was",
+      "is",
+      "will be",
+      "would be"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Will be' backshifts to 'would be' in reported speech when the reporting verb is past tense."
+  },
+  {
+    "id": 50,
+    "question": "\"I'm going to Istanbul tomorrow.\" he said. He said .......... going to Istanbul ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "he is / tomorrow",
+      "he is / the previous day",
+      "he was / the previous day",
+      "he was / the next day"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'I' → 'he', 'am' → 'was' (backshift), 'tomorrow' → 'the next day' in reported speech."
+  },
+  {
+    "id": 51,
+    "question": "My nephew said that he .......... the weekend in Marina the month before.",
+    "code": "",
+    "language": "",
+    "options": [
+      "would spend",
+      "had spent",
+      "was spending",
+      "has spent"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'The month before' signals a completed past action. 'Had spent' is the correct past perfect backshift."
+  },
+  {
+    "id": 52,
+    "question": "I asked my brother to come to the party, but he said, \"I .......... finished my homework yet\".",
+    "code": "",
+    "language": "",
+    "options": [
+      "hadn't",
+      "have",
+      "haven't",
+      "had"
+    ],
+    "correctAnswer": 2,
+    "explanation": "This is direct speech (inside quotation marks), so no backshift occurs. 'Haven't finished yet' is the natural present perfect negative."
+  },
+  {
+    "id": 53,
+    "question": "He said he .......... be able to help me the following day.",
+    "code": "",
+    "language": "",
+    "options": [
+      "will",
+      "would",
+      "can't",
+      "won't"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Will' backshifts to 'would' in reported speech. 'The following day' confirms future reference from a past reporting point."
+  },
+  {
+    "id": 54,
+    "question": "He .......... that he had to wait in the office for another hour.",
+    "code": "",
+    "language": "",
+    "options": [
+      "was said",
+      "has said",
+      "told",
+      "was told"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Was told' (passive) fits because there is no object after the verb. 'He was told that...' is a passive reported speech structure."
+  },
+  {
+    "id": 55,
+    "question": "Aya said that .......... would lend .......... her car if I needed it.",
+    "code": "",
+    "language": "",
+    "options": [
+      "he / me",
+      "I / her",
+      "she / me",
+      "they / it"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Aya is speaking about herself ('she') and offering the car to the listener ('me'). Pronoun shift: I→she, you→me."
+  },
+  {
+    "id": 56,
+    "question": "While my mum was cooking dinner yesterday, she .......... me to set the dinner table.",
+    "code": "",
+    "language": "",
+    "options": [
+      "suggested",
+      "asked",
+      "offered",
+      "refused"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Asked + object + to infinitive' is the correct structure for reported requests. 'Set the table' is a request, not a suggestion."
+  },
+  {
+    "id": 57,
+    "question": "Scientists still have no answer to .......... there is life on other planets.",
+    "code": "",
+    "language": "",
+    "options": [
+      "that",
+      "which",
+      "where",
+      "whether"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Whether' is used for indirect yes/no questions or uncertainty. 'Whether there is life' expresses doubt."
+  },
+  {
+    "id": 58,
+    "question": "\"I'm the fastest runner on the team,\" he said. He .......... about being the fastest one.",
+    "code": "",
+    "language": "",
+    "options": [
+      "boasted",
+      "accused",
+      "promised",
+      "complained"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Boasted' means to talk with excessive pride. Claiming to be the fastest is boasting."
+  },
+  {
+    "id": 59,
+    "question": "He admitted that he .......... a terrible mistake yesterday.",
+    "code": "",
+    "language": "",
+    "options": [
+      "had made",
+      "was making",
+      "would make",
+      "made"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Admitted + that + past perfect' is used when admitting to a completed past action. 'Had made' is the backshifted form."
+  },
+  {
+    "id": 60,
+    "question": "Nada said to Aya, \"You stole my wallet.\" Nada .......... Aya of stealing her wallet.",
+    "code": "",
+    "language": "",
+    "options": [
+      "admitted",
+      "denied",
+      "accused",
+      "wondered"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Accused + object + of + gerund' is the correct structure when someone blames another person."
+  },
+  {
+    "id": 61,
+    "question": "The tourists .......... to leave early to get to Abu Simbel.",
+    "code": "",
+    "language": "",
+    "options": [
+      "were advised",
+      "advised",
+      "was advised",
+      "were advising"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Were advised + to infinitive' is the passive reported speech structure. 'Tourists' is plural, so 'were' is correct."
+  },
+  {
+    "id": 62,
+    "question": "My mother asked me .......... to speak to the headmaster.",
+    "code": "",
+    "language": "",
+    "options": [
+      "to go",
+      "go",
+      "I went",
+      "that I went"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Asked + object + to infinitive' is the correct reported request structure."
+  },
+  {
+    "id": 63,
+    "question": "The doctor told me .......... healthy food.",
+    "code": "",
+    "language": "",
+    "options": [
+      "to eat",
+      "eat",
+      "eating",
+      "not to eat"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Told + object + to infinitive' is used for reported commands/instructions. 'To eat' is correct."
+  },
+  {
+    "id": 64,
+    "question": "The doctor told me .......... healthy food was a must.",
+    "code": "",
+    "language": "",
+    "options": [
+      "to eat",
+      "eat",
+      "eating",
+      "not to eat"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Here 'told me that eating healthy food was a must' — but among options, 'to eat' fits a reported instruction structure best."
+  },
+  {
+    "id": 65,
+    "question": "She said that her dog ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "has been stolen the next day",
+      "was stolen the following day",
+      "had been stolen the previous night",
+      "would be stolen then"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Had been stolen' is the passive past perfect (backshift of 'has been stolen'). 'The previous night' is the correct time expression in reported speech."
+  },
+  {
+    "id": 66,
+    "question": "\"I am leaving the city tomorrow,\" the lecturer said. He said .......... leaving the city ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "he is / tomorrow",
+      "he was / that day",
+      "I was / previous day",
+      "he was / the following day"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'I' → 'he', 'am leaving' → 'was leaving' (backshift), 'tomorrow' → 'the following day' in reported speech."
+  },
+  {
+    "id": 67,
+    "question": "The teacher .......... in the exam.",
+    "code": "",
+    "language": "",
+    "options": [
+      "warned us to use pens",
+      "warned us not to use pens",
+      "warned if we used pens",
+      "warns if we liked to use pens"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Warned + object + not to + infinitive' is the correct structure for reported negative warnings."
+  },
+  {
+    "id": 68,
+    "question": "\"Climb up the tree\" he said to me. He .......... the tree.",
+    "code": "",
+    "language": "",
+    "options": [
+      "said to me to climb up",
+      "wants me climbing up",
+      "asked me to climbed up",
+      "ordered me to climb up"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Ordered + object + to infinitive' is used for reported imperatives/commands. 'Climb up' → 'ordered me to climb up'."
+  },
+  {
+    "id": 69,
+    "question": "He warned me .......... anyone about the subject we .......... about the day before.",
+    "code": "",
+    "language": "",
+    "options": [
+      "not to tell / spoke",
+      "not telling / have spoken",
+      "not told / spoke",
+      "not to have told / spoke"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Warned + object + not to + infinitive' and 'spoke' as the backshifted past simple of 'speak' are both correct."
+  },
+  {
+    "id": 70,
+    "question": "He said his car ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "was stolen the day before",
+      "has been stolen the previous day",
+      "had been stolen the following day",
+      "had been stolen the day before"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Had been stolen' is the passive past perfect backshift, and 'the day before' is the correct reported speech time expression for 'yesterday'."
+  },{
+    "id": 71,
+    "question": "\"I am sorry I am late,\" he said \"My car broke down\". He .......... and ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "threatened to be late / excused himself",
+      "threatened to late / excused himself",
+      "accused himself of being late / excused himself",
+      "apologized for being late / explained that his car had broken down"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Apologized for being late' reports 'I am sorry I am late' and 'explained that his car had broken down' reports 'My car broke down'."
+  },
+  {
+    "id": 72,
+    "question": "\"If I were you, I wouldn't go\" he said ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "he told me to stay with him.",
+      "he advised me against going.",
+      "he admitted me not to go.",
+      "he advised me to go."
+    ],
+    "correctAnswer": 1,
+    "explanation": "'If I were you, I wouldn't go' is a way of advising against something. 'Advised me against going' correctly reports this."
+  },
+  {
+    "id": 73,
+    "question": "\"Open your book\" the reported speech is ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "I told him to open his book",
+      "I told him open his book",
+      "I told him opening his book",
+      "I told him to open your book"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Tell + object + to infinitive' is the correct reported imperative structure. 'Your' changes to 'his' (pronoun shift)."
+  },
+  {
+    "id": 74,
+    "question": "Choose the correct reported form: Basma said, \"Had we saved enough money, we would have bought the laptop.\"",
+    "code": "",
+    "language": "",
+    "options": [
+      "Basma said that when they saved enough money, they would have bought the laptop.",
+      "Basma said that if they had saved enough money, they would buy the laptop.",
+      "Basma said that once they had saved enough money, they would have bought the laptop.",
+      "Basma said that if they had saved enough money, they would have bought the laptop."
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Had we saved...' is an inverted third conditional. Reported: 'if they had saved... they would have bought'. Pronoun 'we' → 'they'."
+  },
+  {
+    "id": 75,
+    "question": "Choose the correct reported form: Amr said, \"Should Basmala call early, we'll join her at once.\"",
+    "code": "",
+    "language": "",
+    "options": [
+      "Amr said that if Basmala called early, they would join her at once.",
+      "Amr said that if Basmala calls early, they will join her at once.",
+      "Amr said that if Basmala had called early, they would join her at once.",
+      "Amr said that if Basmala called early, they joined her at once."
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Should Basmala call' is an inverted second conditional. Reported: 'if Basmala called... they would join'. 'We' → 'they', 'will' → 'would'."
+  },
+  {
+    "id": 76,
+    "question": "Which sentence correctly reports the statement: \"I am tired,\" Eslam said.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Eslam said he is tired.",
+      "Eslam said he was tired.",
+      "Eslam said he tired.",
+      "Eslam said he be tired."
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Am' backshifts to 'was' in reported speech. 'I' → 'he'. So: 'Eslam said he was tired.'"
+  },
+  {
+    "id": 77,
+    "question": "Choose the correct reported form: Nada said, \"Entering the classroom, I saw the students doing the task.\"",
+    "code": "",
+    "language": "",
+    "options": [
+      "Nada said that when she had entered the classroom, she saw the students doing the task.",
+      "Nada said that when she entered the classroom, she had seen the students doing the task.",
+      "Nada said that entering the classroom, she had seen the students doing the task.",
+      "Nada said that when she enters the classroom, she saw the students doing the task."
+    ],
+    "correctAnswer": 2,
+    "explanation": "The participial phrase 'Entering the classroom' is retained. 'I saw' backshifts to 'she had seen'. 'I' → 'she'."
+  },
+  {
+    "id": 78,
+    "question": "\"He said that he will come tomorrow.\" Which of the following corrects the mistake?",
+    "code": "",
+    "language": "",
+    "options": [
+      "will → would",
+      "tomorrow → yesterday",
+      "said → says",
+      "come → came"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Will' must backshift to 'would' in reported speech when the reporting verb is past tense ('said')."
+  },
+  {
+    "id": 79,
+    "question": "Choose the correct reported form: Hamdy said, \"Broken by the wind, the tree fell across the road.\"",
+    "code": "",
+    "language": "",
+    "options": [
+      "Hamdy said that after the wind had broken the tree, it had fallen across the road.",
+      "Hamdy said that after the tree was broken by the wind, it fell across the road.",
+      "Hamdy said that after the tree broke by the wind, it fell across the road.",
+      "Hamdy said that broken by the wind, the tree had fallen across the road."
+    ],
+    "correctAnswer": 3,
+    "explanation": "The passive participial phrase 'Broken by the wind' is retained. 'Fell' backshifts to 'had fallen'. Option D correctly preserves the structure."
+  },
+  {
+    "id": 80,
+    "question": "Choose the correct reported form: Mariam said, \"Were I more organized, I would finish my work faster.\"",
+    "code": "",
+    "language": "",
+    "options": [
+      "Mariam said that if she had been more organized, she would finish her work faster.",
+      "Mariam said that if she were more organized, she would finish her work faster.",
+      "Mariam said that if she was more organized, she will finish her work faster.",
+      "Mariam said that if I were more organized, I would finish my work faster."
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Were I more organized' is an inverted second conditional. Reported: 'if she were more organized, she would finish'. 'I' → 'she'. No further backshift needed as 'were' is already subjunctive."
   }
 ]
