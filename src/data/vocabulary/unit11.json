@@ -1,92 +1,1329 @@
 [
   {
-    "id": 1,
-    "question": "The museum's ......... collection includes masterpieces from renowned artists worldwide.",
+    "id": 90,
+    "question": "I think I can share the wisdom my father .......... over his life.",
     "code": "",
     "language": "",
-    "options": ["sports", "art", "scientific"],
+    "options": [
+      "hated",
+      "gained",
+      "related",
+      "convinced"
+    ],
     "correctAnswer": 1,
-    "explanation": "An art collection consists of valuable paintings, sculptures, and other artistic works."
+    "explanation": "'Gained' means acquired or obtained over time, which is how wisdom is accumulated through life experience."
   },
   {
-    "id": 2,
-    "question": "She has great ......... for classical music and attends concerts regularly.",
+    "id": 91,
+    "question": "As the famous man is illiterate, a journalist is writing his ..........",
     "code": "",
     "language": "",
-    "options": ["dislike", "appreciation", "fear"],
-    "correctAnswer": 1,
-    "explanation": "Appreciation refers to recognition and enjoyment of something's value and beauty."
+    "options": [
+      "autograph",
+      "autobiography",
+      "biography",
+      "biodynamic"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Biography' is an account of someone's life written by another person — fitting since the man is illiterate and cannot write it himself."
   },
   {
-    "id": 3,
-    "question": "The theater ......... was packed with enthusiastic audiences eager to see the new play.",
+    "id": 92,
+    "question": "Naguib Mahfouz was an .... writer. Many young authors were affected by his style.",
     "code": "",
     "language": "",
-    "options": ["kitchen", "performance", "parking"],
-    "correctAnswer": 1,
-    "explanation": "A performance is a presentation of acting, music, or dance for an audience."
+    "options": [
+      "infertile",
+      "uninspired",
+      "influential",
+      "uninfected"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Influential' means having a great effect on others, which matches the fact that many young authors were affected by his style."
   },
   {
-    "id": 4,
-    "question": "The painter used vibrant colors to ......... the emotional intensity of the scene.",
+    "id": 93,
+    "question": "Rana started writing her ...... since she was young. She recorded all her daily activities and feelings.",
     "code": "",
     "language": "",
-    "options": ["hide", "portray", "ignore"],
-    "correctAnswer": 1,
-    "explanation": "Portray means to represent or depict something in a particular way."
+    "options": [
+      "attitude",
+      "biography",
+      "diary",
+      "dairy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Diary' is a personal record of daily activities and feelings, which matches the description exactly."
   },
   {
-    "id": 5,
-    "question": "She studied ......... in college and now works as a professional dancer.",
+    "id": 94,
+    "question": "Young people usually lack the experience and .......... of old people.",
     "code": "",
     "language": "",
-    "options": ["mathematics", "dance", "engineering"],
-    "correctAnswer": 1,
-    "explanation": "Dance is an art form expressing ideas and emotions through movement."
+    "options": [
+      "activity",
+      "health",
+      "enthusiasm",
+      "wisdom"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Wisdom' means the ability to make good judgments based on experience, which is what older people typically have more of."
   },
   {
-    "id": 6,
-    "question": "The ......... exhibition showcased contemporary works from emerging artists.",
+    "id": 95,
+    "question": "The novel explores the protagonist's internal .......... with guilt and forgiveness.",
     "code": "",
     "language": "",
-    "options": ["food", "art", "sports"],
-    "correctAnswer": 1,
-    "explanation": "An art exhibition is a public display of artistic works for viewing and appreciation."
+    "options": [
+      "happiness",
+      "joys",
+      "admiration",
+      "struggles"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Struggles' means conflicts or difficulties, which fits the internal battle with guilt and forgiveness described in the novel."
   },
   {
-    "id": 7,
-    "question": "The symphony orchestra's ......... was magnificent and moved the entire audience.",
+    "id": 96,
+    "question": "The poet's use of vivid .......... helped readers picture the forest in detail.",
     "code": "",
     "language": "",
-    "options": ["silence", "performance", "announcement"],
-    "correctAnswer": 1,
-    "explanation": "A performance refers to the execution and presentation of music by musicians."
+    "options": [
+      "criticism",
+      "rhythm",
+      "imagery",
+      "structure"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Imagery' refers to visually descriptive language that helps readers form mental pictures, which is what helped readers picture the forest."
   },
   {
-    "id": 8,
-    "question": "He is a talented ......... who has written several bestselling novels.",
+    "id": 97,
+    "question": "I've always preferred reading .......... to poetry.",
     "code": "",
     "language": "",
-    "options": ["athlete", "author", "chef"],
-    "correctAnswer": 1,
-    "explanation": "An author is a person who writes books, stories, or literary works."
+    "options": [
+      "prose",
+      "narration",
+      "outline",
+      "commentary"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Prose' is ordinary written language, as opposed to poetry, making it the correct contrast here."
   },
   {
-    "id": 9,
-    "question": "The ......... of the ancient sculpture was remarkable considering its age.",
+    "id": 98,
+    "question": "The characters' conversations felt authentic thanks to the natural-sounding..........",
     "code": "",
     "language": "",
-    "options": ["weight", "craftsmanship", "color"],
-    "correctAnswer": 1,
-    "explanation": "Craftsmanship refers to skill and quality in making or creating something."
+    "options": [
+      "exchange",
+      "phrasing",
+      "rhythm",
+      "dialog"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Dialog' refers to the spoken conversations between characters in a story, which is what makes the conversations feel authentic."
   },
   {
-    "id": 10,
-    "question": "The movie's ......... was so powerful that many viewers were deeply moved.",
+    "id": 99,
+    "question": "Fables often teach children important life .......... through simple stories.",
     "code": "",
     "language": "",
-    "options": ["length", "narrative", "budget"],
+    "options": [
+      "memories",
+      "passions",
+      "morals",
+      "choices"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Morals' are the lessons about right and wrong that fables are specifically designed to teach."
+  },
+  {
+    "id": 100,
+    "question": "She returned to her hometown to reconnect with her cultural ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "rates",
+      "roots",
+      "ratios",
+      "routes"
+    ],
     "correctAnswer": 1,
-    "explanation": "A narrative is the story or plot that forms the basis of a creative work."
+    "explanation": "'Roots' in this context means one's cultural origins and heritage, which someone reconnects with by returning to their hometown."
+  },
+  {
+    "id": 101,
+    "question": "Great art can .......... emotions in ways that logic cannot.",
+    "code": "",
+    "language": "",
+    "options": [
+      "cancel",
+      "hide",
+      "suggest",
+      "capture"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Capture' means to represent or express something successfully, which is what great art does with emotions."
+  },
+  {
+    "id": 102,
+    "question": "The biography is a compelling piece of modern ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "journalism",
+      "commentary",
+      "non-fiction",
+      "memory"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Non-fiction' is writing based on real events and real people, which is exactly what a biography is."
+  },
+  {
+    "id": 103,
+    "question": "In her speech, she tried to .......... a point using facts and examples.",
+    "code": "",
+    "language": "",
+    "options": [
+      "delete",
+      "argue",
+      "persuade",
+      "stand"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Argue a point' means to present reasoning and evidence to support a position, which matches using facts and examples."
+  },
+  {
+    "id": 104,
+    "question": "Many people read novels to .......... from daily stress.",
+    "code": "",
+    "language": "",
+    "options": [
+      "connect",
+      "escape",
+      "attach",
+      "link"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Escape' means to get away from an unpleasant situation, which is why many people read novels to relieve daily stress."
+  },{
+    "id": 105,
+    "question": "Success in martial arts requires years of training and personal ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "distraction",
+      "discipline",
+      "weakness",
+      "shortage"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Discipline' means self-control and dedication, which is essential for success in martial arts alongside training."
+  },
+  {
+    "id": 106,
+    "question": "Working alone for long periods can feel .......... for some people.",
+    "code": "",
+    "language": "",
+    "options": [
+      "exhausted",
+      "isolating",
+      "demanded",
+      "damaged"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Isolating' means making someone feel alone and cut off from others, which fits the context of working alone."
+  },
+  {
+    "id": 107,
+    "question": "The editor gave constructive .......... to help improve the manuscript.",
+    "code": "",
+    "language": "",
+    "options": [
+      "feedback",
+      "setbacks",
+      "drawbacks",
+      "demerits"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Feedback' means comments or responses given to help someone improve their work, which fits 'constructive' perfectly."
+  },
+  {
+    "id": 108,
+    "question": "The last job .......... disappointed me badly.",
+    "code": "",
+    "language": "",
+    "options": [
+      "acceptance",
+      "approval",
+      "agreement",
+      "rejection"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Rejection' means being turned down or refused, which would cause disappointment in a job context."
+  },
+  {
+    "id": 109,
+    "question": "He regularly gives lectures on modern French ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "literate",
+      "illiterate",
+      "literature",
+      "illiteracy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Literature' is a noun referring to written works, and one can give lectures on French literature."
+  },
+  {
+    "id": 110,
+    "question": "Science .......... stories often mention robots that can talk.",
+    "code": "",
+    "language": "",
+    "options": [
+      "fiction",
+      "realism",
+      "mythology",
+      "allegation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Science fiction' is a genre of stories involving futuristic science and technology such as talking robots."
+  },
+  {
+    "id": 111,
+    "question": "The poet described the gentle .......... moving through the trees on a spring morning.",
+    "code": "",
+    "language": "",
+    "options": [
+      "voice",
+      "breeze",
+      "exercise",
+      "touch"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A 'breeze' is a gentle wind that moves through trees, fitting the poetic and natural description."
+  },
+  {
+    "id": 112,
+    "question": "The teacher spoke in a warm, encouraging .......... that made everyone feel confident.",
+    "code": "",
+    "language": "",
+    "options": [
+      "tone",
+      "sign",
+      "shout",
+      "yell"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Tone' refers to the quality of a voice that expresses feeling or attitude, suiting a warm and encouraging manner."
+  },
+  {
+    "id": 113,
+    "question": "The song had such a catchy .......... that I couldn't stop tapping my foot.",
+    "code": "",
+    "language": "",
+    "options": [
+      "flow",
+      "look",
+      "rhythm",
+      "noise"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Rhythm' is the regular beat in music that makes you want to tap your foot."
+  },
+  {
+    "id": 114,
+    "question": "The speech had a natural .......... that made it pleasant and easy to follow.",
+    "code": "",
+    "language": "",
+    "options": [
+      "taste",
+      "feel",
+      "touch",
+      "flow"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Flow' means a smooth, natural progression, which makes a speech easy and pleasant to follow."
+  },
+  {
+    "id": 115,
+    "question": "Seeing the old photographs brought back wonderful .......... of our childhood holidays.",
+    "code": "",
+    "language": "",
+    "options": [
+      "pains",
+      "sufferings",
+      "aches",
+      "memories"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Memories' are recollections of past experiences; photographs commonly trigger wonderful memories."
+  },
+  {
+    "id": 116,
+    "question": "The garden was filled with yellow .......... moving beautifully in the wind.",
+    "code": "",
+    "language": "",
+    "options": [
+      "daffodils",
+      "rains",
+      "trunks",
+      "roots"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Daffodils' are yellow flowers that sway in the wind, making them a perfect fit for this poetic description."
+  },
+  {
+    "id": 117,
+    "question": "Her .......... personality makes everyone around her feel positive and full of energy.",
+    "code": "",
+    "language": "",
+    "options": [
+      "hateful",
+      "cheerful",
+      "careless",
+      "hopeless"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A 'cheerful' personality spreads positivity and energy, which matches the context exactly."
+  },
+  {
+    "id": 118,
+    "question": "Literature comes in many forms, each offering readers a different .......... into human experience.",
+    "code": "",
+    "language": "",
+    "options": [
+      "hallway",
+      "balcony",
+      "window",
+      "curtain"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Window' is used metaphorically to mean a means of understanding or insight into something."
+  },
+  {
+    "id": 119,
+    "question": "The novel features complex .......... who face moral dilemmas.",
+    "code": "",
+    "language": "",
+    "options": [
+      "characters",
+      "settings",
+      "authors",
+      "writers"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Characters' are the people in a novel; they are the ones who face moral dilemmas in the story."
+  },
+  {
+    "id": 120,
+    "question": "The journal reveals the artist's private fears and .......... thoughts.",
+    "code": "",
+    "language": "",
+    "options": [
+      "abnormal",
+      "external",
+      "outside",
+      "inner"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Inner' thoughts refer to private, personal thoughts, which fits the context of a private journal."
+  },
+  {
+    "id": 121,
+    "question": "The story deals with a / an .......... future shaped by artificial intelligence.",
+    "code": "",
+    "language": "",
+    "options": [
+      "imagining",
+      "imagined",
+      "digital",
+      "vertical"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Imagined' means created in the imagination; an 'imagined future' is a fictional or hypothetical one."
+  },
+  {
+    "id": 122,
+    "question": "Love, hatred and grief are ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "senses",
+      "tones",
+      "emotions",
+      "messages"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Emotions' are strong feelings such as love, hatred, and grief."
+  },
+  {
+    "id": 123,
+    "question": "The show was a lively .......... with singing and dancing.",
+    "code": "",
+    "language": "",
+    "options": [
+      "sketch",
+      "musical",
+      "concert",
+      "routine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A 'musical' is a lively show that combines songs and dancing, which fits perfectly."
+  },
+  {
+    "id": 124,
+    "question": "The play was a gripping piece of modern ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "novel",
+      "singing",
+      "science fiction",
+      "drama"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Drama' refers to a serious play for theatre; a 'piece of modern drama' is the correct literary term."
+  },
+  {
+    "id": 125,
+    "question": "The theater was packed with excited .......... waiting for the show.",
+    "code": "",
+    "language": "",
+    "options": [
+      "actors",
+      "audiences",
+      "hosts",
+      "directors"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Audiences' are the people who watch a performance; they are the ones waiting in the theater."
+  },
+  {
+    "id": 126,
+    "question": "These .......... have been passed down orally for centuries.",
+    "code": "",
+    "language": "",
+    "options": [
+      "folktales",
+      "novels",
+      "movies",
+      "texts"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Folktales' are traditional stories passed down through spoken word across generations."
+  },
+  {
+    "id": 127,
+    "question": "The firefighter was honored for his .......... during the rescue.",
+    "code": "",
+    "language": "",
+    "options": [
+      "cowardice",
+      "bravery",
+      "laziness",
+      "disloyalty"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Bravery' means courageous behavior, for which a firefighter would be honored during a rescue."
+  },
+  {
+    "id": 128,
+    "question": "The myth explains the .......... of the sacred river.",
+    "code": "",
+    "language": "",
+    "options": [
+      "direction",
+      "begin",
+      "origin",
+      "end"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Origin' means the beginning or source of something; myths often explain the origin of natural features."
+  },
+  {
+    "id": 129,
+    "question": "His vivid .......... helped him create fantastic worlds.",
+    "code": "",
+    "language": "",
+    "options": [
+      "stupidity",
+      "imagination",
+      "visibility",
+      "deception"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Imagination' is the ability to form creative mental images; a vivid imagination helps create fantastic worlds."
+  },
+  {
+    "id": 130,
+    "question": "The young boy dreamed of becoming a / an .......... like his favourite comic book character.",
+    "code": "",
+    "language": "",
+    "options": [
+      "hero",
+      "author",
+      "champion",
+      "publisher"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Hero' is the central brave character in a story; comic books typically feature heroes."
+  },
+  {
+    "id": 131,
+    "question": "She worked hard to .......... her fear of public speaking.",
+    "code": "",
+    "language": "",
+    "options": [
+      "enhance",
+      "increase",
+      "miss",
+      "overcome"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Overcome' means to successfully deal with or gain control over a difficulty such as a fear."
+  },
+  {
+    "id": 132,
+    "question": "Ancient .......... often mix history with myth.",
+    "code": "",
+    "language": "",
+    "options": [
+      "articles",
+      "legends",
+      "essays",
+      "counts"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Legends' are traditional stories from ancient times that blend historical facts with mythical elements."
+  },
+  {
+    "id": 133,
+    "question": "Weather .......... have changed in recent years.",
+    "code": "",
+    "language": "",
+    "options": [
+      "themes",
+      "patterns",
+      "styles",
+      "shapes"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Patterns' refers to regular or repeated forms; weather patterns describe recurring climate behaviours."
+  },
+  {
+    "id": 134,
+    "question": "The actors bowed and left the ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "steps",
+      "platform",
+      "stairs",
+      "stage"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A 'stage' is the raised area in a theatre where actors perform; they bow and leave the stage after a performance."
+  },
+  {
+    "id": 135,
+    "question": "Long ago, our .......... lived through times very different from ours.",
+    "code": "",
+    "language": "",
+    "options": [
+      "youngsters",
+      "uncles",
+      "nephews",
+      "ancestors"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Ancestors' are people from whom one is descended; they lived in earlier times very different from the present."
+  },
+  {
+    "id": 136,
+    "question": "The journalist will .......... the scientist about her recent discovery.",
+    "code": "",
+    "language": "",
+    "options": [
+      "interview",
+      "question",
+      "consult",
+      "investigate"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Interview' means to formally question someone, especially a journalist speaking to a notable person about their work."
+  },
+  {
+    "id": 137,
+    "question": "The speech gave the students a sense of hope and ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "discouragement",
+      "hopelessness",
+      "despair",
+      "inspiration"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Inspiration' means motivation and encouragement; it pairs naturally with hope as positive feelings from a speech."
+  },
+  {
+    "id": 138,
+    "question": "The poem explores the pain of isolation and ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "joy",
+      "loneliness",
+      "happiness",
+      "cheerfulness"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Loneliness' is the state of being alone and sad; it relates closely to isolation as a theme of pain in poetry."
+  },
+  {
+    "id": 139,
+    "question": "Her natural .......... was obvious during the play.",
+    "code": "",
+    "language": "",
+    "options": [
+      "talent",
+      "obstacle",
+      "challenge",
+      "lack"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Talent' is a natural ability or skill; it is what would be obvious and impressive during a performance."
+  },
+  {
+    "id": 140,
+    "question": "He decided to .......... advice from a career counselor.",
+    "code": "",
+    "language": "",
+    "options": [
+      "derive",
+      "gather",
+      "seek",
+      "collect"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Seek advice' is the correct collocation in English, meaning to actively look for guidance."
+  },{
+    "id": 141,
+    "question": "He gave a / an .......... speech that encouraged the students to believe in their dreams.",
+    "code": "",
+    "language": "",
+    "options": [
+      "inspiring",
+      "discouraging",
+      "repeated",
+      "visual"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Inspiring' means motivating others to feel enthusiastic and hopeful, which fits a speech that encourages students to believe in their dreams."
+  },
+  {
+    "id": 142,
+    "question": "The orchestra performed a .......... piece by Beethoven.",
+    "code": "",
+    "language": "",
+    "options": [
+      "bored",
+      "noisy",
+      "classical",
+      "repetitive"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Beethoven is a composer of 'classical' music, so a piece by him would be described as classical."
+  },
+  {
+    "id": 143,
+    "question": "Scientists .......... that climate change affects every part of the planet.",
+    "code": "",
+    "language": "",
+    "options": [
+      "reclaim",
+      "claim",
+      "imagine",
+      "require"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Claim' means to state something as a fact, which is what scientists do when asserting findings about climate change."
+  },
+  {
+    "id": 144,
+    "question": "After hearing the good news, everyone felt cheerful and .......... about the future.",
+    "code": "",
+    "language": "",
+    "options": [
+      "cheerless",
+      "dark",
+      "hopeful",
+      "hopeless"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Hopeful' means feeling optimistic; it pairs naturally with 'cheerful' after receiving good news."
+  },
+  {
+    "id": 145,
+    "question": "Festivals around the world often .......... unity and cultural pride.",
+    "code": "",
+    "language": "",
+    "options": [
+      "remember",
+      "celebrate",
+      "join",
+      "remind"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Celebrate' means to honour or mark something with festivities; festivals celebrate unity and cultural pride."
+  },
+  {
+    "id": 146,
+    "question": ".......... is one of the strongest forms of love because it grows from trust and respect.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Friendship",
+      "Happiness",
+      "Strength",
+      "Logic"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Friendship' is a form of love built on trust and respect, making it one of the strongest bonds."
+  },
+  {
+    "id": 147,
+    "question": "The poet painted a vivid .......... of a lonely man watching the sunset.",
+    "code": "",
+    "language": "",
+    "options": [
+      "scene",
+      "impression",
+      "reminder",
+      "shade"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Scene' refers to a described or depicted picture of a situation, which a poet 'paints' with words."
+  },
+  {
+    "id": 148,
+    "question": "The film was so .......... that it made the audience believe in love again.",
+    "code": "",
+    "language": "",
+    "options": [
+      "magical",
+      "analytical",
+      "tragic",
+      "dull"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Magical' means enchanting and wonderful; a magical film can restore belief in love."
+  },
+  {
+    "id": 149,
+    "question": "The writer used detailed .......... to help readers picture the countryside.",
+    "code": "",
+    "language": "",
+    "options": [
+      "knowledge",
+      "reports",
+      "images",
+      "plans"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Images' are vivid descriptive words that help readers visualise a scene such as the countryside."
+  },
+  {
+    "id": 150,
+    "question": "Poets often use .......... language to create pictures in the reader's mind.",
+    "code": "",
+    "language": "",
+    "options": [
+      "visual",
+      "unseen",
+      "aural",
+      "oral"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Visual' language refers to descriptive words that paint mental pictures, which is a common poetic technique."
+  },
+  {
+    "id": 151,
+    "question": "Good writers use both emotion and .......... to convince their readers.",
+    "code": "",
+    "language": "",
+    "options": [
+      "peace",
+      "repetition",
+      "silence",
+      "logic"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Logic' means reasoned argument; good writers combine emotional appeal with logical reasoning to persuade readers."
+  },
+  {
+    "id": 152,
+    "question": "Metaphors and similes often .......... the reader's understanding of a poem.",
+    "code": "",
+    "language": "",
+    "options": [
+      "fade",
+      "lift",
+      "enhance",
+      "describe"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Enhance' means to improve or deepen; metaphors and similes enhance the reader's understanding by adding layers of meaning."
+  },
+  {
+    "id": 153,
+    "question": "Careful .......... of the poem reveals several hidden meanings.",
+    "code": "",
+    "language": "",
+    "options": [
+      "attention",
+      "analysis",
+      "management",
+      "recitation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Analysis' means a detailed examination; careful analysis of a poem uncovers its hidden meanings."
+  },
+  {
+    "id": 154,
+    "question": "The streets of the city were filled with .......... crowds celebrating the New Year.",
+    "code": "",
+    "language": "",
+    "options": [
+      "joyful",
+      "gloomy",
+      "hopeless",
+      "serious"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Joyful' means very happy; people celebrating the New Year would be joyful."
+  },
+  {
+    "id": 155,
+    "question": "After the music stopped, the sound of the violin began to slowly ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "increase",
+      "enhance",
+      "fade",
+      "rise"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Fade' means to gradually disappear; a sound fades away when music stops."
+  },
+  {
+    "id": 156,
+    "question": "The poem's .......... gives it musical beauty through its pattern of sounds.",
+    "code": "",
+    "language": "",
+    "options": [
+      "rhyme scheme",
+      "images",
+      "lines",
+      "verses"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A 'rhyme scheme' is the pattern of rhymes in a poem that creates musical beauty through sound."
+  },
+  {
+    "id": 157,
+    "question": "Great paintings can .......... emotions that words sometimes cannot describe.",
+    "code": "",
+    "language": "",
+    "options": [
+      "catch",
+      "hold",
+      "capture",
+      "grab"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Capture' means to represent or express something accurately; art captures emotions that defy verbal description."
+  },
+  {
+    "id": 158,
+    "question": "Literature offers readers a different window .......... human experience.",
+    "code": "",
+    "language": "",
+    "options": [
+      "through",
+      "into",
+      "over",
+      "across"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The correct preposition collocation is 'window into', meaning a way of gaining insight into something."
+  },
+  {
+    "id": 159,
+    "question": "Travel books often take readers .......... a journey through new places.",
+    "code": "",
+    "language": "",
+    "options": [
+      "on",
+      "by",
+      "with",
+      "for"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The correct collocation is 'take someone on a journey', meaning to guide them through an experience."
+  },
+  {
+    "id": 160,
+    "question": "A good novel can bring you .......... another world full of imagination.",
+    "code": "",
+    "language": "",
+    "options": [
+      "over",
+      "with",
+      "on",
+      "into"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Bring you into' means to transport you inside something; a novel brings you into another world."
+  },
+  {
+    "id": 161,
+    "question": "Actors bring stories to life .......... stage with emotion and energy.",
+    "code": "",
+    "language": "",
+    "options": [
+      "in",
+      "at",
+      "over",
+      "on"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The correct expression is 'on stage', referring to performing in front of an audience."
+  },
+  {
+    "id": 162,
+    "question": "Good stories often .......... messages or morals that teach readers valuable lessons.",
+    "code": "",
+    "language": "",
+    "options": [
+      "carry",
+      "ignore",
+      "seek",
+      "make"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Carry' means to contain or bear; stories carry messages or morals within them."
+  },
+  {
+    "id": 163,
+    "question": "Art helps people see a subject .......... a new light.",
+    "code": "",
+    "language": "",
+    "options": [
+      "under",
+      "with",
+      "from",
+      "in"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The fixed expression is 'in a new light', meaning from a fresh or different perspective."
+  },
+  {
+    "id": 164,
+    "question": "Moving to a new city can make some people feel .......... until they meet friends.",
+    "code": "",
+    "language": "",
+    "options": [
+      "bored",
+      "quiet",
+      "sad",
+      "lonely"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Lonely' means feeling isolated without companionship, which is natural when moving to a new city before making friends."
+  },
+  {
+    "id": 165,
+    "question": "The film is .......... a true story that happened in the 1950s.",
+    "code": "",
+    "language": "",
+    "options": [
+      "based on",
+      "based in",
+      "built in",
+      "found on"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Based on' is the correct phrasal verb meaning the film is derived from or inspired by a true story."
+  },
+  {
+    "id": 166,
+    "question": "The company's head office is .......... New York, but it has branches worldwide.",
+    "code": "",
+    "language": "",
+    "options": [
+      "based on",
+      "based in",
+      "located on",
+      "placed on"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Based in' means having a main location in a particular place; a company's head office is 'based in' a city."
+  },
+  {
+    "id": 167,
+    "question": "His mother's voice always fills him .......... peace whenever he remembers it.",
+    "code": "",
+    "language": "",
+    "options": [
+      "at",
+      "with",
+      "on",
+      "in"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The correct collocation is 'fill someone with' a feeling, meaning to cause that feeling to spread through them."
+  },
+  {
+    "id": 168,
+    "question": "During difficult times, true friends help us .......... sadness into hope.",
+    "code": "",
+    "language": "",
+    "options": [
+      "call",
+      "fill",
+      "express",
+      "turn"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Turn something into' means to transform it; friends help turn sadness into hope."
+  },
+  {
+    "id": 169,
+    "question": "The soft rhythm of the poem makes the lines .......... like a song.",
+    "code": "",
+    "language": "",
+    "options": [
+      "flow",
+      "bring",
+      "fall",
+      "call"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Flow' means to move smoothly and continuously; a soft rhythm makes lines flow like a song."
+  },
+  {
+    "id": 170,
+    "question": "We decided to .......... through the old streets without any particular plan.",
+    "code": "",
+    "language": "",
+    "options": [
+      "wonder",
+      "wander",
+      "think",
+      "hide"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Wander' means to walk slowly without a fixed destination, which fits moving through old streets without a plan."
+  },
+  {
+    "id": 171,
+    "question": "The children laughed when they noticed that \"moon\" and \"spoon\" ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "repeat",
+      "sing",
+      "rhyme",
+      "sound"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Rhyme' means to have the same ending sound; 'moon' and 'spoon' rhyme with each other."
+  },
+  {
+    "id": 172,
+    "question": "The butterfly began to .......... its delicate wings in the sunlight.",
+    "code": "",
+    "language": "",
+    "options": [
+      "flash",
+      "flutter",
+      "sparkle",
+      "blink"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Flutter' means to move wings rapidly with light, quick movements, which is how a butterfly moves."
+  },
+  {
+    "id": 173,
+    "question": "Out of all the paintings, the bright red one immediately .......... my eyes.",
+    "code": "",
+    "language": "",
+    "options": [
+      "took",
+      "caught",
+      "blinded",
+      "checked"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Caught my eyes' is the correct idiom meaning something immediately attracted attention."
+  },
+  {
+    "id": 174,
+    "question": "The tall trees began to .......... gently as the breeze passed through them.",
+    "code": "",
+    "language": "",
+    "options": [
+      "fall",
+      "sway",
+      "wave",
+      "stand"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Sway' means to move slowly from side to side; trees sway gently in a breeze."
+  },
+  {
+    "id": 175,
+    "question": "The climbers managed to overcome every challenge. The synonym of 'overcome' is ........",
+    "code": "",
+    "language": "",
+    "options": [
+      "move",
+      "solve",
+      "face",
+      "conquer"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Conquer' is a synonym of 'overcome', both meaning to successfully deal with and defeat a difficulty."
+  },
+  {
+    "id": 176,
+    "question": "The children looked cheerful as they played in the park. The synonym of 'cheerful' is ........",
+    "code": "",
+    "language": "",
+    "options": [
+      "gloomy",
+      "happy",
+      "quiet",
+      "serious"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Happy' is a synonym of 'cheerful', both describing a positive, joyful mood."
+  }, {
+    "id": 177,
+    "question": "The new design will enhance the user's experience. The synonym of 'enhance' is ........",
+    "code": "",
+    "language": "",
+    "options": [
+      "reduce",
+      "improve",
+      "remove",
+      "replace"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Improve' is a synonym of 'enhance', both meaning to make something better."
+  },
+  {
+    "id": 178,
+    "question": "The music was joyful and uplifting. The synonym of 'joyful' is ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "cheerful",
+      "annoying",
+      "serious",
+      "irritating"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Cheerful' is a synonym of 'joyful', both describing a happy and positive feeling."
+  },
+  {
+    "id": 179,
+    "question": "Reading helps many people to escape from daily stress. The synonym of 'escape' is ........",
+    "code": "",
+    "language": "",
+    "options": [
+      "flee",
+      "avoid",
+      "face",
+      "confront"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Flee' is a synonym of 'escape', both meaning to get away from something."
+  },
+  {
+    "id": 180,
+    "question": "Good fiction often tells us more about reality than facts do. The synonym of 'fiction' is ........",
+    "code": "",
+    "language": "",
+    "options": [
+      "facts",
+      "imagination",
+      "truth",
+      "evidence"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Imagination' is closely related to 'fiction', as fiction is invented creative writing produced by the imagination."
+  },
+  {
+    "id": 181,
+    "question": "The novel explores the cultural roots of modern identity. The synonym of 'roots' is ........",
+    "code": "",
+    "language": "",
+    "options": [
+      "origins",
+      "reasons",
+      "ends",
+      "causes"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Origins' is a synonym of 'roots', both referring to the source or beginning from which something comes."
+  },
+  {
+    "id": 182,
+    "question": "Ancient stories often carry wisdom. The synonym of 'wisdom' is ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "ignorance",
+      "insight",
+      "foolishness",
+      "honesty"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Insight' is a synonym of 'wisdom', both referring to deep understanding and good judgement."
+  },
+  {
+    "id": 183,
+    "question": "Everyone experiences rejection at some point in life. The antonym of 'rejection' is ........",
+    "code": "",
+    "language": "",
+    "options": [
+      "avoidance",
+      "acceptance",
+      "denial",
+      "neglect"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Acceptance' is the antonym of 'rejection'; rejection means being turned away, while acceptance means being welcomed or approved."
+  },
+  {
+    "id": 184,
+    "question": "Many people find working alone too isolating. The antonym of 'isolating' is ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "connecting",
+      "separating",
+      "disconnecting",
+      "lonely"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Connecting' is the antonym of 'isolating'; isolating means separating from others, while connecting means bringing people together."
   }
 ]

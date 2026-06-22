@@ -1,92 +1,1121 @@
 [
   {
     "id": 1,
-    "question": "I think it ......... tomorrow. The forecast said it ......... sunny.",
+    "question": "She's a very warm and friendly person. 'Friendly' in this sentence ..........",
     "code": "",
     "language": "",
-    "options": ["will rain / is going to be", "is going to rain / will be", "will rain / will be", "is going to rain / is being"],
-    "correctAnswer": 0,
-    "explanation": "'will rain' for a prediction, 'is going to be' for a prediction based on the forecast."
+    "options": [
+      "adverb",
+      "adjective",
+      "noun",
+      "a & b"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Friendly' describes the noun 'person', so it functions as an adjective in this sentence."
   },
   {
     "id": 2,
-    "question": "Look at the clouds! It ......... to rain. Take an umbrella!",
+    "question": "Used-car sales have risen recently. In this sentence 'used' is a/an ..........",
     "code": "",
     "language": "",
-    "options": ["will", "is going", "goes", "shall"],
-    "correctAnswer": 1,
-    "explanation": "'is going to' is used for imminent future events visible in present circumstances."
+    "options": [
+      "noun",
+      "adverb",
+      "verb",
+      "adjective"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Used' modifies the noun 'car' (used-car), so it functions as an adjective here."
   },
   {
     "id": 3,
-    "question": "The meeting ......... at 3 PM. I ......... lunch by then.",
+    "question": "A: How is your ill aunt today? B: She is very well. What part of speech is 'well' here?",
     "code": "",
     "language": "",
-    "options": ["will start / finish", "starts / will finish", "will start / will have finished", "starts / have finished"],
-    "correctAnswer": 1,
-    "explanation": "Present Simple for scheduled events, Future Perfect for completion before another future event."
+    "options": [
+      "an adjective",
+      "a pronoun",
+      "an adverb",
+      "a conjunction"
+    ],
+    "correctAnswer": 0,
+    "explanation": "In 'She is very well', 'well' follows the linking verb 'is' and describes the subject, so it is a predicate adjective meaning in good health."
   },
   {
     "id": 4,
-    "question": "Wait, I ......... you ......... that package.",
+    "question": "There was a .......... end to the film, but I won't tell you what happened.",
     "code": "",
     "language": "",
-    "options": ["will / help to carry", "am going / to help carry", "will help / to carry", "am going to help / carry"],
-    "correctAnswer": 3,
-    "explanation": "'am going to help' expresses a willingness/decision to help in the future."
+    "options": [
+      "surprising",
+      "surprisingly",
+      "surprised",
+      "surprise"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Surprising' is an adjective that describes the noun 'end'. 'Surprisingly' is an adverb and cannot modify a noun."
   },
   {
     "id": 5,
-    "question": "I ......... at the conference next month. I ......... my presentation.",
+    "question": "This work seems to be very .......... ! You always look .......... !",
     "code": "",
     "language": "",
-    "options": ["will be / will give", "am going to be / am going to give", "will be / am giving", "am / will give"],
-    "correctAnswer": 1,
-    "explanation": "'Going to' for planned future events, especially those already arranged."
+    "options": [
+      "tired/tired",
+      "tired/tiring",
+      "tiring/tired",
+      "tiring/tiring"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Tiring' describes the work (it causes tiredness), while 'tired' describes how the person looks (they feel tired)."
   },
   {
     "id": 6,
-    "question": "By next year, we ......... this project for five years.",
+    "question": "We went to the theatre, but the play was .......... , we were .......... to death.",
     "code": "",
     "language": "",
-    "options": ["will be working", "will have been working", "are working", "will work"],
-    "correctAnswer": 1,
-    "explanation": "Future Perfect Continuous for duration up to a point in the future."
+    "options": [
+      "boring/boring",
+      "bored/bored",
+      "bored/boring",
+      "boring/bored"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Boring' describes the play (it causes boredom), while 'bored' describes how they felt (they experienced boredom)."
   },
   {
     "id": 7,
-    "question": "The train ......... in 10 minutes. You better hurry!",
+    "question": "We watched a .......... film last night. We were .......... during watching it.",
     "code": "",
     "language": "",
-    "options": ["leaves", "is leaving", "will leave", "is going to leave"],
-    "correctAnswer": 0,
-    "explanation": "Present Simple for scheduled timetables, even when talking about future."
+    "options": [
+      "frightened/frightening",
+      "frightening/frightened",
+      "frightening/frightened",
+      "scared/scary"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Frightening' describes the film (it causes fright), while 'frightened' describes how they felt (they experienced fright)."
   },
   {
     "id": 8,
-    "question": "I ......... you a message when I ......... at the airport.",
+    "question": ".......... Big Ben?",
     "code": "",
     "language": "",
-    "options": ["send / arrive", "will send / arrive", "will send / will arrive", "am sending / am arriving"],
+    "options": [
+      "How tall has",
+      "How high is",
+      "What tall has",
+      "What height has"
+    ],
     "correctAnswer": 1,
-    "explanation": "Future Simple with Present Simple in time clause (when I arrive)."
+    "explanation": "'How high is' is the correct question form for asking about the height of a building or structure."
   },
   {
     "id": 9,
-    "question": "I've decided. I ......... to the gym tomorrow morning.",
+    "question": ".......... your little brother?",
     "code": "",
     "language": "",
-    "options": ["will go", "go", "am going", "shall go"],
+    "options": [
+      "How high is",
+      "What tall has",
+      "How tall is",
+      "What height has"
+    ],
     "correctAnswer": 2,
-    "explanation": "'am going' indicates a decision or plan already made."
+    "explanation": "'How tall is' is the correct question form for asking about a person's height."
   },
   {
     "id": 10,
-    "question": "Unless you study hard, you ......... the exam.",
+    "question": "This bus is smoke .......... .",
     "code": "",
     "language": "",
-    "options": ["won't pass", "are not passing", "don't pass", "will not be passing"],
+    "options": [
+      "-freely",
+      "-free",
+      "free",
+      "free"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Compound adjectives meaning 'without something' use the suffix '-free' with a hyphen when used before a noun (e.g. smoke-free)."
+  },
+  {
+    "id": 11,
+    "question": "I booked a ticket in a smoke .......... bus.",
+    "code": "",
+    "language": "",
+    "options": [
+      "-freely",
+      "-free",
+      "free",
+      "free"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Smoke-free' is a hyphenated compound adjective used before the noun 'bus' to mean the bus has no smoking."
+  },
+  {
+    "id": 12,
+    "question": "We all admire Mrs. Mai as she is known to speak .......... English.",
+    "code": "",
+    "language": "",
+    "options": [
+      "fluent",
+      "fluently",
+      "frequently",
+      "fluency"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Fluently' is an adverb modifying the verb 'speak'; you speak fluently, not fluent."
+  },
+  {
+    "id": 13,
+    "question": "He was shocked to receive a heartfelt letter from a .......... friend.",
+    "code": "",
+    "language": "",
+    "options": [
+      "long-loss",
+      "long-lose",
+      "long-lost",
+      "long-losing"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Long-lost' is the correct compound adjective meaning not seen or heard from for a long time."
+  },
+  {
+    "id": 14,
+    "question": "The hikers followed a .......... route to the mountain summit.",
+    "code": "",
+    "language": "",
+    "options": [
+      "well-marked",
+      "well-marking",
+      "well-mark",
+      "well-marks"
+    ],
     "correctAnswer": 0,
-    "explanation": "Future Simple in conditional clause without 'if' (unless)."
+    "explanation": "'Well-marked' is a hyphenated compound adjective (past participle form) meaning clearly indicated."
+  },
+  {
+    "id": 15,
+    "question": "I think she will finish the report in .......... time.",
+    "code": "",
+    "language": "",
+    "options": [
+      "a hour's",
+      "hours",
+      "an hour's",
+      "hours'"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'An hour's time' uses the possessive apostrophe after a singular noun. 'An' is used before 'hour' because the 'h' is silent."
+  },
+  {
+    "id": 16,
+    "question": "English is .......... language.",
+    "code": "",
+    "language": "",
+    "options": [
+      "a widely-spoken",
+      "a widely spoken",
+      "widely-spoken",
+      "a widely-speaking"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'A widely spoken language' is correct. When an adverb modifies a past participle used as an adjective after a noun, no hyphen is needed."
+  },
+  {
+    "id": 17,
+    "question": "English is one of the most .......... languages in the world.",
+    "code": "",
+    "language": "",
+    "options": [
+      "widely-spoken",
+      "widely-speaking",
+      "a widely-spoken",
+      "wide-spoken"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Widely-spoken' is hyphenated when used as a compound adjective before or as part of a superlative structure modifying a noun."
+  },
+  {
+    "id": 18,
+    "question": "English is .......... .",
+    "code": "",
+    "language": "",
+    "options": [
+      "widely-spoken",
+      "widely-speaking",
+      "widely spoken",
+      "widely speaking"
+    ],
+    "correctAnswer": 2,
+    "explanation": "When the compound adjective comes after the verb 'is' (predicative position), no hyphen is used: 'English is widely spoken'."
+  },
+  {
+    "id": 19,
+    "question": "This is .......... solution.",
+    "code": "",
+    "language": "",
+    "options": [
+      "a good-balanced",
+      "well-balanced",
+      "a well-balanced",
+      "a well balanced"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'A well-balanced solution' is correct. The compound adjective 'well-balanced' is hyphenated before a noun and needs the article 'a'."
+  },
+  {
+    "id": 20,
+    "question": "He is a student so he is looking for .......... job.",
+    "code": "",
+    "language": "",
+    "options": [
+      "a time-part",
+      "a part-time",
+      "a part time",
+      "part-time"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'A part-time job' is correct. 'Part-time' is a hyphenated compound adjective used before the noun 'job', requiring the article 'a'."
+  },
+  {
+    "id": 21,
+    "question": "Being a/an .......... father, he allows his children to make their own choices.",
+    "code": "",
+    "language": "",
+    "options": [
+      "narrow-minded",
+      "absent-handed",
+      "open-minded",
+      "red-handed"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Open-minded' means willing to consider new ideas; it fits a father who allows his children to make their own choices."
+  },
+  {
+    "id": 22,
+    "question": "Mohammed Salah is .......... footballer.",
+    "code": "",
+    "language": "",
+    "options": [
+      "a good-known",
+      "a well known",
+      "a well-known",
+      "well-known"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'A well-known footballer' is correct. 'Well-known' is hyphenated before a noun and needs the article 'a'."
+  },
+  {
+    "id": 23,
+    "question": "You need a well- .......... diet to lead a healthy one.",
+    "code": "",
+    "language": "",
+    "options": [
+      "mannered",
+      "informed",
+      "preserved",
+      "balanced"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'A well-balanced diet' is the correct collocation meaning a diet containing the right amounts of different nutrients."
+  },
+  {
+    "id": 24,
+    "question": "Winning a gold medal in the Olympic Games is truly an .......... achievement.",
+    "code": "",
+    "language": "",
+    "options": [
+      "awe inspiring",
+      "awe-inspired",
+      "awe-inspiring",
+      "awe-inspires"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Awe-inspiring' is the correct hyphenated compound adjective meaning causing a feeling of awe or wonder."
+  },
+  {
+    "id": 25,
+    "question": "I can't stand .......... people who are intolerant of new ideas.",
+    "code": "",
+    "language": "",
+    "options": [
+      "minded-narrow",
+      "narrow-mind",
+      "narrowly-minded",
+      "narrow-minded"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Narrow-minded' is the correct compound adjective meaning unwilling to accept new ideas or other people's opinions."
+  },
+  {
+    "id": 26,
+    "question": "I was stuck in .......... traffic for over an hour.",
+    "code": "",
+    "language": "",
+    "options": [
+      "slow move",
+      "slow moved",
+      "slow-moving",
+      "slowly-move"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Slow-moving' is a hyphenated compound adjective (present participle) that correctly describes traffic moving slowly."
+  },
+  {
+    "id": 27,
+    "question": "Reham will be back in ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "a weeks time",
+      "a weeks' time",
+      "week's time",
+      "a week's time"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'A week's time' uses the singular possessive apostrophe after 'week'. The article 'a' is also required."
+  },
+  {
+    "id": 28,
+    "question": "Hamaza has .......... love for his parents.",
+    "code": "",
+    "language": "",
+    "options": [
+      "a deep-seat",
+      "a deep seated",
+      "a deep-seated",
+      "deep-seated"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'A deep-seated love' is correct. 'Deep-seated' is a hyphenated compound adjective meaning firmly established, and needs the article 'a'."
+  },
+  {
+    "id": 29,
+    "question": "Mr and Mrs Ali are going on a .......... cruise in the Caribbean.",
+    "code": "",
+    "language": "",
+    "options": [
+      "two week's",
+      "two weeks'",
+      "two-week",
+      "two-weeks"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'A two-week cruise' uses a hyphenated compound adjective. When used as a modifier before a noun, the noun stays singular with a hyphen."
+  },
+  {
+    "id": 30,
+    "question": "Mr and Mrs Ali are going on a cruise for .......... in the Caribbean.",
+    "code": "",
+    "language": "",
+    "options": [
+      "ten-days",
+      "ten-day",
+      "tens day",
+      "ten days"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Ten days' (no hyphen) is correct here because it follows the preposition 'for' as a noun phrase, not a compound adjective before a noun."
+  },
+  {
+    "id": 31,
+    "question": "Nada had .......... by the Nile.",
+    "code": "",
+    "language": "",
+    "options": [
+      "a two-hour walk",
+      "two-hours' walk",
+      "two-hour walk",
+      "a & b"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'A two-hour walk' is correct. The compound adjective 'two-hour' is hyphenated before the noun 'walk', and the article 'a' is needed."
+  },
+  {
+    "id": 32,
+    "question": "It was only a .......... journey by car.",
+    "code": "",
+    "language": "",
+    "options": [
+      "four hour",
+      "four-hour",
+      "four-hours",
+      "four hours"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'A four-hour journey' uses the hyphenated compound adjective 'four-hour' before the noun. The noun 'hour' stays singular."
+  },
+  {
+    "id": 33,
+    "question": "A dirty .......... boy approached us.",
+    "code": "",
+    "language": "",
+    "options": [
+      "6 years old",
+      "6-year-old's",
+      "6-years-old",
+      "6-year-old"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'6-year-old' is the correct hyphenated compound adjective used before a noun. 'Year' stays singular and no apostrophe is used."
+  },
+  {
+    "id": 34,
+    "question": "You should have a ten- .......... break between study sessions.",
+    "code": "",
+    "language": "",
+    "options": [
+      "minutes",
+      "minutes'",
+      "minute",
+      "minute's"
+    ],
+    "correctAnswer": 2,
+    "explanation": "In compound adjectives with numbers, the noun stays singular: 'a ten-minute break', not 'ten-minutes'."
+  },
+  {
+    "id": 35,
+    "question": "This race is of a hundred metres. It's .......... race.",
+    "code": "",
+    "language": "",
+    "options": [
+      "a hundred-metre",
+      "hundred metres",
+      "hundred-metre",
+      "hundreds-metre"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'A hundred-metre race' is correct. The compound adjective is hyphenated, the noun stays singular, and the article 'a' is needed."
+  },
+  {
+    "id": 36,
+    "question": "I gave you a .......... note. I remember very clearly.",
+    "code": "",
+    "language": "",
+    "options": [
+      "ten-pounds",
+      "ten pounds",
+      "ten pound",
+      "ten-pound"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'A ten-pound note' uses the hyphenated compound adjective 'ten-pound'. The noun stays singular and a hyphen is used before the noun."
+  },
+  {
+    "id": 37,
+    "question": "Basma is my .......... daughter.",
+    "code": "",
+    "language": "",
+    "options": [
+      "six-year-old",
+      "six year old",
+      "six-years-old",
+      "six years old"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Six-year-old' is the hyphenated compound adjective used before the noun 'daughter'. All parts are hyphenated."
+  },
+  {
+    "id": 38,
+    "question": "Basma, my daughter, is .......... .",
+    "code": "",
+    "language": "",
+    "options": [
+      "six-year-old",
+      "six year old",
+      "six-years-old",
+      "six years old"
+    ],
+    "correctAnswer": 2,
+    "explanation": "In predicative position (after the verb 'is'), the compound adjective becomes 'six years old' — no hyphens and plural 'years'."
+  },
+  {
+    "id": 39,
+    "question": "Learning a language seems to be a .......... process.",
+    "code": "",
+    "language": "",
+    "options": [
+      "never-ended",
+      "never ending",
+      "never-ending",
+      "never-ends"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Never-ending' is the correct hyphenated compound adjective (present participle) meaning continuing forever."
+  },
+  {
+    "id": 40,
+    "question": "A .......... young man stood at the door.",
+    "code": "",
+    "language": "",
+    "options": [
+      "well-dress",
+      "dressed-well",
+      "dress-well",
+      "well-dressed"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Well-dressed' is the correct hyphenated compound adjective (past participle) meaning wearing smart, attractive clothes."
+  },
+  {
+    "id": 41,
+    "question": "She was wearing a dress, quite unsuitable for .......... diving.",
+    "code": "",
+    "language": "",
+    "options": [
+      "deep-sea",
+      "deeply-sea",
+      "depth-sea",
+      "deepened-sea"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Deep-sea diving' is the correct fixed compound adjective meaning diving in the deep parts of the sea."
+  },{
+    "id": 42,
+    "question": "I work in another city; .......... commuting is inevitable.",
+    "code": "",
+    "language": "",
+    "options": [
+      "long-distance",
+      "a long distance",
+      "a long distancing",
+      "long distanced"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Long-distance' is a compound adjective used before a noun to describe something involving a great distance, e.g. 'long-distance commuting'."
+  },
+  {
+    "id": 43,
+    "question": "Mexican laborers are very .......... people.",
+    "code": "",
+    "language": "",
+    "options": [
+      "hard-work",
+      "hard working",
+      "work-hard",
+      "hard-working"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Hard-working' is the correct compound adjective (adjective + present participle) used to describe people who work diligently."
+  },
+  {
+    "id": 44,
+    "question": "The special effects in the film are pretty ..................... .",
+    "code": "",
+    "language": "",
+    "options": [
+      "mind blowing",
+      "mind-blow",
+      "mind-blown",
+      "mind-blowing"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Mind-blowing' is the correct compound adjective (noun + present participle) meaning extremely impressive or surprising."
+  },
+  {
+    "id": 45,
+    "question": "In .......... race, you have to run fast.",
+    "code": "",
+    "language": "",
+    "options": [
+      "an one-mile",
+      "a one-miles",
+      "a one-mile",
+      "one-mile"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'A one-mile' is correct. When a number + unit forms a compound adjective before a noun, the unit stays singular and takes the article 'a'."
+  },
+  {
+    "id": 46,
+    "question": "The little Moroccan boy had a .......... little face.",
+    "code": "",
+    "language": "",
+    "options": [
+      "sun-tanned",
+      "sun-tan",
+      "tan-sun",
+      "sun-tanning"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Sun-tanned' is the correct compound adjective (noun + past participle) meaning having a tan from the sun."
+  },
+  {
+    "id": 47,
+    "question": "She was being followed by .......... man.",
+    "code": "",
+    "language": "",
+    "options": [
+      "a strange-look",
+      "a strange looking",
+      "a strange-looking",
+      "strange-looking"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'A strange-looking' is the correct form. Compound adjectives before a noun are hyphenated, and the article 'a' is needed."
+  },
+  {
+    "id": 48,
+    "question": "Meat-.................. animals are called carnivores.",
+    "code": "",
+    "language": "",
+    "options": [
+      "eating",
+      "eaten",
+      "eater",
+      "eat"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Meat-eating' is correct — it is a compound adjective (noun + present participle) describing animals that eat meat."
+  },
+  {
+    "id": 49,
+    "question": "Ahmed wants to marry .......... girl.",
+    "code": "",
+    "language": "",
+    "options": [
+      "a green-eye",
+      "green-eyed",
+      "a green-eyed",
+      "green eyed"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'A green-eyed' is correct — compound adjective before a noun, hyphenated, with the article 'a'."
+  },
+  {
+    "id": 50,
+    "question": "Sama is blue ..................... .",
+    "code": "",
+    "language": "",
+    "options": [
+      "-eyed",
+      "eyed",
+      "eyes",
+      "b&c"
+    ],
+    "correctAnswer": 0,
+    "explanation": "When the compound adjective comes after a linking verb (predicative position), the number/color stands alone with '-eyed', e.g. 'blue-eyed' → 'blue-eyed' or simply '-eyed' in fill-in format."
+  },
+  {
+    "id": 51,
+    "question": "The discovery was made after a .................. search.",
+    "code": "",
+    "language": "",
+    "options": [
+      "two-years",
+      "two-year",
+      "twice a year",
+      "two year's"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Two-year' is correct. When a number + time unit is used as a compound adjective before a noun, the unit is singular and hyphenated."
+  },
+  {
+    "id": 52,
+    "question": "A smart .......... man sat at the desk.",
+    "code": "",
+    "language": "",
+    "options": [
+      "middle-age",
+      "middle-aged",
+      "age-middle",
+      "mid-aged"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Middle-aged' is the correct compound adjective (noun + past participle) describing someone in the middle period of life."
+  },
+  {
+    "id": 53,
+    "question": "Jenny doesn't like .......... potatoes.",
+    "code": "",
+    "language": "",
+    "options": [
+      "half-cooking",
+      "cook-half",
+      "half-cook",
+      "half-cooked"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Half-cooked' is correct — a compound adjective (adverb + past participle) meaning not fully cooked."
+  },
+  {
+    "id": 54,
+    "question": "A .......... hooligan was coming towards us.",
+    "code": "",
+    "language": "",
+    "options": [
+      "tough-looked",
+      "tough-looking",
+      "look-toughing",
+      "look-tough"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Tough-looking' is the correct compound adjective (adjective + present participle) describing someone who appears tough."
+  },
+  {
+    "id": 55,
+    "question": "The people who do this are usually very .......... people.",
+    "code": "",
+    "language": "",
+    "options": [
+      "cool-head",
+      "cooled-headed",
+      "cool-headed",
+      "cooled-head"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Cool-headed' is correct — a compound adjective (adjective + past participle) meaning calm and not easily upset."
+  },
+  {
+    "id": 56,
+    "question": "This software is ........................ .",
+    "code": "",
+    "language": "",
+    "options": [
+      "up to date",
+      "up-to date",
+      "up-to-date",
+      "a&c"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Up-to-date' is fully hyphenated when used as a predicate adjective after a linking verb like 'is'."
+  },
+  {
+    "id": 57,
+    "question": "She was a small .......... woman.",
+    "code": "",
+    "language": "",
+    "options": [
+      "five feet tall",
+      "five-foots-tall",
+      "five foot tall",
+      "five-foot-tall"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Five-foot-tall' is the correct compound adjective before a noun — all parts are hyphenated and the unit is singular."
+  },
+  {
+    "id": 58,
+    "question": "A couple of .......... girls approached the teacher.",
+    "code": "",
+    "language": "",
+    "options": [
+      "five-year olds",
+      "five-year-old",
+      "five-years-old",
+      "five-years old"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Five-year-old' is correct — number + unit + 'old' as a compound adjective before a noun is fully hyphenated with a singular unit."
+  },
+  {
+    "id": 59,
+    "question": "I wouldn't like to have two ..........",
+    "code": "",
+    "language": "",
+    "options": [
+      "mothers-in-law",
+      "mothers-in-laws",
+      "mother-in-law",
+      "mother-in-laws"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The plural of 'mother-in-law' is 'mothers-in-law' — the main noun (mother) is pluralized, not the preposition or 'law'."
+  },
+  {
+    "id": 60,
+    "question": "This .................. area has the highest crime rates in the country.",
+    "code": "",
+    "language": "",
+    "options": [
+      "densely populated",
+      "densely-populated",
+      "densely-populating",
+      "dense-popultaing"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Densely-populated' is the correct hyphenated compound adjective (adverb + past participle) used before a noun."
+  },
+  {
+    "id": 61,
+    "question": "Hazem is the .......... man in town.",
+    "code": "",
+    "language": "",
+    "options": [
+      "good-looking",
+      "best-looked",
+      "best-looking",
+      "look-best"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Best-looking' is the superlative form of 'good-looking', used correctly here with 'the'."
+  },
+  {
+    "id": 62,
+    "question": "Jane, there's a .......... young man waiting for you at the door.",
+    "code": "",
+    "language": "",
+    "options": [
+      "good-looking",
+      "good-look",
+      "look-good",
+      "looking-good"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Good-looking' is the correct compound adjective (adjective + present participle) meaning attractive in appearance."
+  },
+  {
+    "id": 63,
+    "question": "The .................. boy's tears fell like rain as he said goodbye.",
+    "code": "",
+    "language": "",
+    "options": [
+      "heart broken",
+      "heart-broken",
+      "hearted-broken",
+      "heart-breaking"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Heart-broken' is the correct compound adjective (noun + past participle) meaning overwhelmed with grief or sorrow."
+  },
+  {
+    "id": 64,
+    "question": "The .................. decision affected the team's overall performance.",
+    "code": "",
+    "language": "",
+    "options": [
+      "short-sighted",
+      "short-sight",
+      "short-sighting",
+      "shortly-sighted"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Short-sighted' is correct — it means lacking foresight, and is a standard compound adjective (adjective + past participle)."
+  },
+  {
+    "id": 65,
+    "question": "The .............. professor was given a prestigious award.",
+    "code": "",
+    "language": "",
+    "options": [
+      "highly-respected",
+      "high-respect",
+      "highly-respecting",
+      "highly respect"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Highly-respected' is the correct compound adjective (adverb + past participle) meaning greatly admired."
+  },
+  {
+    "id": 66,
+    "question": "Which of the following is NOT a compound adjective?",
+    "code": "",
+    "language": "",
+    "options": [
+      "old-aged",
+      "multinational",
+      "kind-hearted",
+      "clear-cut"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Multinational' is a single word (prefix + root), not a compound adjective formed from two separate words joined by a hyphen."
+  },
+  {
+    "id": 67,
+    "question": "Which of the following sentences is structurally correct?",
+    "code": "",
+    "language": "",
+    "options": [
+      "Habiba ran in twenty kilometre's race.",
+      "Habiba ran in a twenty kilometres race.",
+      "Habiba ran in a twenty kilometre's race.",
+      "Habiba ran in a twenty-kilometre race."
+    ],
+    "correctAnswer": 3,
+    "explanation": "'A twenty-kilometre race' is correct — the compound adjective before 'race' is hyphenated and the unit stays singular."
+  },
+  {
+    "id": 68,
+    "question": "Which sentence has a compound adjective?",
+    "code": "",
+    "language": "",
+    "options": [
+      "Salma is a clever young girl.",
+      "My son is twelve years old.",
+      "I have got a silver-coloured BMW.",
+      "She works hard at school and at home."
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Silver-coloured' in option C is a compound adjective (noun + past participle) used before the noun 'BMW'."
+  },
+  {
+    "id": 69,
+    "question": "Which sentence is structurally correct?",
+    "code": "",
+    "language": "",
+    "options": [
+      "He has five-year-old son.",
+      "He has a five-year old son.",
+      "He has a five year-old son.",
+      "He has a five-year-old son."
+    ],
+    "correctAnswer": 3,
+    "explanation": "'A five-year-old son' is correct — the full compound adjective 'five-year-old' is hyphenated and preceded by the article 'a'."
+  },
+  {
+    "id": 70,
+    "question": "Which of the following is correctly structured?",
+    "code": "",
+    "language": "",
+    "options": [
+      "Rodayna is wide eye.",
+      "Rodayna is eye wide.",
+      "Rodayna is a wide-eyed girl.",
+      "Rodayna is an eye-wided girl."
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Wide-eyed' is the correct compound adjective (adjective + past participle). Option C correctly uses it before the noun 'girl'."
+  },
+  {
+    "id": 71,
+    "question": "Which sentence is grammatically correct?",
+    "code": "",
+    "language": "",
+    "options": [
+      "Before my five days' visit to Aswan, I had finished all my jobs.",
+      "Before my a five days' visit to Aswan, I had finished all my jobs.",
+      "Before my five day's visit to Aswan, I had finished all my jobs.",
+      "Before my five-days' visit to Aswan, I had finished all my jobs."
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Five days' visit' uses the plural possessive correctly — 'five days'' (apostrophe after the plural) indicates duration ownership without a hyphen when not directly modifying as a hyphenated adjective."
+  },
+  {
+    "id": 72,
+    "question": "Which sentence is grammatically correct?",
+    "code": "",
+    "language": "",
+    "options": [
+      "Amin is good-looking young man.",
+      "Amin is a good-looking-young man.",
+      "Amin is a good-looking young man.",
+      "Amin is good-looking-young man."
+    ],
+    "correctAnswer": 2,
+    "explanation": "'A good-looking young man' is correct — 'good-looking' is hyphenated as a compound adjective, but 'young' is a separate adjective; the article 'a' is required."
+  },
+  {
+    "id": 73,
+    "question": "Identify the sentence that is incorrect or gives a different meaning:",
+    "code": "",
+    "language": "",
+    "options": [
+      "Remas is a hard-working student.",
+      "Remas works hardly as a student.",
+      "Remas works hard as a student.",
+      "Remas, who is a student, works hard."
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Works hardly' is incorrect — 'hardly' means 'almost not at all', which changes the meaning entirely. The correct adverb is 'hard'."
+  },
+  {
+    "id": 74,
+    "question": "Complete the following sentence: \"My grandma ..................\"",
+    "code": "",
+    "language": "",
+    "options": [
+      "is kind hearted.",
+      "has a kind heart.",
+      "behaves kind-heartedly.",
+      "All the above."
+    ],
+    "correctAnswer": 3,
+    "explanation": "All three options are grammatically and semantically correct ways to express the same idea about grandma being kind-hearted."
+  },
+  {
+    "id": 75,
+    "question": "Which sentence uses a compound adjective correctly?",
+    "code": "",
+    "language": "",
+    "options": [
+      "He suffers with his narrow-minded wife.",
+      "Yara is a quick-wetting person.",
+      "She's short-haired little girl.",
+      "A donkey is known to be long-eared animal."
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Narrow-minded' is a correctly formed and used compound adjective (adjective + past participle) before the noun 'wife', with the article 'his'."
+  },
+  {
+    "id": 76,
+    "question": "Which sentence is grammatically correct?",
+    "code": "",
+    "language": "",
+    "options": [
+      "The baby is afraid of this angry-looked woman.",
+      "A fridge is supposed to be long-lasting.",
+      "She'll suffer a lot with that tight-fisted husband.",
+      "Both b & c are OK."
+    ],
+    "correctAnswer": 3,
+    "explanation": "Both B ('long-lasting' — adjective + present participle) and C ('tight-fisted' — adjective + past participle) are correctly formed compound adjectives."
+  },
+  {
+    "id": 77,
+    "question": "Identify the correct sentence:",
+    "code": "",
+    "language": "",
+    "options": [
+      "Smartphones are modern-days necessities.",
+      "I won't buy a second-hand car.",
+      "High blood pressure is long-terms disease.",
+      "I don't like lasted-minute decisions."
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Second-hand' is the correct compound adjective meaning previously owned. The others have errors: 'modern-days' should be 'modern-day', 'long-terms' should be 'long-term', and 'lasted-minute' should be 'last-minute'."
+  },
+  {
+    "id": 78,
+    "question": "Which of the following gives the meaning of: \"She is a cheerful girl.\"?",
+    "code": "",
+    "language": "",
+    "options": [
+      "She is cheerfully-looking.",
+      "She is a cheerfully-looking girl.",
+      "She is a cheerful-looking girl.",
+      "Both a & b are OK."
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Cheerful-looking' is the correct compound adjective using the adjective 'cheerful' + present participle 'looking'. 'Cheerfully-looking' is incorrect because adverbs don't form compound adjectives this way."
+  },
+  {
+    "id": 79,
+    "question": "\"He bought a car five years old.\" Which of the following corrects the mistake in this sentence?",
+    "code": "",
+    "language": "",
+    "options": [
+      "a car five years old → a five-years-old car",
+      "a car five years old → a five-year-old car",
+      "a car five years old → a five years-old car",
+      "a car five years old → a five-years old car"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'A five-year-old car' is correct — when used as a compound adjective before a noun, all parts are hyphenated and the unit (year) is singular."
+  },
+  {
+    "id": 80,
+    "question": "Which sentence includes a compound adjective?",
+    "code": "",
+    "language": "",
+    "options": [
+      "Walid is a well-educated man.",
+      "Walid is a clever teacher.",
+      "Walid teaches English literature.",
+      "Walid works in a secondary school."
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Well-educated' in option A is a compound adjective (adverb + past participle) used before the noun 'man'."
   }
 ]

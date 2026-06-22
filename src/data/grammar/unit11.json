@@ -1,92 +1,1568 @@
 [
   {
-    "id": 1,
-    "question": "She is interested ......... painting and sculpture.",
+    "id": 81,
+    "question": "For me, the beaches on the Red Sea are .......................... in Egypt.",
     "code": "",
     "language": "",
-    "options": ["in", "on", "at", "for"],
+    "options": [
+      "good",
+      "bad",
+      "better than",
+      "the best"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'The best' is the superlative form of 'good', used correctly here to indicate the highest quality among all beaches in Egypt."
+  },
+  {
+    "id": 82,
+    "question": "This exam seems .................. than the previous one; you don't have to worry.",
+    "code": "",
+    "language": "",
+    "options": [
+      "more difficult",
+      "the easiest",
+      "easier",
+      "much difficult"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Easier' is the comparative form of 'easy', used correctly with 'than' to compare this exam to the previous one."
+  },{
+    "id": 83,
+    "question": "There is not .................. mountain in the world than Everest.",
+    "code": "",
+    "language": "",
+    "options": [
+      "a higher",
+      "higher",
+      "height",
+      "high"
+    ],
     "correctAnswer": 0,
-    "explanation": "'interested in' is the correct collocation for showing interest in something."
+    "explanation": "'A higher' is correct. The comparative 'higher' needs the indefinite article 'a' before the noun 'mountain' in this structure."
+  },
+  {
+    "id": 84,
+    "question": "You have to do your .................. in the next exam.",
+    "code": "",
+    "language": "",
+    "options": [
+      "the best",
+      "mostly",
+      "the most",
+      "best"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Best' is correct in the expression 'do your best', which is a fixed phrase meaning to try as hard as possible."
+  },
+  {
+    "id": 85,
+    "question": "Tanta is a .................. city in Egypt.",
+    "code": "",
+    "language": "",
+    "options": [
+      "biggest",
+      "the biggest",
+      "bigger than",
+      "big"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Big' is correct here — no comparison is being made, so the positive form of the adjective is used to simply describe the city."
+  },
+  {
+    "id": 86,
+    "question": "You look .................. today than yesterday.",
+    "code": "",
+    "language": "",
+    "options": [
+      "happy",
+      "happier",
+      "more happy",
+      "happiest"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Happier' is the comparative form of 'happy' (short adjective: y → ier), used correctly with 'than'."
+  },
+  {
+    "id": 87,
+    "question": "He is .................. taller than me.",
+    "code": "",
+    "language": "",
+    "options": [
+      "little",
+      "a little",
+      "a bit",
+      "b&c"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Both 'a little' and 'a bit' are correct modifiers before a comparative adjective, meaning slightly. So both B and C are acceptable."
+  },
+  {
+    "id": 88,
+    "question": "The road isn't so .......... as I thought.",
+    "code": "",
+    "language": "",
+    "options": [
+      "longer",
+      "the longest",
+      "longest",
+      "long"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Long' is correct. In 'as ... as' comparisons, the positive (base) form of the adjective is used."
+  },
+  {
+    "id": 89,
+    "question": "I speak French .......... than I write it.",
+    "code": "",
+    "language": "",
+    "options": [
+      "fewer",
+      "worse",
+      "fewest",
+      "worst"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Worse' is the comparative form of 'badly/bad', used correctly with 'than' to compare two skills."
+  },
+  {
+    "id": 90,
+    "question": ".................. you practise something, the weaker you are at it.",
+    "code": "",
+    "language": "",
+    "options": [
+      "The more",
+      "The most",
+      "The less",
+      "The least"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'The less' is correct. The structure 'the less... the weaker' shows that decreasing practice leads to decreasing skill — a parallel comparative structure."
+  },
+  {
+    "id": 91,
+    "question": "He lives two miles .................. away from the club than I do.",
+    "code": "",
+    "language": "",
+    "options": [
+      "farther",
+      "far",
+      "farthest",
+      "furthest"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Farther' is the comparative of 'far' used for physical distance. 'Further' is used for figurative distance; here, literal distance is meant."
+  },
+  {
+    "id": 92,
+    "question": "Mohamed Salah is .................. remarkable, Egyptian player I have ever seen.",
+    "code": "",
+    "language": "",
+    "options": [
+      "more",
+      "most",
+      "the most",
+      "the more"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'The most' is correct. The superlative is used with 'I have ever seen', and it requires the definite article 'the'."
+  },
+  {
+    "id": 93,
+    "question": "This exam is not .................. tough as the previous.",
+    "code": "",
+    "language": "",
+    "options": [
+      "very",
+      "such",
+      "so",
+      "same"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'So' is correct. The structure 'not so ... as' is used for negative comparisons of equality."
+  },
+  {
+    "id": 94,
+    "question": "This is .................. film I've ever seen.",
+    "code": "",
+    "language": "",
+    "options": [
+      "the funniest",
+      "funny",
+      "funnier than",
+      "as funny as"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'The funniest' is the superlative form, correctly used with 'I've ever seen' to express the highest degree."
+  },
+  {
+    "id": 95,
+    "question": "It's too noisy here. Can we go somewhere ..................?",
+    "code": "",
+    "language": "",
+    "options": [
+      "quieter",
+      "quiet",
+      "more quieter",
+      "a&b"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Quieter' is the correct comparative of 'quiet'. 'More quieter' is a double comparative and is grammatically incorrect."
+  },
+  {
+    "id": 96,
+    "question": "Mohammed Salah is .......... players in the world.",
+    "code": "",
+    "language": "",
+    "options": [
+      "the fastest",
+      "one of the fastest",
+      "the most fast",
+      "one of the most fast"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'One of the fastest' is correct. The structure 'one of the + superlative + plural noun' requires the superlative and a plural noun."
+  },
+  {
+    "id": 97,
+    "question": "Let's leave. This is .................. film I have ever watched.",
+    "code": "",
+    "language": "",
+    "options": [
+      "a bad",
+      "a worse",
+      "the worst",
+      "worst"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'The worst' is the superlative of 'bad', correctly used with 'I have ever watched' and the definite article 'the'."
+  },
+  {
+    "id": 98,
+    "question": "Ahmed is less .................. than Ali.",
+    "code": "",
+    "language": "",
+    "options": [
+      "stronger",
+      "strong",
+      "strongest",
+      "the stronger"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Strong' is correct. In the structure 'less + adjective + than', the base (positive) form of the adjective is used."
+  },
+  {
+    "id": 99,
+    "question": "Which is .......... in the summer: Cairo or Alexandria?",
+    "code": "",
+    "language": "",
+    "options": [
+      "hotter than",
+      "as hot",
+      "hottest",
+      "hotter"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Hotter' is correct. When comparing two items, the comparative form is used. 'Hottest' would require 'the' and compare more than two."
+  },
+  {
+    "id": 100,
+    "question": "Nobody in our company is .................. Marwan.",
+    "code": "",
+    "language": "",
+    "options": [
+      "as efficient",
+      "most efficient than",
+      "as efficient as",
+      "efficient"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'As efficient as' is correct. The structure 'as + adjective + as' is used to compare equality."
+  },
+  {
+    "id": 101,
+    "question": "My father's .................. advice to me was to always follow my dreams.",
+    "code": "",
+    "language": "",
+    "options": [
+      "better than",
+      "best",
+      "the best",
+      "as good as"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Best' is correct here as a superlative adjective modifying 'advice' — it means the most valuable piece of advice he gave."
+  },
+  {
+    "id": 102,
+    "question": "My father's .................. advice to me all the time. That is why I always seek his wisdom.",
+    "code": "",
+    "language": "",
+    "options": [
+      "better than",
+      "best",
+      "the best",
+      "as good as"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'The best' is correct. With the definite article 'the', it refers specifically to the finest quality of advice he gives consistently."
+  },
+  {
+    "id": 103,
+    "question": "It is the .......... nature documentary of the two I have.",
+    "code": "",
+    "language": "",
+    "options": [
+      "best",
+      "better",
+      "good",
+      "well"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Better' is correct. When comparing exactly two items, the comparative form is used, not the superlative."
+  },
+  {
+    "id": 104,
+    "question": "You can know .......... pieces of information from the internet.",
+    "code": "",
+    "language": "",
+    "options": [
+      "father",
+      "furthers",
+      "further",
+      "farther"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Further' is correct when meaning 'additional' or 'more' in a figurative/abstract sense (not physical distance)."
+  },
+  {
+    "id": 105,
+    "question": "Adel isn't as old as Hatim; Adel is .......... .",
+    "code": "",
+    "language": "",
+    "options": [
+      "oldest",
+      "older",
+      "youngest",
+      "younger"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Younger' is correct. If Adel is not as old as Hatim, Adel is younger — the comparative form is used when comparing two people."
+  },
+  {
+    "id": 106,
+    "question": "The more you exercise, .......... you get.",
+    "code": "",
+    "language": "",
+    "options": [
+      "fitter",
+      "the fitter",
+      "the fittest",
+      "more fitter"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'The fitter' is correct. In 'the more... the [comparative]' structures, both parts take 'the' + comparative form."
+  },
+  {
+    "id": 107,
+    "question": "He has slightly improved in English. He has got .......... marks than last year.",
+    "code": "",
+    "language": "",
+    "options": [
+      "a bit higher",
+      "a lot higher",
+      "much higher",
+      "less higher"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'A bit higher' is correct. 'Slightly' suggests a small improvement, and 'a bit' matches this meaning as a modifier of the comparative."
+  },
+  {
+    "id": 108,
+    "question": "This is his second .......... successful film.",
+    "code": "",
+    "language": "",
+    "options": [
+      "more",
+      "the least",
+      "the most",
+      "most"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'The most' is correct. 'The most successful' is the superlative used to rank his films; 'second the most successful' means ranked #2."
+  },
+  {
+    "id": 109,
+    "question": "The slower you walk, the .......... energy you use up.",
+    "code": "",
+    "language": "",
+    "options": [
+      "less",
+      "more",
+      "most",
+      "much"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Less' is correct. In the parallel comparative structure 'the slower... the less', slower walking uses up less energy."
+  },
+  {
+    "id": 110,
+    "question": "Rawda is as tall as Hala. They are the same .................. .",
+    "code": "",
+    "language": "",
+    "options": [
+      "length",
+      "long",
+      "tall",
+      "height"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Height' is correct. 'The same height' is the noun form used to express equal tallness between two people."
+  },
+  {
+    "id": 111,
+    "question": "I think pollution in large cities is .................. it used to be.",
+    "code": "",
+    "language": "",
+    "options": [
+      "as worse as",
+      "almost worse than",
+      "far worse than",
+      "exactly worse than"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Far worse than' is correct. 'Far' is used as an intensifier with comparative adjectives to mean 'much' or 'considerably'."
+  },
+  {
+    "id": 112,
+    "question": "Mostafa played his .................. match yesterday.",
+    "code": "",
+    "language": "",
+    "options": [
+      "more worse",
+      "worse than",
+      "the worst",
+      "worst"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Worst' is correct as a superlative adjective modifying 'match'. No article is needed when used as a possessive determiner structure ('his worst')."
+  },
+  {
+    "id": 113,
+    "question": "A falcon has got a .................. eyesight than a human.",
+    "code": "",
+    "language": "",
+    "options": [
+      "good",
+      "better",
+      "best",
+      "bad"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Better' is the comparative of 'good', correctly used with 'than' to compare a falcon's eyesight to a human's."
+  },
+  {
+    "id": 114,
+    "question": "Of the two daughters, Zeinab is the .................. .",
+    "code": "",
+    "language": "",
+    "options": [
+      "most young",
+      "young",
+      "youngest",
+      "younger"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Younger' is correct. When comparing exactly two people, the comparative form is used — not the superlative."
+  },
+  {
+    "id": 115,
+    "question": "Today, I am .................. than yesterday. I have some free time to watch TV.",
+    "code": "",
+    "language": "",
+    "options": [
+      "less busier",
+      "more busy",
+      "less busy",
+      "more busier"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Less busy' is correct. 'Less + adjective' forms a negative comparative; 'less busier' and 'more busier' are double comparatives and incorrect."
+  },
+  {
+    "id": 116,
+    "question": "This mountain is .................. than big.",
+    "code": "",
+    "language": "",
+    "options": [
+      "higher",
+      "more high",
+      "highest",
+      "a higher"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Higher' is correct. It is the standard comparative of 'high' (one-syllable adjective: add -er), used with 'than'."
+  },
+  {
+    "id": 117,
+    "question": "The Sahara Desert is .................. the hottest desert on the planet.",
+    "code": "",
+    "language": "",
+    "options": [
+      "far",
+      "by far",
+      "many",
+      "very"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'By far' is correct. It is used as an intensifier with superlatives to emphasize the greatest degree, meaning 'without doubt the most'."
+  },
+  {
+    "id": 118,
+    "question": "Mona is .................. fatter than her sister.",
+    "code": "",
+    "language": "",
+    "options": [
+      "much",
+      "most",
+      "more",
+      "less"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Much' is correct as an intensifier before a comparative adjective ('much fatter'), meaning considerably or significantly."
+  },
+  {
+    "id": 119,
+    "question": "He's much .................. than me.",
+    "code": "",
+    "language": "",
+    "options": [
+      "elder",
+      "eldest",
+      "old",
+      "older"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Older' is correct. 'Older' is the regular comparative of 'old' used for age comparisons in general. 'Elder' is used mainly for family members and doesn't take 'than'."
+  },
+  {
+    "id": 120,
+    "question": "Ali ran .................. than Ahmed.",
+    "code": "",
+    "language": "",
+    "options": [
+      "less quick",
+      "more quick",
+      "quicker",
+      "more quickly"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Quicker' is correct as the comparative adverb/adjective of 'quick'. Both 'quicker' and 'more quickly' can be used, but 'quicker' is more natural here."
+  },
+  {
+    "id": 121,
+    "question": "By nature, Aya is .................. .",
+    "code": "",
+    "language": "",
+    "options": [
+      "quiet",
+      "quieter than",
+      "quietest",
+      "the quietest"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Quiet' is correct. No comparison is being made; the sentence simply describes Aya's natural personality using the positive form."
+  },
+  {
+    "id": 122,
+    "question": "I can't deny that this is my first .................. film as a hero.",
+    "code": "",
+    "language": "",
+    "options": [
+      "as successful",
+      "the most successful",
+      "most successful",
+      "b & c"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Both 'the most successful' and 'most successful' can be used as superlatives in this context, so B and C are both correct."
+  },
+  {
+    "id": 123,
+    "question": "I can't deny that this is .................. film ever for me as a hero.",
+    "code": "",
+    "language": "",
+    "options": [
+      "as successful",
+      "the most successful",
+      "most successful",
+      "b & c"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'The most successful' is correct. With 'this is... ever', the superlative with 'the' is required to express the highest degree."
+  },
+  {
+    "id": 124,
+    "question": "This hotel is .................. in town.",
+    "code": "",
+    "language": "",
+    "options": [
+      "cheap",
+      "cheaper than",
+      "the cheapest",
+      "cheaply"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'The cheapest' is the superlative, correctly used with 'in town' to indicate this hotel has the lowest price among all hotels in town."
+  },
+  {
+    "id": 125,
+    "question": "This hotel is .................. all the others in town.",
+    "code": "",
+    "language": "",
+    "options": [
+      "cheap",
+      "cheaper than",
+      "the cheapest",
+      "cheaply"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Cheaper than' is correct. When comparing this hotel to all others using 'than', the comparative form is required."
+  },
+  {
+    "id": 126,
+    "question": "For me, .................. aspect of the conference was the decision to concentrate on environmental issues.",
+    "code": "",
+    "language": "",
+    "options": [
+      "the most encouraging",
+      "so encouraged",
+      "more encouraged",
+      "as encouraging"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'The most encouraging' is correct — a superlative adjective used to identify the single best/most notable aspect of the conference."
+  },
+  {
+    "id": 127,
+    "question": "He asked me so many .................. questions to which I couldn't answer.",
+    "code": "",
+    "language": "",
+    "options": [
+      "confused",
+      "confusing",
+      "confusion",
+      "confuses"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Confusing' is correct — an adjective derived from a present participle, describing questions that cause confusion in others."
+  },
+  {
+    "id": 128,
+    "question": "He speaks Spanish .................. than me.",
+    "code": "",
+    "language": "",
+    "options": [
+      "fluent",
+      "more fluently",
+      "fluently",
+      "more fluent"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'More fluently' is correct. The adverb 'fluently' modifies the verb 'speaks', and its comparative is 'more fluently'."
+  },
+  {
+    "id": 129,
+    "question": "He is .................. in Spanish than me.",
+    "code": "",
+    "language": "",
+    "options": [
+      "fluent",
+      "more fluently",
+      "fluently",
+      "more fluent"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'More fluent' is correct. After the linking verb 'is', an adjective is needed; 'more fluent' is the comparative adjective form."
+  },
+  {
+    "id": 130,
+    "question": "The journey took .................. I expected, so I got very tired.",
+    "code": "",
+    "language": "",
+    "options": [
+      "longer than",
+      "as long",
+      "so longer",
+      "longest"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Longer than' is correct — the comparative 'longer' with 'than' shows the journey exceeded the expected duration."
+  },
+  {
+    "id": 131,
+    "question": "I arrived .................. .",
+    "code": "",
+    "language": "",
+    "options": [
+      "late",
+      "latter",
+      "the later",
+      "a&b"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Late' is correct as an adverb meaning not on time. 'Latter' means the second of two things mentioned, which doesn't fit here."
+  },
+  {
+    "id": 132,
+    "question": "Omar arrived .................. than me.",
+    "code": "",
+    "language": "",
+    "options": [
+      "late",
+      "latter",
+      "later",
+      "the last"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Later' is the comparative adverb of 'late', correctly used with 'than' to compare arrival times."
+  },
+  {
+    "id": 133,
+    "question": "Hussein was .................. to arrive.",
+    "code": "",
+    "language": "",
+    "options": [
+      "late",
+      "later",
+      "latter",
+      "the last"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'The last' is correct. 'The last to arrive' means he arrived after everyone else — a superlative idea expressed with 'the last'."
+  },{
+    "id": 134,
+    "question": "I attended two concerts; the .............. was much more entertaining.",
+    "code": "",
+    "language": "",
+    "options": [
+      "late",
+      "latter",
+      "later",
+      "latest"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Latter' refers to the second of two things previously mentioned. Since two concerts were mentioned, 'the latter' means the second one."
+  },
+  {
+    "id": 135,
+    "question": "My sister is six years older than .............. .",
+    "code": "",
+    "language": "",
+    "options": [
+      "me",
+      "I do",
+      "I am",
+      "a&c"
+    ],
+    "correctAnswer": 0,
+    "explanation": "After a preposition or in comparisons like 'older than', the object pronoun 'me' is used, not the subject pronoun 'I'."
+  },
+  {
+    "id": 136,
+    "question": "Her mobile is as cheap as .............. .",
+    "code": "",
+    "language": "",
+    "options": [
+      "me",
+      "I do",
+      "my",
+      "mine"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Mine' is the possessive pronoun that replaces 'my mobile'. We compare her mobile to mine (my mobile)."
+  },
+  {
+    "id": 137,
+    "question": "Zeyad is a fast runner. I can't run as fast as .............. .",
+    "code": "",
+    "language": "",
+    "options": [
+      "he",
+      "his",
+      "he can",
+      "he does"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'He can' completes the elliptical clause 'as fast as he can (run)'. This is the correct auxiliary to use with 'can't run'."
+  },
+  {
+    "id": 138,
+    "question": "Kerolos is faster than .............. .",
+    "code": "",
+    "language": "",
+    "options": [
+      "me",
+      "I do",
+      "I am",
+      "a&c"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Both 'me' (object pronoun) and 'I am' (subject + auxiliary) are correct in comparisons. 'a&c' covers both valid options."
+  },
+  {
+    "id": 139,
+    "question": "Hady runs faster than .............. .",
+    "code": "",
+    "language": "",
+    "options": [
+      "me",
+      "I do",
+      "I am",
+      "a&b"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Both 'me' (object pronoun) and 'I do' (subject + auxiliary, matching 'runs') are correct. 'a&b' covers both valid options."
+  },
+  {
+    "id": 140,
+    "question": "Omar is 20 centimetres .............. his mother. She stretches up when she embraces him.",
+    "code": "",
+    "language": "",
+    "options": [
+      "tall",
+      "taller",
+      "taller than",
+      "less tall than"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Omar is taller, so 'taller than' his mother is correct. The context (she stretches up) confirms he is taller."
+  },
+  {
+    "id": 141,
+    "question": "Omar's mother is 20 centimetres .............. him. She stretches up when she embraces him.",
+    "code": "",
+    "language": "",
+    "options": [
+      "tall",
+      "taller",
+      "taller than",
+      "less tall than"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The mother stretches up to embrace Omar, so she is 'less tall than' him."
+  },
+  {
+    "id": 142,
+    "question": "Omar's mother stretches up when she embraces him as he is 20 centimetres .............. .",
+    "code": "",
+    "language": "",
+    "options": [
+      "tall",
+      "taller",
+      "taller than",
+      "less tall than"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Without a comparison object following, 'taller' (comparative adjective used predicatively) is correct here."
+  },
+  {
+    "id": 143,
+    "question": "The fox is known to be the cleverest .............. all animals in the forest.",
+    "code": "",
+    "language": "",
+    "options": [
+      "in",
+      "of",
+      "than",
+      "between"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Superlatives are followed by 'of' when comparing within a group: 'the cleverest of all animals'."
+  },
+  {
+    "id": 144,
+    "question": "What was the happiest day .............. your life?",
+    "code": "",
+    "language": "",
+    "options": [
+      "in",
+      "of",
+      "to",
+      "from"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'In your life' is the fixed expression used with superlatives referring to time: 'the happiest day in your life'."
+  },
+  {
+    "id": 145,
+    "question": "Aswan is the farthest city .............. Cairo.",
+    "code": "",
+    "language": "",
+    "options": [
+      "in",
+      "of",
+      "to",
+      "from"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Farthest from' is the correct preposition when expressing distance between two places."
+  },
+  {
+    "id": 146,
+    "question": "Aswan is the nearest city .............. Luxor.",
+    "code": "",
+    "language": "",
+    "options": [
+      "in",
+      "of",
+      "to",
+      "from"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Nearest to' is the correct preposition for proximity: 'the nearest city to Luxor'."
+  },
+  {
+    "id": 147,
+    "question": "Karim has got .............. .",
+    "code": "",
+    "language": "",
+    "options": [
+      "helpful friend",
+      "friend helpful",
+      "a helpful friend",
+      "friendly helpful"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'A helpful friend' is the correct noun phrase — adjective before noun with the indefinite article 'a'."
+  },
+  {
+    "id": 148,
+    "question": "He's the oldest athlete ever .............. an Olympic gold medal.",
+    "code": "",
+    "language": "",
+    "options": [
+      "to win",
+      "won",
+      "which won",
+      "won"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'To win' is a to-infinitive used after superlatives: 'the oldest athlete ever to win'."
+  },
+  {
+    "id": 149,
+    "question": "Being incredibly modest, Hamdy thinks he is .............. than his colleagues.",
+    "code": "",
+    "language": "",
+    "options": [
+      "skilled",
+      "the least skilled",
+      "more skilled",
+      "less skilled"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A modest person underestimates themselves, so Hamdy thinks he is 'less skilled' than his colleagues."
+  },
+  {
+    "id": 150,
+    "question": "Being incredibly arrogant, Hamdy thinks he is .............. than his colleagues.",
+    "code": "",
+    "language": "",
+    "options": [
+      "skilled",
+      "the least skilled",
+      "more skilled",
+      "less skilled"
+    ],
+    "correctAnswer": 2,
+    "explanation": "An arrogant person overestimates themselves, so Hamdy thinks he is 'more skilled' than his colleagues."
+  },
+  {
+    "id": 151,
+    "question": "Which of the following sentences contains an error related to the use of adjectives?",
+    "code": "",
+    "language": "",
+    "options": [
+      "He thinks he is an important.",
+      "I didn't expect anything unusual would happen.",
+      "A tortoise is less fast than a rabbit.",
+      "She is lazy, but her sister is much lazier."
+    ],
+    "correctAnswer": 0,
+    "explanation": "'An important' is wrong because 'important' is an adjective and cannot follow an article alone — it needs a noun (e.g., 'an important person')."
+  },
+  {
+    "id": 152,
+    "question": "Which sentence contains a superlative adjective?",
+    "code": "",
+    "language": "",
+    "options": [
+      "He is the more hardworking student in the class.",
+      "He is the most hardworking student in the class.",
+      "He worked the hardest yesterday.",
+      "He worked hardest yesterday."
+    ],
+    "correctAnswer": 1,
+    "explanation": "'The most hardworking' is the correct superlative form for a multi-syllable adjective."
+  },
+  {
+    "id": 153,
+    "question": "What is the best way to complete this sentence? \"Of the two brothers, Ahmed is .............. \"",
+    "code": "",
+    "language": "",
+    "options": [
+      "thin",
+      "thinner than",
+      "the thinnest",
+      "the thinner"
+    ],
+    "correctAnswer": 3,
+    "explanation": "When comparing exactly two people, use 'the + comparative': 'the thinner of the two brothers'."
+  },
+  {
+    "id": 154,
+    "question": "Identify the correct sentence:",
+    "code": "",
+    "language": "",
+    "options": [
+      "My decision is extremely final.",
+      "What you say is very impossible.",
+      "This is the main cause of the problem.",
+      "My grandfather is deader than my grandmother."
+    ],
+    "correctAnswer": 2,
+    "explanation": "'This is the main cause of the problem' is correct. 'Final', 'impossible', and 'dead' are absolute adjectives that cannot be modified by 'extremely', 'very', or compared."
+  },
+  {
+    "id": 155,
+    "question": "Complete the sentence: \"Omar is .............. than most of his classmates\".",
+    "code": "",
+    "language": "",
+    "options": [
+      "well-behaved",
+      "best-behaved",
+      "better-behaved",
+      "Both a & c are OK."
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Better-behaved' is the comparative form of 'well-behaved', required here because of 'than'."
+  },
+  {
+    "id": 156,
+    "question": "Which sentence is grammatically correct?",
+    "code": "",
+    "language": "",
+    "options": [
+      "Which girl is healthier, Alaa or Basma?",
+      "Which girl is healthier, Alaa than Basma?",
+      "Which girl is the healthiest, Alaa or Basma?",
+      "Which girl is the healthier, Alaa, Nada or Basma?"
+    ],
+    "correctAnswer": 0,
+    "explanation": "When comparing two people with 'or', use the comparative: 'Which girl is healthier, Alaa or Basma?' is correct."
+  },
+  {
+    "id": 157,
+    "question": "Which of the following sentences contains an error related to the use of adjectives/adverbs?",
+    "code": "",
+    "language": "",
+    "options": [
+      "I'm very well, thanks.",
+      "She speaks weller than her sister.",
+      "He looks as well as his sister.",
+      "He writes better than his brother."
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Weller' is not a word. The comparative of 'well' is 'better': 'She speaks better than her sister'."
+  },
+  {
+    "id": 158,
+    "question": "Which of the following has an incorrect comparative form?",
+    "code": "",
+    "language": "",
+    "options": [
+      "I'm taller than you.",
+      "You're tall but I'm taller.",
+      "I'm more tall than you.",
+      "You're less tall than me."
+    ],
+    "correctAnswer": 2,
+    "explanation": "'More tall' is incorrect. One-syllable adjectives form comparatives with '-er': 'taller', not 'more tall'."
+  },
+  {
+    "id": 159,
+    "question": "Identify the sentence with the correct use of adjectives:",
+    "code": "",
+    "language": "",
+    "options": [
+      "A cheetah is much dangerous than a lion.",
+      "A lion is a lot dangerous than a cheetah.",
+      "A lion is a lot dangerouser than a cheetah.",
+      "A lion is much more dangerous than a cheetah."
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Much more dangerous' is correct — multi-syllable adjectives use 'more' for comparatives, and 'much' is used to intensify comparatives."
+  },
+  {
+    "id": 160,
+    "question": "\"This book is more easier than the previous one.\" Which of the following corrects the mistake in this sentence?",
+    "code": "",
+    "language": "",
+    "options": [
+      "more easier → easier",
+      "book → books",
+      "previous → the previous",
+      "than → then"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'More easier' is a double comparative and is incorrect. 'Easy' is a two-syllable adjective that uses '-er': 'easier', not 'more easier'."
+  },
+  {
+    "id": 161,
+    "question": "Which sentence uses a superlative-adjective structure correctly?",
+    "code": "",
+    "language": "",
+    "options": [
+      "Habiba is the tallest girl in class.",
+      "No girl in class is as tall as Habiba.",
+      "No girl in class is taller than Habiba.",
+      "All the above."
+    ],
+    "correctAnswer": 3,
+    "explanation": "All three sentences express the same superlative meaning in different structures: direct superlative, negative as-as, and negative comparative."
+  },
+  {
+    "id": 162,
+    "question": "Identify the incorrect sentence:",
+    "code": "",
+    "language": "",
+    "options": [
+      "Omnia runs faster than Marina.",
+      "Omnia runs as fast as Marina",
+      "Marina runs fast, but Omnia runs faster.",
+      "Omnia runs as fastly as Marina"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Fastly' is not a word. The adverb form of 'fast' is 'fast' itself (not 'fastly'): 'as fast as Marina'."
+  },
+  {
+    "id": 1,
+    "question": "He was very unhappy at school ........... he was regularly bullied, .............. he went to see his advisor.",
+    "code": "",
+    "language": "",
+    "options": [
+      "so / because",
+      "although / in order",
+      "therefore / due to",
+      "because / so"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Because' introduces the reason (he was bullied), and 'so' introduces the result (he went to see his advisor)."
   },
   {
     "id": 2,
-    "question": "I arrived ......... the station ......... 5 PM.",
+    "question": ".............. smoking, he always coughs.",
     "code": "",
     "language": "",
-    "options": ["at / at", "to / at", "at / on", "in / in"],
-    "correctAnswer": 0,
-    "explanation": "Use 'at' for specific locations (station) and times (5 PM)."
+    "options": [
+      "Because",
+      "Because of",
+      "Despite",
+      "As"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Because of' is followed by a noun/gerund (smoking). 'Because' is followed by a clause."
   },
   {
     "id": 3,
-    "question": "The book is ......... the table ......... the living room.",
+    "question": "I arrived at the meeting late .............. the traffic congestion.",
     "code": "",
     "language": "",
-    "options": ["on / in", "on / on", "in / on", "at / in"],
-    "correctAnswer": 0,
-    "explanation": "'on' for surface (table), 'in' for enclosed spaces (room)."
+    "options": [
+      "because",
+      "so",
+      "due to",
+      "therefore"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Due to' is followed by a noun phrase ('the traffic congestion') to express cause."
   },
   {
     "id": 4,
-    "question": "She is afraid ......... spiders and insects.",
+    "question": ".............. the bad weather, we didn't go out.",
     "code": "",
     "language": "",
-    "options": ["of", "for", "about", "in"],
-    "correctAnswer": 0,
-    "explanation": "'afraid of' is the correct preposition for expressing fear."
+    "options": [
+      "Because",
+      "Although",
+      "However",
+      "Owing to"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Owing to' is followed by a noun phrase and means 'because of'. It fits here: 'Owing to the bad weather, we didn't go out'."
   },
   {
     "id": 5,
-    "question": "I walked ......... the park ......... my dog this morning.",
+    "question": "I made great efforts, .............. I finished early.",
     "code": "",
     "language": "",
-    "options": ["through / with", "in / with", "along / with", "across / with"],
-    "correctAnswer": 0,
-    "explanation": "'through' means passing within, 'with' indicates accompaniment."
+    "options": [
+      "but",
+      "although",
+      "because of",
+      "consequently"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Consequently' means 'as a result'. The efforts led to finishing early, so it expresses a logical consequence."
   },
   {
     "id": 6,
-    "question": "She is responsible ......... managing the team ......... difficult projects.",
+    "question": "He took his medicine regularly. .............. , he got better.",
     "code": "",
     "language": "",
-    "options": ["for / on", "of / on", "for / with", "of / at"],
+    "options": [
+      "As well",
+      "Although",
+      "Therefore",
+      "Since"
+    ],
     "correctAnswer": 2,
-    "explanation": "'responsible for' (duty) and 'with' (involvement with)."
+    "explanation": "'Therefore' introduces a result/conclusion: taking medicine regularly resulted in getting better."
   },
   {
     "id": 7,
-    "question": "The picture is ......... the wall ......... the left side of the room.",
+    "question": ".............. his old age, my uncle is very energetic .............. being very athletic.",
     "code": "",
     "language": "",
-    "options": ["on / on", "in / in", "at / on", "on / at"],
-    "correctAnswer": 0,
-    "explanation": "'on' the wall (surface) and 'on' the left side (position)."
+    "options": [
+      "Although / in addition",
+      "Despite / in addition to",
+      "Because of / However",
+      "In spite / as well"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Despite' (+ noun) introduces contrast (old age vs energetic), and 'in addition to' adds another quality (being athletic)."
   },
   {
     "id": 8,
-    "question": "He is good ......... mathematics but bad ......... languages.",
+    "question": ".............. strong he is, he was defeated.",
     "code": "",
     "language": "",
-    "options": ["at / at", "on / at", "in / at", "with / with"],
-    "correctAnswer": 0,
-    "explanation": "'good at' and 'bad at' are the correct collocations."
+    "options": [
+      "As",
+      "Despite",
+      "Whatever",
+      "However"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'However + adjective' means 'no matter how': 'However strong he is, he was defeated'."
   },
   {
     "id": 9,
-    "question": "I'm looking forward ......... the meeting ......... next week.",
+    "question": ".............. poverty he suffered, he bought a large villa.",
     "code": "",
     "language": "",
-    "options": ["to / on", "to / in", "for / in", "at / at"],
+    "options": [
+      "Whatever",
+      "However",
+      "Although",
+      "Despite"
+    ],
     "correctAnswer": 0,
-    "explanation": "'look forward to' (anticipation) and 'in' for future time periods."
+    "explanation": "'Whatever' introduces a concessive clause with a noun: 'Whatever poverty he suffered' = 'No matter what poverty he suffered'."
   },
   {
     "id": 10,
-    "question": "She is waiting ......... the bus ......... the station ......... an hour.",
+    "question": "Strong .............. he was, he was beaten.",
     "code": "",
     "language": "",
-    "options": ["for / at / for", "on / in / at", "at / in / for", "of / at / in"],
+    "options": [
+      "as",
+      "despite",
+      "whatever",
+      "however"
+    ],
     "correctAnswer": 0,
-    "explanation": "'wait for' (object), 'at' (location), 'for' (duration)."
+    "explanation": "'Adjective + as + subject + verb' is a concessive structure: 'Strong as he was' = 'Although he was strong'."
+  },
+  {
+    "id": 11,
+    "question": "Mohamed studies hard, .............. he isn't getting good grades.",
+    "code": "",
+    "language": "",
+    "options": [
+      "but",
+      "because",
+      "despite",
+      "when"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'But' is a coordinating conjunction showing contrast between two clauses."
+  },
+  {
+    "id": 12,
+    "question": "He is very rich. .............. , he lives a simple life.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Although",
+      "Because",
+      "So",
+      "However"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'However' is an adverb showing contrast between two sentences: being rich contrasts with living simply."
+  },
+  {
+    "id": 13,
+    "question": "I studied English. .............. , I revised French.",
+    "code": "",
+    "language": "",
+    "options": [
+      "In addition",
+      "As",
+      "Beside",
+      "Because"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'In addition' means 'also/furthermore', connecting two related positive actions."
+  },
+  {
+    "id": 14,
+    "question": "He won the match besides .............. a prize.",
+    "code": "",
+    "language": "",
+    "options": [
+      "got",
+      "getting",
+      "get",
+      "to get"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Besides' as a preposition is followed by a gerund (-ing form): 'besides getting a prize'."
+  },
+  {
+    "id": 15,
+    "question": ".............. writing his own novels, he translated French literature into Arabic.",
+    "code": "",
+    "language": "",
+    "options": [
+      "As well as",
+      "Because of",
+      "In addition",
+      "In spite of"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'As well as' followed by a gerund means 'in addition to': 'As well as writing his own novels' = besides writing."
+  },
+  {
+    "id": 16,
+    "question": "The government built new hospitals .......... improve public health.",
+    "code": "",
+    "language": "",
+    "options": [
+      "so that",
+      "because",
+      "for",
+      "in order to"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'In order to' expresses purpose and is followed by a base infinitive: 'in order to improve public health'."
+  },
+  {
+    "id": 17,
+    "question": "I spoke slowly .......... the students could understand me.",
+    "code": "",
+    "language": "",
+    "options": [
+      "so that",
+      "to",
+      "in order to",
+      "despite"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'So that' introduces a purpose clause with a subject + verb: 'so that the students could understand me'."
+  },
+  {
+    "id": 18,
+    "question": "Mr Ali as well as his children .......... in London for three years.",
+    "code": "",
+    "language": "",
+    "options": [
+      "has had",
+      "have gone",
+      "has been",
+      "have been"
+    ],
+    "correctAnswer": 2,
+    "explanation": "With 'as well as', the verb agrees with the first subject (Mr Ali — singular): 'has been' is correct."
+  },
+  {
+    "id": 19,
+    "question": "Neither Mostafa nor his friends .......... wealthy.",
+    "code": "",
+    "language": "",
+    "options": [
+      "has",
+      "have",
+      "is",
+      "are"
+    ],
+    "correctAnswer": 3,
+    "explanation": "With 'neither...nor', the verb agrees with the nearest subject ('his friends' — plural): 'are' is correct."
+  },
+  {
+    "id": 20,
+    "question": ".......... studying hard, we got low marks.",
+    "code": "",
+    "language": "",
+    "options": [
+      "In spite of",
+      "However",
+      "Although",
+      "Whatever"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'In spite of' is followed by a gerund (studying): 'In spite of studying hard' shows contrast."
+  },
+  {
+    "id": 21,
+    "question": ".............. her son, she forgot everything around her.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Being seen",
+      "Seen",
+      "Seeing",
+      "See"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Seeing' is a present participle used as a participle clause: 'Seeing her son' = 'When she saw her son'."
+  },
+  {
+    "id": 22,
+    "question": ".............. about his family, the man called his wife from the airport.",
+    "code": "",
+    "language": "",
+    "options": [
+      "To worry",
+      "Worries",
+      "Worried",
+      "Worry"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Worried' is a past participle used as a participle clause expressing reason: 'Worried about his family' = 'Because he was worried'."
+  },
+  {
+    "id": 23,
+    "question": ".............. to hurt his feelings, I invited him to the party.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Not to want",
+      "Not wanting",
+      "Wanted Not",
+      "Wanting not"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Not wanting' is the negative present participle: 'Not wanting to hurt his feelings' = 'Because I didn't want to hurt his feelings'."
+  },
+  {
+    "id": 24,
+    "question": "The dog, .............. , will make a good watch dog.",
+    "code": "",
+    "language": "",
+    "options": [
+      "trained well",
+      "to train well",
+      "well to train",
+      "trains well"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Trained well' is a past participle clause (passive meaning): 'the dog, trained well' = 'the dog that has been well trained'."
+  },
+  {
+    "id": 25,
+    "question": "Walking home, she .............. an old friend.",
+    "code": "",
+    "language": "",
+    "options": [
+      "met",
+      "had met",
+      "meeting",
+      "been met"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The participle clause 'Walking home' is simultaneous with the main action. The main verb should be simple past: 'met'."
+  },
+  {
+    "id": 26,
+    "question": "The thieves drove off in a .............. car.",
+    "code": "",
+    "language": "",
+    "options": [
+      "stolen",
+      "stealing",
+      "stole",
+      "steal"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Stolen' is a past participle used as an adjective modifying 'car': 'a stolen car'."
+  },
+  {
+    "id": 27,
+    "question": "I am sorry to have kept you .............. so long.",
+    "code": "",
+    "language": "",
+    "options": [
+      "to wait",
+      "waiting",
+      "be waiting",
+      "be waited"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Keep someone + -ing' means to cause someone to continue doing something: 'kept you waiting'."
+  },
+  {
+    "id": 28,
+    "question": ".............. up her room, she .............. some old photos.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Tided / found",
+      "Tidying / Founded",
+      "Tidying / Finding",
+      "Tidying / found"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Tidying' is the present participle for the simultaneous action, and 'found' is the simple past for the main verb."
+  },
+  {
+    "id": 29,
+    "question": ".............. a good boy, he helped his mother in the kitchen.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Having been",
+      "Not to be",
+      "Being",
+      "Not being"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Being a good boy' is a present participle clause expressing reason: 'Because he was a good boy, he helped...'."
+  },
+  {
+    "id": 30,
+    "question": "Children .............. music early develop good skills.",
+    "code": "",
+    "language": "",
+    "options": [
+      "teaching",
+      "taught",
+      "teach",
+      "having taught"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Taught' is a past participle in a reduced relative clause: 'Children taught music early' = 'Children who are taught music early'."
   }
 ]

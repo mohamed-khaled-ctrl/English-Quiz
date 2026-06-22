@@ -1,92 +1,1246 @@
 [
   {
     "id": 1,
-    "question": "The ......... temperature dropped below freezing, and ice formed on the roads.",
+    "question": "Professors .............. with the students of the Open University on the internet.",
     "code": "",
     "language": "",
-    "options": ["mild", "moderate", "frigid"],
-    "correctAnswer": 2,
-    "explanation": "Frigid means extremely cold, which matches the context of freezing temperatures and ice formation."
+    "options": [
+      "communicate",
+      "ring",
+      "contact",
+      "transmit"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Communicate' means to exchange information or ideas, which fits the context of professors interacting with students online."
   },
   {
     "id": 2,
-    "question": "During the summer ......... , the plants need more water to survive the heat.",
+    "question": "The ancient Egyptians used .............. stones to build the pyramids.",
     "code": "",
     "language": "",
-    "options": ["season", "drought", "monsoon"],
-    "correctAnswer": 1,
-    "explanation": "A drought is an extended period of abnormally low rainfall causing water shortage, common in summer."
+    "options": [
+      "massive",
+      "magnificent",
+      "marvelous",
+      "passive"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Massive' means very large and heavy, which accurately describes the stones used to build the pyramids."
   },
   {
     "id": 3,
-    "question": "The ......... sky indicated that a severe storm was approaching the coast.",
+    "question": "The ancient mummies were .............. by a special process.",
     "code": "",
     "language": "",
-    "options": ["clear", "bright", "ominous"],
-    "correctAnswer": 2,
-    "explanation": "Ominous means giving the impression that something bad or harmful is going to happen."
+    "options": [
+      "preferred",
+      "presented",
+      "deserved",
+      "preserved"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Preserved' means kept in good condition over time, which is exactly what happened to ancient mummies through the mummification process."
   },
   {
     "id": 4,
-    "question": "The autumn leaves turned brilliant shades of red and gold before ......... to the ground.",
+    "question": "You can rely on Ali: He is a .............. person.",
     "code": "",
     "language": "",
-    "options": ["flying", "falling", "floating"],
-    "correctAnswer": 1,
-    "explanation": "Falling describes leaves dropping from trees, which is a characteristic of autumn."
+    "options": [
+      "deniable",
+      "desirable",
+      "reliable",
+      "enjoyable"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Reliable' means consistently dependable and trustworthy, matching the context of someone you can rely on."
   },
   {
     "id": 5,
-    "question": "The heavy ......... made it dangerous to drive on the highways yesterday.",
+    "question": "The company .............. training courses for its employees.",
     "code": "",
     "language": "",
-    "options": ["wind", "snow", "rain"],
-    "correctAnswer": 2,
-    "explanation": "Heavy rain creates slippery road conditions and reduces visibility, making driving dangerous."
+    "options": [
+      "qualifies",
+      "provides",
+      "promotes",
+      "practises"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Provides' means to supply or offer something, which fits the context of a company offering training courses."
   },
   {
     "id": 6,
-    "question": "The ......... weather was perfect for an outdoor picnic at the park.",
+    "question": "The speed at which technology is advancing is ..............",
     "code": "",
     "language": "",
-    "options": ["rainy", "humid", "pleasant"],
-    "correctAnswer": 2,
-    "explanation": "Pleasant weather means comfortable and agreeable conditions, ideal for outdoor activities."
+    "options": [
+      "dull",
+      "boring",
+      "monotonous",
+      "breathtaking"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Breathtaking' means astonishing or awe-inspiring, which best describes the impressive speed of technological advancement."
   },
   {
     "id": 7,
-    "question": "A thick ......... rolled in from the ocean, reducing visibility to just a few meters.",
+    "question": "The online store offers a .............. selection of clothing styles.",
     "code": "",
     "language": "",
-    "options": ["cloud", "fog", "dust"],
-    "correctAnswer": 1,
-    "explanation": "Fog is a dense layer of suspended water vapor that reduces visibility significantly."
+    "options": [
+      "adverse",
+      "reverse",
+      "diverse",
+      "converse"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Diverse' means showing a great deal of variety, which fits the context of a wide range of clothing styles."
   },
   {
     "id": 8,
-    "question": "The spring ......... brought new life to the dormant flowers and trees.",
+    "question": "This .............. vase needs careful handling.",
     "code": "",
     "language": "",
-    "options": ["frost", "thaw", "freeze"],
+    "options": [
+      "strong",
+      "fragile",
+      "powerful",
+      "solid"
+    ],
     "correctAnswer": 1,
-    "explanation": "A thaw is the warming period in spring when ice and snow melt, allowing new growth."
+    "explanation": "'Fragile' means easily broken or damaged, which is why the vase needs careful handling."
   },
   {
     "id": 9,
-    "question": "The winter ......... lasted for three days without stopping.",
+    "question": "Lack of sleep .............. a threat to overall health.",
     "code": "",
     "language": "",
-    "options": ["hail", "blizzard", "breeze"],
-    "correctAnswer": 1,
-    "explanation": "A blizzard is a severe winter storm with heavy snow and strong wind."
+    "options": [
+      "poses",
+      "pauses",
+      "proposes",
+      "excludes"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Poses' in this context means to present or constitute (a threat), which is the correct collocation with 'a threat'."
   },
   {
     "id": 10,
-    "question": "The ......... rays of the summer sun felt warm on my skin.",
+    "question": "Sunlight had .............. the fabric, making it almost white.",
     "code": "",
     "language": "",
-    "options": ["cold", "bright", "dim"],
+    "options": [
+      "attached",
+      "approached",
+      "pushed",
+      "bleached"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Bleached' means to whiten or remove color using sunlight or chemicals, which matches the outcome described in the sentence."
+  },
+  {
+    "id": 11,
+    "question": "We should never .............. the importance of a good education.",
+    "code": "",
+    "language": "",
+    "options": [
+      "value",
+      "appreciate",
+      "underestimate",
+      "prize"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Underestimate' means to rate something too low, and 'never underestimate' conveys that education's importance should always be fully recognized."
+  },
+  {
+    "id": 12,
+    "question": "Farmers use various methods to prevent soil .............. on their fields.",
+    "code": "",
+    "language": "",
+    "options": [
+      "motion",
+      "erosion",
+      "depression",
+      "dimension"
+    ],
     "correctAnswer": 1,
-    "explanation": "Bright rays describe the intense light from the summer sun."
+    "explanation": "'Erosion' refers to the gradual wearing away of soil, which is what farmers try to prevent on their fields."
+  },
+  {
+    "id": 13,
+    "question": "Some animals .............. despite extreme temperatures.",
+    "code": "",
+    "language": "",
+    "options": [
+      "thrive",
+      "vanish",
+      "perish",
+      "die"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Thrive' means to grow or develop well, which creates a meaningful contrast with 'despite extreme temperatures'."
+  },
+  {
+    "id": 14,
+    "question": "He .............. with anxiety during his first year at university.",
+    "code": "",
+    "language": "",
+    "options": [
+      "studied",
+      "learnt",
+      "stayed",
+      "struggled"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Struggled' means to have difficulty dealing with something, which fits the context of dealing with anxiety at university."
+  },
+  {
+    "id": 15,
+    "question": "His performance was so .............. that I couldn't forget it.",
+    "code": "",
+    "language": "",
+    "options": [
+      "ordinary",
+      "habitual",
+      "haunting",
+      "natural"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Haunting' means lingering in the mind in a poignant way, which explains why the performance was unforgettable."
+  },
+  {
+    "id": 16,
+    "question": "The heavy snow .............. our travel plans. We had to cancel the trip.",
+    "code": "",
+    "language": "",
+    "options": [
+      "enhanced",
+      "disrupted",
+      "encouraged",
+      "boosted"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Disrupted' means to interrupt or prevent something from continuing normally, which matches the outcome of cancelling the trip."
+  },
+  {
+    "id": 17,
+    "question": "It's .............. to ignore safety regulations in the laboratory.",
+    "code": "",
+    "language": "",
+    "options": [
+      "hazardous",
+      "safe",
+      "secure",
+      "normal"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Hazardous' means dangerous or risky, which correctly describes the consequence of ignoring safety regulations."
+  },
+  {
+    "id": 18,
+    "question": "His life's work was .............. to finding a cure for the disease.",
+    "code": "",
+    "language": "",
+    "options": [
+      "accelerated",
+      "advocated",
+      "associated",
+      "dedicated"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Dedicated' means devoted to a cause or purpose, which fits the idea of someone committing their life's work to finding a cure."
+  },
+  {
+    "id": 19,
+    "question": "The study used a non-.............. approach, measuring heart rate from the wrist.",
+    "code": "",
+    "language": "",
+    "options": [
+      "abusive",
+      "addictive",
+      "invasive",
+      "active"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Non-invasive' means not entering or disrupting the body, which fits the context of measuring heart rate from the wrist without surgery."
+  },
+  {
+    "id": 20,
+    "question": "The kite got .............. in the high branches of the tree.",
+    "code": "",
+    "language": "",
+    "options": [
+      "struggled",
+      "entangled",
+      "rescued",
+      "found"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Entangled' means twisted or caught up in something, which describes a kite caught in tree branches."
+  },
+  {
+    "id": 21,
+    "question": "The composer's final symphony was a/an .............. achievement. Everyone admired it.",
+    "code": "",
+    "language": "",
+    "options": [
+      "magnificent",
+      "appalling",
+      "terrifying",
+      "unexciting"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Magnificent' means impressively beautiful or outstanding, which matches the fact that everyone admired it."
+  },
+  {
+    "id": 22,
+    "question": "The author's .............. writing brings the characters to life. I like his last novel a lot.",
+    "code": "",
+    "language": "",
+    "options": [
+      "vivid",
+      "dull",
+      "gloomy",
+      "pessimistic"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Vivid' means producing powerful, clear images in the mind, which is what makes the characters feel alive."
+  },
+  {
+    "id": 23,
+    "question": "The view from the mountain top was so mind-........ that no one spoke for several minutes.",
+    "code": "",
+    "language": "",
+    "options": [
+      "drawing",
+      "blowing",
+      "glowing",
+      "destroying"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Mind-blowing' is a fixed expression meaning overwhelmingly impressive or astonishing, which explains the speechless reaction."
+  },
+  {
+    "id": 24,
+    "question": "Compared to his messy desk, her workspace was very ..............",
+    "code": "",
+    "language": "",
+    "options": [
+      "untidy",
+      "unprepared",
+      "organized",
+      "chaotic"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Organized' means arranged in a neat and efficient way, which contrasts clearly with his 'messy' desk."
+  },
+  {
+    "id": 25,
+    "question": "She delivered an awe-.............. speech that appealed to everyone.",
+    "code": "",
+    "language": "",
+    "options": [
+      "aspiring",
+      "inspiring",
+      "despairing",
+      "respiring"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Awe-inspiring' means causing feelings of awe and admiration, which fits a speech that appealed to everyone."
+  },
+  {
+    "id": 26,
+    "question": "Birds usually .............. in the spring.",
+    "code": "",
+    "language": "",
+    "options": [
+      "hatch",
+      "catch",
+      "escape",
+      "fly"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Hatch' means to emerge from an egg, which is a natural event that typically occurs in spring for birds."
+  },
+  {
+    "id": 27,
+    "question": "She .............. repeated the instructions word-for-word.",
+    "code": "",
+    "language": "",
+    "options": [
+      "physically",
+      "locally",
+      "brutally",
+      "literally"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Literally' means in the exact sense of the word, which matches the meaning of repeating instructions 'word-for-word'."
+  },
+  {
+    "id": 28,
+    "question": "He was .............. walking on air after hearing the good news.",
+    "code": "",
+    "language": "",
+    "options": [
+      "mutually",
+      "annually",
+      "figuratively",
+      "literally"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Figuratively' means in a non-literal, metaphorical sense. 'Walking on air' is an idiom for feeling very happy, so it is used figuratively here."
+  },
+  {
+    "id": 29,
+    "question": "Scientists use telescopes to .............. distant galaxies.",
+    "code": "",
+    "language": "",
+    "options": [
+      "delete",
+      "detect",
+      "protect",
+      "arrive"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Detect' means to discover or identify the presence of something, which is what telescopes help scientists do with distant galaxies."
+  },
+  {
+    "id": 30,
+    "question": "The event was a/an .............. effort between the school and the local council.",
+    "code": "",
+    "language": "",
+    "options": [
+      "coordinated",
+      "unrelated",
+      "disconnected",
+      "unorganized"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Coordinated' means organized so that different groups work together effectively, which fits the context of a joint event."
+  },
+  {
+    "id": 31,
+    "question": "Protecting .............. species like pandas is vital for preserving biodiversity.",
+    "code": "",
+    "language": "",
+    "options": [
+      "endangered",
+      "threatening",
+      "scary",
+      "fearful"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Endangered' means at risk of extinction, which correctly describes species like pandas that need special protection."
+  },
+  {
+    "id": 32,
+    "question": "We're in .............. water financially; we haven't paid the rent in two months.",
+    "code": "",
+    "language": "",
+    "options": [
+      "warm",
+      "deep",
+      "high",
+      "low"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Deep water' is an idiom meaning in a difficult or serious situation, which fits the financial trouble described."
+  },
+  {
+    "id": 33,
+    "question": "The team was .............. the moon about winning the championship.",
+    "code": "",
+    "language": "",
+    "options": [
+      "on",
+      "above",
+      "over",
+      "under"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Over the moon' is an idiom meaning extremely happy or delighted, which fits the team's reaction to winning the championship."
+  },
+  {
+    "id": 34,
+    "question": "The documentary helped to ........ awareness about the devastating effects of deforestation.",
+    "code": "",
+    "language": "",
+    "options": [
+      "rise",
+      "raise",
+      "arise",
+      "erase"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Raise awareness' is the correct collocation — 'raise' is used as a transitive verb here meaning to increase or bring attention to something."
+  }, {
+    "id": 35,
+    "question": "This project is complex, but as the saying .........., two heads are better than one.",
+    "code": "",
+    "language": "",
+    "options": [
+      "goes",
+      "comes",
+      "speaks",
+      "talks"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'As the saying goes' is a fixed expression used to introduce a well-known proverb or phrase."
+  },
+  {
+    "id": 36,
+    "question": "When planning meals, you need to consider .......... and taste.",
+    "code": "",
+    "language": "",
+    "options": [
+      "property",
+      "variety",
+      "capacity",
+      "ability"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Variety' means a range of different things, which pairs naturally with 'taste' when planning meals."
+  },
+  {
+    "id": 37,
+    "question": "The city felt empty and .......... after the tourists left.",
+    "code": "",
+    "language": "",
+    "options": [
+      "lovely",
+      "lively",
+      "lifeless",
+      "vivid"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Lifeless' means lacking activity or energy, which fits the image of a city emptied of tourists."
+  },
+  {
+    "id": 38,
+    "question": "The firefighter was awarded for his .......... efforts during the fire.",
+    "code": "",
+    "language": "",
+    "options": [
+      "life sentence",
+      "life-saving",
+      "life-threatening",
+      "life insurance"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Life-saving' means preventing death, which correctly describes heroic efforts during a fire."
+  },
+  {
+    "id": 39,
+    "question": ".......... preservation is crucial for protecting endangered species.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Habitat",
+      "Land",
+      "Earth",
+      "Ground"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Habitat preservation' is the standard term for protecting the natural environments of wild species."
+  },
+  {
+    "id": 40,
+    "question": "Several .............. are at risk of extinction due to habitat loss.",
+    "code": "",
+    "language": "",
+    "options": [
+      "wildlife",
+      "livestock",
+      "cattle",
+      "species"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Species' is the correct scientific term for distinct types of living organisms that can be at risk of extinction."
+  },
+  {
+    "id": 41,
+    "question": "The deep cut on his forehead required six ..............",
+    "code": "",
+    "language": "",
+    "options": [
+      "batches",
+      "clutches",
+      "stitches",
+      "mismatches"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Stitches' are the loops of thread used by doctors to close a wound, which fits a deep cut requiring medical treatment."
+  },
+  {
+    "id": 42,
+    "question": "Instead of ignoring the small error in the budget, let's correct it now, as a .......... in time saves nine.",
+    "code": "",
+    "language": "",
+    "options": [
+      "stitch",
+      "snitch",
+      "sketch",
+      "catch"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'A stitch in time saves nine' is a proverb meaning that dealing with a problem early prevents it from becoming worse."
+  },
+  {
+    "id": 43,
+    "question": "The .............. of the species is threatened by habitat loss.",
+    "code": "",
+    "language": "",
+    "options": [
+      "extinction",
+      "survival",
+      "arrival",
+      "departure"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Survival' means continuing to live or exist, which is what habitat loss threatens for a species."
+  },
+  {
+    "id": 44,
+    "question": "Climate change is a serious .............. to the environment.",
+    "code": "",
+    "language": "",
+    "options": [
+      "requirement",
+      "necessity",
+      "need",
+      "threat"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Threat' means a potential source of danger or harm, which is the correct collocation with 'serious' in this context."
+  },
+  {
+    "id": 45,
+    "question": "He has earned a/an .......... as one of the most talented playwrights in the country.",
+    "code": "",
+    "language": "",
+    "options": [
+      "accusation",
+      "realization",
+      "reputation",
+      "charge"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Reputation' means the general opinion others have of someone, which is what is earned through talent and achievement."
+  },
+  {
+    "id": 46,
+    "question": "The days of handwritten letters are a thing of the ..............",
+    "code": "",
+    "language": "",
+    "options": [
+      "present",
+      "future",
+      "last",
+      "past"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'A thing of the past' is a fixed expression meaning something that no longer exists or happens."
+  },
+  {
+    "id": 47,
+    "question": "He .............. stepped on a phone and damaged it. I knew he didn't mean it.",
+    "code": "",
+    "language": "",
+    "options": [
+      "intentionally",
+      "deliberately",
+      "accidentally",
+      "purposefully"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Accidentally' means by chance without intention, which matches the statement 'he didn't mean it'."
+  },
+  {
+    "id": 48,
+    "question": "She was .............. from driving for six months after the accident.",
+    "code": "",
+    "language": "",
+    "options": [
+      "allowed",
+      "permitted",
+      "granted",
+      "banned"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Banned' means officially prohibited from doing something, which fits the legal consequence after an accident."
+  },
+  {
+    "id": 49,
+    "question": "The treasure was buried deep .......... the sand.",
+    "code": "",
+    "language": "",
+    "options": [
+      "above",
+      "over",
+      "beneath",
+      "beside"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Beneath' means directly under or below something, which correctly describes treasure buried under sand."
+  },
+  {
+    "id": 50,
+    "question": "She felt a deep .............. to her homeland, even after years abroad.",
+    "code": "",
+    "language": "",
+    "options": [
+      "connection",
+      "communication",
+      "separation",
+      "distance"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Connection' means a feeling of belonging or emotional bond, which describes the attachment to one's homeland."
+  },
+  {
+    "id": 51,
+    "question": ".............. of energy will be vital in the coming years.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Conservation",
+      "Conversation",
+      "Reservation",
+      "Observation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Conservation' means the careful management and preservation of resources, which is vital for energy sustainability."
+  },
+  {
+    "id": 52,
+    "question": "The .............. reef near the island is home to hundreds of colorful fish.",
+    "code": "",
+    "language": "",
+    "options": [
+      "solar",
+      "polar",
+      "coral",
+      "caller"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Coral reef' is the correct term for an underwater ecosystem made of coral that hosts diverse marine life."
+  },
+  {
+    "id": 53,
+    "question": "The restaurant plans to use .......... to deliver food to customers.",
+    "code": "",
+    "language": "",
+    "options": [
+      "drones",
+      "domes",
+      "dunes",
+      "rockets"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Drones' are unmanned aerial vehicles increasingly used for food and package delivery."
+  },
+  {
+    "id": 54,
+    "question": "Every living thing exists within a/an ......., relying on its surroundings and other organisms.",
+    "code": "",
+    "language": "",
+    "options": [
+      "space",
+      "place",
+      "spot",
+      "ecosystem"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Ecosystem' refers to a biological community of organisms interacting with their environment, fitting the description perfectly."
+  },
+  {
+    "id": 55,
+    "question": "We need to test the product thoroughly to .......... its quality.",
+    "code": "",
+    "language": "",
+    "options": [
+      "make sure",
+      "ensure",
+      "disprove",
+      "disapprove"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Ensure' means to make certain that something happens or is the case, which fits testing a product for quality."
+  },
+  {
+    "id": 56,
+    "question": "Pelé is a football .......... whose achievements are still admired today.",
+    "code": "",
+    "language": "",
+    "options": [
+      "story",
+      "myth",
+      "legend",
+      "fable"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Legend' refers to an extremely famous person in a particular field, which fits Pelé's status in football."
+  },
+  {
+    "id": 57,
+    "question": "The oil spill seriously threatens .............. life around the islands. A lot of fish could die.",
+    "code": "",
+    "language": "",
+    "options": [
+      "social",
+      "working",
+      "marine",
+      "family"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Marine life' refers to organisms living in the sea, which is directly threatened by an oil spill."
+  },
+  {
+    "id": 58,
+    "question": "I'd like to thank everyone for helping to make this day .............. for us.",
+    "code": "",
+    "language": "",
+    "options": [
+      "miserable",
+      "unbearable",
+      "memorable",
+      "heartbreaking"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Memorable' means worth remembering, which is the appropriate sentiment when thanking people for contributing to a special day."
+  },
+  {
+    "id": 59,
+    "question": "Understanding .............. patterns helps protect endangered species.",
+    "code": "",
+    "language": "",
+    "options": [
+      "preparatory",
+      "migratory",
+      "celebratory",
+      "contributory"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Migratory patterns' refers to the seasonal movement routes of animals, which is essential knowledge for their protection."
+  },
+  {
+    "id": 60,
+    "question": "The goal was replayed in slow .............., showing the ball's curve.",
+    "code": "",
+    "language": "",
+    "options": [
+      "motion",
+      "notion",
+      "lotion",
+      "mission"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Slow motion' is the technique of replaying footage at a reduced speed to show details like the curve of a ball."
+  },
+  {
+    "id": 61,
+    "question": "There are many theories about Flight 370 and its .............. disappearance.",
+    "code": "",
+    "language": "",
+    "options": [
+      "normal",
+      "usual",
+      "expected",
+      "mysterious"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Mysterious' means difficult to explain or understand, which is precisely how the disappearance of Flight 370 is described."
+  },
+  {
+    "id": 62,
+    "question": "Tourists are often easy .............. for dishonest taxi drivers.",
+    "code": "",
+    "language": "",
+    "options": [
+      "hunters",
+      "enemies",
+      "prey",
+      "attackers"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Prey' means a target that is easily taken advantage of, which fits the context of tourists being exploited."
+  },
+  {
+    "id": 63,
+    "question": "Her grandmother's advice was truly ............... It helped her a lot.",
+    "code": "",
+    "language": "",
+    "options": [
+      "useless",
+      "priceless",
+      "hopeless",
+      "valueless"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Priceless' means extremely valuable or precious, which matches the fact that the advice helped her a lot."
+  },
+  {
+    "id": 64,
+    "question": "The stadium became alive .............. cheers as the Liverpool scored.",
+    "code": "",
+    "language": "",
+    "options": [
+      "with",
+      "from",
+      "in",
+      "for"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Alive with' is the correct preposition collocation meaning full of a particular quality or activity."
+  },
+  {
+    "id": 65,
+    "question": "People who care .............. the environment try to recycle.",
+    "code": "",
+    "language": "",
+    "options": [
+      "about",
+      "on",
+      "with",
+      "of"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Care about' is the correct phrasal verb meaning to feel concern or interest for something."
+  },
+  {
+    "id": 66,
+    "question": "The harsh climate of the Arctic creates a hard-to-........ environment for most species.",
+    "code": "",
+    "language": "",
+    "options": [
+      "drive",
+      "survive",
+      "dive",
+      "believe"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Hard-to-survive' describes an environment where it is extremely difficult for species to live, fitting the harsh Arctic climate."
+  },
+  {
+    "id": 67,
+    "question": "The colour of the cover has no impact .............. the book's content.",
+    "code": "",
+    "language": "",
+    "options": [
+      "on",
+      "in",
+      "at",
+      "for"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Impact on' is the correct preposition collocation — we say something has an impact 'on' something else."
+  },
+  {
+    "id": 68,
+    "question": "The Amazon rainforest is home .............. millions of species.",
+    "code": "",
+    "language": "",
+    "options": [
+      "in",
+      "at",
+      "with",
+      "to"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Home to' is the correct fixed expression meaning that a place is where a particular group lives or can be found."
+  },
+  {
+    "id": 69,
+    "question": ".............. contrast to the sunny weather, yesterday was cold and rainy.",
+    "code": "",
+    "language": "",
+    "options": [
+      "Into",
+      "For",
+      "In",
+      "On"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'In contrast to' is a fixed prepositional phrase used to highlight a difference between two things."
+  },
+  {
+    "id": 70,
+    "question": "Albert Einstein is known .............. the father of modern physics.",
+    "code": "",
+    "language": "",
+    "options": [
+      "as",
+      "for",
+      "to",
+      "with"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Known as' is used when referring to the name or title by which someone is recognized, such as a famous description or role."
+  },{
+    "id": 71,
+    "question": "We need to be .............. of other people's time and opinions.",
+    "code": "",
+    "language": "",
+    "options": [
+      "respected",
+      "respectful",
+      "resentful",
+      "deceitful"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Respectful' means showing consideration and regard for others, which fits the context of valuing other people's time and opinions."
+  },
+  {
+    "id": 72,
+    "question": "She has a good .............. of humor and always laughs.",
+    "code": "",
+    "language": "",
+    "options": [
+      "nonsense",
+      "presence",
+      "absence",
+      "sense"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Sense of humor' is the fixed expression meaning the ability to find things funny and laugh easily."
+  },
+  {
+    "id": 73,
+    "question": "The story seems .............., but it's true.",
+    "code": "",
+    "language": "",
+    "options": [
+      "unbelievable",
+      "credible",
+      "true",
+      "believable"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Unbelievable' means hard to believe, which creates the contrast with 'but it's true' in the sentence."
+  },
+  {
+    "id": 74,
+    "question": "Police officers shouldn't .............. a blind eye to illegal activities.",
+    "code": "",
+    "language": "",
+    "options": [
+      "take",
+      "move",
+      "turn",
+      "close"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Turn a blind eye' is a fixed idiom meaning to deliberately ignore something wrong or illegal."
+  },
+  {
+    "id": 75,
+    "question": "She practised daily .............. renewed effort to improve her pronunciation.",
+    "code": "",
+    "language": "",
+    "options": [
+      "from",
+      "with",
+      "about",
+      "on"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'With' is the correct preposition here — 'with renewed effort' means using or showing fresh determination."
+  },
+  {
+    "id": 76,
+    "question": "Air pollution continues to ........ threats to public health.",
+    "code": "",
+    "language": "",
+    "options": [
+      "face",
+      "suffer",
+      "pose",
+      "praise"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Pose threats' is the correct collocation meaning to present or constitute a danger."
+  },
+  {
+    "id": 77,
+    "question": "Sharing personal information online puts users .............. risk.",
+    "code": "",
+    "language": "",
+    "options": [
+      "on",
+      "in",
+      "at",
+      "without"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'At risk' is the correct fixed expression meaning in a situation of potential danger or harm."
+  },
+  {
+    "id": 78,
+    "question": "A/An ........ discovered that the new microbe was responsible for the plant's rapid growth.",
+    "code": "",
+    "language": "",
+    "options": [
+      "geologist",
+      "meteorologist",
+      "archaeologist",
+      "biologist"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Biologist' is a scientist who studies living organisms, making them the correct person to discover facts about microbes and plant growth."
+  },
+  {
+    "id": 79,
+    "question": "The teacher's explanation of the theory was crystal ..............",
+    "code": "",
+    "language": "",
+    "options": [
+      "vague",
+      "unclear",
+      "mysterious",
+      "clear"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Crystal clear' is a fixed expression meaning perfectly clear and easy to understand."
+  },
+  {
+    "id": 80,
+    "question": "Everyone .............. M. Salah for his talent.",
+    "code": "",
+    "language": "",
+    "options": [
+      "identifies",
+      "defies",
+      "admires",
+      "inspires"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Admires' means to regard someone with respect and warm approval, fitting the context of appreciating M. Salah's talent."
+  },
+  {
+    "id": 81,
+    "question": "The long-.............. effects of the new drug are still being studied by researchers.",
+    "code": "",
+    "language": "",
+    "options": [
+      "terminology",
+      "termination",
+      "terminal",
+      "term"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Long-term' is a compound adjective meaning lasting or relating to a long period of time."
+  },
+  {
+    "id": 82,
+    "question": "The issue remains unresolved, and a .......... is urgently needed.",
+    "code": "",
+    "language": "",
+    "options": [
+      "reformation",
+      "reclamation",
+      "resolution",
+      "resumption"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Resolution' means a solution to a problem, which is what is urgently needed for an unresolved issue."
+  },
+  {
+    "id": 83,
+    "question": "We are committed to fighting against poverty and ..............",
+    "code": "",
+    "language": "",
+    "options": [
+      "injustice",
+      "fairness",
+      "justice",
+      "equality"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Injustice' means unfair treatment, which pairs logically with poverty as something to fight against."
+  },
+  {
+    "id": 84,
+    "question": "The complexity of the universe is awe-inspiring. The antonym of 'awe-inspiring' is ........",
+    "code": "",
+    "language": "",
+    "options": [
+      "exciting",
+      "amazing",
+      "breathtaking",
+      "dull"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Dull' means uninteresting and lacking excitement, which is the opposite of 'awe-inspiring'."
+  },
+  {
+    "id": 85,
+    "question": "The restaurant has a diverse menu. The antonym of 'diverse' is ..............",
+    "code": "",
+    "language": "",
+    "options": [
+      "various",
+      "varied",
+      "similar",
+      "different"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Similar' means alike or nearly the same, which is the opposite of 'diverse' (showing great variety)."
+  },
+  {
+    "id": 86,
+    "question": "Her health has always been very fragile. The synonym of 'fragile' is ..............",
+    "code": "",
+    "language": "",
+    "options": [
+      "weak",
+      "strong",
+      "sound",
+      "healthy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'Weak' means lacking strength or easily broken, which is a synonym of 'fragile'."
+  },
+  {
+    "id": 87,
+    "question": "The car fumes are hazardous to human health. The antonym of 'hazardous' is ..............",
+    "code": "",
+    "language": "",
+    "options": [
+      "harmful",
+      "dangerous",
+      "unsafe",
+      "secure"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'Secure' means free from danger or risk, which is the opposite of 'hazardous' (dangerous)."
+  },
+  {
+    "id": 88,
+    "question": "The writer gives a vivid description of life in his hometown. The synonym of 'vivid' is ........",
+    "code": "",
+    "language": "",
+    "options": [
+      "dull",
+      "brilliant",
+      "pale",
+      "faint"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Brilliant' means intensely bright or striking, which is a synonym of 'vivid' in the context of a description."
+  },
+  {
+    "id": 89,
+    "question": "He showed magnificent courage during the crisis. The antonym of 'magnificent' is .........",
+    "code": "",
+    "language": "",
+    "options": [
+      "splendid",
+      "grand",
+      "ordinary",
+      "amazing"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'Ordinary' means not special or impressive, which is the opposite of 'magnificent'."
   }
 ]
